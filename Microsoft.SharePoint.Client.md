@@ -70,353 +70,354 @@ Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 | [TranspilerStatement Class](#transpilerstatement-class) | [ReportInsightsFeatureType Enum](#reportinsightsfeaturetype-enum) | [DatasetMetadataInfo Class](#datasetmetadatainfo-class) |
 | [DatasetMetadataRequestInfo Class](#datasetmetadatarequestinfo-class) | [DatasetMetadataResponse Class](#datasetmetadataresponse-class) | [DatasetPolicyMetadataInfo Class](#datasetpolicymetadatainfo-class) |
 | [DatasetType Enum](#datasettype-enum) | [FilteredReportExportMetadata Class](#filteredreportexportmetadata-class) | [ReportQueryResponse Class](#reportqueryresponse-class) |
-| [AgreementsSolutionBillingOperation Enum](#agreementssolutionbillingoperation-enum) | [ApprovalsController Class](#approvalscontroller-class) | [ApproveItemApprovalRequestPayload Class](#approveitemapprovalrequestpayload-class) |
-| [CancelItemApprovalRequestPayload Class](#cancelitemapprovalrequestpayload-class) | [CreateItemApprovalRequestPayload Class](#createitemapprovalrequestpayload-class) | [FieldCreationParameters Class](#fieldcreationparameters-class) |
-| [FieldInsertionItem Class](#fieldinsertionitem-class) | [FieldInsertionPayload Class](#fieldinsertionpayload-class) | [FieldItemInsertionDetails Class](#fielditeminsertiondetails-class) |
-| [RejectItemApprovalRequestPayload Class](#rejectitemapprovalrequestpayload-class) | [TemplateCreationParameters Class](#templatecreationparameters-class) | [ClientPeoplePickerQueryParameters Class](#clientpeoplepickerqueryparameters-class) |
-| [ClientPeoplePickerWebServiceInterface Class](#clientpeoplepickerwebserviceinterface-class) | [PeoplePickerQuerySettings Class](#peoplepickerquerysettings-class) | [PickerEntityInformation Class](#pickerentityinformation-class) |
-| [PickerEntityInformationPropertyNames Class](#pickerentityinformationpropertynames-class) | [PickerEntityInformationRequest Class](#pickerentityinformationrequest-class) | [SPACSServicePrincipalInfo Class](#spacsserviceprincipalinfo-class) |
-| [BaselineSecurityModeThirdPartyAppHPASetting Class](#baselinesecuritymodethirdpartyapphpasetting-class) | [JITDlpExecutionMode Enum](#jitdlpexecutionmode-enum) | [SPJitDlpPolicyData Class](#spjitdlppolicydata-class) |
-| [OrgAssetsLibraryConfigParam Class](#orgassetslibraryconfigparam-class) | [BusinessAppMigrationOperationStatus Enum](#businessappmigrationoperationstatus-enum) | [AccessRequests Class](#accessrequests-class) |
-| [AddFieldOptions Enum](#addfieldoptions-enum) | [AdditionalAccessStatus Enum](#additionalaccessstatus-enum) | [AdditionalAccessStatusResponseCode Enum](#additionalaccessstatusresponsecode-enum) |
-| [AgreementController Class](#agreementcontroller-class) | [AgreementCountryResponse Class](#agreementcountryresponse-class) | [AgreementDataPair Class](#agreementdatapair-class) |
-| [AgreementDocument Class](#agreementdocument-class) | [AgreementDocumentsInfo Class](#agreementdocumentsinfo-class) | [AgreementImportData Class](#agreementimportdata-class) |
-| [AgreementLocation Class](#agreementlocation-class) | [AgreementLocationData Class](#agreementlocationdata-class) | [AgreementMetaData Class](#agreementmetadata-class) |
-| [AgreementPermissionsController Class](#agreementpermissionscontroller-class) | [AgreementPermissionsData Class](#agreementpermissionsdata-class) | [AgreementReportBaseData Class](#agreementreportbasedata-class) |
-| [AgreementReportFilter Class](#agreementreportfilter-class) | [AgreementReportsController Class](#agreementreportscontroller-class) | [AgreementSearchParameters Class](#agreementsearchparameters-class) |
-| [AgreementsSolutionEnabledSitesResponse Class](#agreementssolutionenabledsitesresponse-class) | [AgreementsSolutionFileContext Class](#agreementssolutionfilecontext-class) | [AgreementSummaryData Class](#agreementsummarydata-class) |
-| [AgreementWorkFlowResponse Class](#agreementworkflowresponse-class) | [Alert Class](#alert-class) | [AlertCollection Class](#alertcollection-class) |
-| [AlertCreationInformation Class](#alertcreationinformation-class) | [AlertDeliveryChannel Enum](#alertdeliverychannel-enum) | [AlertEventType Enum](#alerteventtype-enum) |
-| [AlertFrequency Enum](#alertfrequency-enum) | [AlertObjectPropertyNames Class](#alertobjectpropertynames-class) | [AlertPropertyNames Class](#alertpropertynames-class) |
-| [AlertStatus Enum](#alertstatus-enum) | [AlertType Enum](#alerttype-enum) | [AlternateUrl Class](#alternateurl-class) |
-| [AlternateUrlPropertyNames Class](#alternateurlpropertynames-class) | [AnonymousLinkType Enum](#anonymouslinktype-enum) | [App Class](#app-class) |
-| [AppCatalog Class](#appcatalog-class) | [AppConfiguration Class](#appconfiguration-class) | [AppConfigurationPropertyNames Class](#appconfigurationpropertynames-class) |
-| [AppInstance Class](#appinstance-class) | [AppInstanceErrorDetails Class](#appinstanceerrordetails-class) | [AppInstanceErrorDetailsPropertyNames Class](#appinstanceerrordetailspropertynames-class) |
-| [AppInstanceErrorSource Enum](#appinstanceerrorsource-enum) | [AppInstanceErrorType Enum](#appinstanceerrortype-enum) | [AppInstancePropertyNames Class](#appinstancepropertynames-class) |
-| [AppInstanceStatus Enum](#appinstancestatus-enum) | [AppLicense Class](#applicense-class) | [AppLicenseCollection Class](#applicensecollection-class) |
-| [AppLicenseType Enum](#applicensetype-enum) | [AppPrincipal Class](#appprincipal-class) | [AppPrincipalConfiguration Class](#appprincipalconfiguration-class) |
-| [AppPrincipalCredential Class](#appprincipalcredential-class) | [AppPrincipalCredentialReference Class](#appprincipalcredentialreference-class) | [AppPrincipalIdentityProvider Class](#appprincipalidentityprovider-class) |
-| [AppPrincipalManager Class](#appprincipalmanager-class) | [AppPrincipalName Class](#appprincipalname-class) | [AppPrincipalPropertyNames Class](#appprincipalpropertynames-class) |
-| [AppProperties Class](#appproperties-class) | [AppPropertyNames Class](#apppropertynames-class) | [ApprovalRequest Class](#approvalrequest-class) |
-| [ApprovalRequestPropertyNames Class](#approvalrequestpropertynames-class) | [Approvals Class](#approvals-class) | [ApprovalsCreateRequestParameters Class](#approvalscreaterequestparameters-class) |
-| [ApprovalsManager Class](#approvalsmanager-class) | [ApprovalsProperties Class](#approvalsproperties-class) | [ApproverSource Enum](#approversource-enum) |
-| [AppSettingsInTeams Class](#appsettingsinteams-class) | [AppSiteContext Class](#appsitecontext-class) | [AppSiteContextUtility Class](#appsitecontextutility-class) |
-| [AppStatus Enum](#appstatus-enum) | [AppTile Class](#apptile-class) | [AppTileCollection Class](#apptilecollection-class) |
-| [AppTileProperties Class](#apptileproperties-class) | [AppTilePropertyNames Class](#apptilepropertynames-class) | [AppType Enum](#apptype-enum) |
-| [AppViewCreationInfo Class](#appviewcreationinfo-class) | [ArchiveStatus Enum](#archivestatus-enum) | [AsyncReadJobInfo Class](#asyncreadjobinfo-class) |
-| [AsyncReadOptions Class](#asyncreadoptions-class) | [Attachment Class](#attachment-class) | [AttachmentCollection Class](#attachmentcollection-class) |
-| [AttachmentCreationInformation Class](#attachmentcreationinformation-class) | [AttachmentPropertyNames Class](#attachmentpropertynames-class) | [Audience Class](#audience-class) |
-| [Audit Class](#audit-class) | [AuditMaskType Enum](#auditmasktype-enum) | [AuditPropertyNames Class](#auditpropertynames-class) |
-| [AutoLabellingWorkInformation Class](#autolabellingworkinformation-class) | [BasePermissions Class](#basepermissions-class) | [BaseRequestParams Class](#baserequestparams-class) |
-| [BaseType Enum](#basetype-enum) | [BrandCenter Class](#brandcenter-class) | [BrandCenterConfiguration Class](#brandcenterconfiguration-class) |
-| [BrandFontFileDeleteResult Class](#brandfontfiledeleteresult-class) | [Broker Class](#broker-class) | [BrowserFileHandling Enum](#browserfilehandling-enum) |
-| [BUSettingsConfigurationController Class](#busettingsconfigurationcontroller-class) | [CAAEFieldElement Class](#caaefieldelement-class) | [CAAESnippetElement Class](#caaesnippetelement-class) |
-| [CAFieldValue Class](#cafieldvalue-class) | [CalendarType Enum](#calendartype-enum) | [CamlQuery Class](#camlquery-class) |
-| [CampaignCommunicationEntity Class](#campaigncommunicationentity-class) | [CampaignEntity Class](#campaignentity-class) | [CampaignSummary Class](#campaignsummary-class) |
-| [CampaignUserInfo Class](#campaignuserinfo-class) | [Change Class](#change-class) | [ChangeAlert Class](#changealert-class) |
-| [ChangeAlertPropertyNames Class](#changealertpropertynames-class) | [ChangeAppConsentPrincipal Class](#changeappconsentprincipal-class) | [ChangeAppConsentPrincipalPropertyNames Class](#changeappconsentprincipalpropertynames-class) |
-| [ChangeCollection Class](#changecollection-class) | [ChangeCollectionPropertyNames Class](#changecollectionpropertynames-class) | [ChangeContentType Class](#changecontenttype-class) |
-| [ChangeContentTypePropertyNames Class](#changecontenttypepropertynames-class) | [ChangeField Class](#changefield-class) | [ChangeFieldPropertyNames Class](#changefieldpropertynames-class) |
-| [ChangeFile Class](#changefile-class) | [ChangeFilePropertyNames Class](#changefilepropertynames-class) | [ChangeFolder Class](#changefolder-class) |
-| [ChangeFolderPropertyNames Class](#changefolderpropertynames-class) | [ChangeGroup Class](#changegroup-class) | [ChangeGroupPropertyNames Class](#changegrouppropertynames-class) |
-| [ChangeItem Class](#changeitem-class) | [ChangeItemPropertyNames Class](#changeitempropertynames-class) | [ChangeList Class](#changelist-class) |
-| [ChangeListObjectPropertyNames Class](#changelistobjectpropertynames-class) | [ChangeListPropertyNames Class](#changelistpropertynames-class) | [ChangeLogItemQuery Class](#changelogitemquery-class) |
-| [ChangePropertyNames Class](#changepropertynames-class) | [ChangeQuery Class](#changequery-class) | [ChangeSite Class](#changesite-class) |
-| [ChangeToken Class](#changetoken-class) | [ChangeType Enum](#changetype-enum) | [ChangeUser Class](#changeuser-class) |
-| [ChangeUserPropertyNames Class](#changeuserpropertynames-class) | [ChangeView Class](#changeview-class) | [ChangeViewPropertyNames Class](#changeviewpropertynames-class) |
-| [ChangeWeb Class](#changeweb-class) | [ChangeWebPropertyNames Class](#changewebpropertynames-class) | [ChannelCapabilities Class](#channelcapabilities-class) |
-| [CheckedOutFile Class](#checkedoutfile-class) | [CheckedOutFileCollection Class](#checkedoutfilecollection-class) | [CheckedOutFileObjectPropertyNames Class](#checkedoutfileobjectpropertynames-class) |
-| [CheckedOutFilePropertyNames Class](#checkedoutfilepropertynames-class) | [CheckinType Enum](#checkintype-enum) | [CheckOutType Enum](#checkouttype-enum) |
-| [ChoiceFormatType Enum](#choiceformattype-enum) | [ClassificationResult Class](#classificationresult-class) | [ClientContext Class](#clientcontext-class) |
-| [CoAuthConfiguration Class](#coauthconfiguration-class) | [CoAuthConnectivityUpdateReason Enum](#coauthconnectivityupdatereason-enum) | [ColumnTypeInfo Class](#columntypeinfo-class) |
-| [CompatibilityRange Class](#compatibilityrange-class) | [ConfigurationData Class](#configurationdata-class) | [ConfiguredUserInfo Class](#configureduserinfo-class) |
-| [ContentAssemblyFileInfo Class](#contentassemblyfileinfo-class) | [ContentAssemblyFormAnswer Class](#contentassemblyformanswer-class) | [ContentAssemblyModernTemplateColumnsMappingInfo Class](#contentassemblymoderntemplatecolumnsmappinginfo-class) |
-| [ContentControlInfo Class](#contentcontrolinfo-class) | [ContentSolution Class](#contentsolution-class) | [ContentSolutionObjectPropertyNames Class](#contentsolutionobjectpropertynames-class) |
-| [ContentType Class](#contenttype-class) | [ContentTypeCollection Class](#contenttypecollection-class) | [ContentTypeCreationInformation Class](#contenttypecreationinformation-class) |
-| [ContentTypeId Class](#contenttypeid-class) | [ContentTypeObjectPropertyNames Class](#contenttypeobjectpropertynames-class) | [ContentTypePropertyNames Class](#contenttypepropertynames-class) |
-| [CopyJobProgress Class](#copyjobprogress-class) | [CopyMigrationInfo Class](#copymigrationinfo-class) | [CopyMigrationOptions Class](#copymigrationoptions-class) |
-| [CopySourceInfo Class](#copysourceinfo-class) | [CountByDate Class](#countbydate-class) | [CreatableItemInfo Class](#creatableiteminfo-class) |
-| [CreatableItemInfoCollection Class](#creatableiteminfocollection-class) | [CreatablesInfo Class](#creatablesinfo-class) | [CreatablesInfoPropertyNames Class](#creatablesinfopropertynames-class) |
-| [CreateAgreementFolderInfo Class](#createagreementfolderinfo-class) | [CreateHVCSItemApprovalRequestParameters Class](#createhvcsitemapprovalrequestparameters-class) | [CreateTemplateResponse Class](#createtemplateresponse-class) |
-| [CurrencyInformation Class](#currencyinformation-class) | [CurrencyInformationCollection Class](#currencyinformationcollection-class) | [CurrencyList Class](#currencylist-class) |
-| [CustomActionElement Class](#customactionelement-class) | [CustomActionElementCollection Class](#customactionelementcollection-class) | [CustomerKeyInfo Class](#customerkeyinfo-class) |
-| [CustomerKeyStatus Enum](#customerkeystatus-enum) | [CustomerKeyStatusInfo Class](#customerkeystatusinfo-class) | [CustomerKeyVaultInfo Class](#customerkeyvaultinfo-class) |
-| [CustomerKeyVaultKeyType Enum](#customerkeyvaultkeytype-enum) | [CustomerRecoveryKeyMode Enum](#customerrecoverykeymode-enum) | [CustomizedFormsPage Class](#customizedformspage-class) |
-| [CustomizedFormsPageCollection Class](#customizedformspagecollection-class) | [CustomizedPageStatus Enum](#customizedpagestatus-enum) | [DashboardItem Class](#dashboarditem-class) |
-| [DashboardItemInfo Class](#dashboarditeminfo-class) | [DateTimeFieldFormatType Enum](#datetimefieldformattype-enum) | [DateTimeFieldFriendlyFormatType Enum](#datetimefieldfriendlyformattype-enum) |
-| [DesktopSettings Class](#desktopsettings-class) | [DestinationLibraryInfo Class](#destinationlibraryinfo-class) | [DeviationAnalysisRule Class](#deviationanalysisrule-class) |
-| [DeviationAnalysisRulesController Class](#deviationanalysisrulescontroller-class) | [DlpPolicyTip Class](#dlppolicytip-class) | [DlpPolicyTipPropertyNames Class](#dlppolicytippropertynames-class) |
-| [DocumentGenerationInfo Class](#documentgenerationinfo-class) | [DocumentLibraryInformation Class](#documentlibraryinformation-class) | [DocumentLocation Class](#documentlocation-class) |
-| [DocumentTemplateType Enum](#documenttemplatetype-enum) | [DraftVisibilityType Enum](#draftvisibilitytype-enum) | [EffectiveBasePermissions Class](#effectivebasepermissions-class) |
-| [EffectiveInformationRightsManagementSettings Class](#effectiveinformationrightsmanagementsettings-class) | [EffectiveInformationRightsManagementSettingsPropertyNames Class](#effectiveinformationrightsmanagementsettingspropertynames-class) | [EmployeeEngagement Class](#employeeengagement-class) |
-| [EncryptionOption Class](#encryptionoption-class) | [EnqueueJobInformation Class](#enqueuejobinformation-class) | [EnqueueJobStatus Enum](#enqueuejobstatus-enum) |
-| [eSign Class](#esign-class) | [eSignInternal Class](#esigninternal-class) | [eSignSelectedWriteBackInternal Class](#esignselectedwritebackinternal-class) |
-| [EventReceiverDefinition Class](#eventreceiverdefinition-class) | [EventReceiverDefinitionCollection Class](#eventreceiverdefinitioncollection-class) | [EventReceiverDefinitionCreationInformation Class](#eventreceiverdefinitioncreationinformation-class) |
-| [EventReceiverDefinitionPropertyNames Class](#eventreceiverdefinitionpropertynames-class) | [EventReceiverSynchronization Enum](#eventreceiversynchronization-enum) | [EventReceiverType Enum](#eventreceivertype-enum) |
-| [ExceptionDetails Class](#exceptiondetails-class) | [ExternalAppPrincipalCreationParameters Class](#externalappprincipalcreationparameters-class) | [FavoritedItemsParams Class](#favoriteditemsparams-class) |
-| [FavoriteItemCollection Class](#favoriteitemcollection-class) | [FavoriteListHomeItem Class](#favoritelisthomeitem-class) | [FavoriteLists Class](#favoritelists-class) |
-| [FavoriteListsSubstrate Class](#favoritelistssubstrate-class) | [Feature Class](#feature-class) | [FeatureCollection Class](#featurecollection-class) |
-| [FeatureDefinitionScope Enum](#featuredefinitionscope-enum) | [FeaturePropertyNames Class](#featurepropertynames-class) | [Field Class](#field-class) |
-| [FieldCalculated Class](#fieldcalculated-class) | [FieldCalculatedErrorValue Class](#fieldcalculatederrorvalue-class) | [FieldCalculatedPropertyNames Class](#fieldcalculatedpropertynames-class) |
-| [FieldChoice Class](#fieldchoice-class) | [FieldChoicePropertyNames Class](#fieldchoicepropertynames-class) | [FieldCollection Class](#fieldcollection-class) |
-| [FieldCollectionPropertyNames Class](#fieldcollectionpropertynames-class) | [FieldComputed Class](#fieldcomputed-class) | [FieldComputedPropertyNames Class](#fieldcomputedpropertynames-class) |
-| [FieldCurrency Class](#fieldcurrency-class) | [FieldCurrencyPropertyNames Class](#fieldcurrencypropertynames-class) | [FieldDateTime Class](#fielddatetime-class) |
-| [FieldDateTimePropertyNames Class](#fielddatetimepropertynames-class) | [FieldGeolocation Class](#fieldgeolocation-class) | [FieldGeolocationValue Class](#fieldgeolocationvalue-class) |
-| [FieldGuid Class](#fieldguid-class) | [FieldIndexStatus Enum](#fieldindexstatus-enum) | [FieldLink Class](#fieldlink-class) |
-| [FieldLinkCollection Class](#fieldlinkcollection-class) | [FieldLinkCreationInformation Class](#fieldlinkcreationinformation-class) | [FieldLinkPropertyNames Class](#fieldlinkpropertynames-class) |
-| [FieldLocation Class](#fieldlocation-class) | [FieldLookup Class](#fieldlookup-class) | [FieldLookupPropertyNames Class](#fieldlookuppropertynames-class) |
-| [FieldLookupValue Class](#fieldlookupvalue-class) | [FieldMultiChoice Class](#fieldmultichoice-class) | [FieldMultiChoicePropertyNames Class](#fieldmultichoicepropertynames-class) |
-| [FieldMultiLineText Class](#fieldmultilinetext-class) | [FieldMultiLineTextPropertyNames Class](#fieldmultilinetextpropertynames-class) | [FieldNumber Class](#fieldnumber-class) |
-| [FieldNumberPropertyNames Class](#fieldnumberpropertynames-class) | [FieldObjectPropertyNames Class](#fieldobjectpropertynames-class) | [FieldPropertyNames Class](#fieldpropertynames-class) |
-| [FieldRatingScale Class](#fieldratingscale-class) | [FieldRatingScalePropertyNames Class](#fieldratingscalepropertynames-class) | [FieldRatingScaleQuestionAnswer Class](#fieldratingscalequestionanswer-class) |
-| [FieldStringValues Class](#fieldstringvalues-class) | [FieldText Class](#fieldtext-class) | [FieldTextPropertyNames Class](#fieldtextpropertynames-class) |
-| [FieldThumbnail Class](#fieldthumbnail-class) | [FieldType Enum](#fieldtype-enum) | [FieldUrl Class](#fieldurl-class) |
-| [FieldUrlPropertyNames Class](#fieldurlpropertynames-class) | [FieldUrlValue Class](#fieldurlvalue-class) | [FieldUser Class](#fielduser-class) |
-| [FieldUserPropertyNames Class](#fielduserpropertynames-class) | [FieldUserSelectionMode Enum](#fielduserselectionmode-enum) | [FieldUserValue Class](#fielduservalue-class) |
-| [FieldValuesWithUrl Class](#fieldvalueswithurl-class) | [File Class](#file-class) | [FileArchiveStatus Enum](#filearchivestatus-enum) |
-| [FileCollection Class](#filecollection-class) | [FileCollectionAddParameters Class](#filecollectionaddparameters-class) | [FileCreationInformation Class](#filecreationinformation-class) |
-| [FileDeleteParameters Class](#filedeleteparameters-class) | [FileLevel Enum](#filelevel-enum) | [FileObjectPropertyNames Class](#fileobjectpropertynames-class) |
-| [FilePropertyNames Class](#filepropertynames-class) | [FileSaveBinaryInformation Class](#filesavebinaryinformation-class) | [FileSystemObjectType Enum](#filesystemobjecttype-enum) |
-| [FileVersion Class](#fileversion-class) | [FileVersionBatchDeleteMode Enum](#fileversionbatchdeletemode-enum) | [FileVersionBatchDeleteParameters Class](#fileversionbatchdeleteparameters-class) |
-| [FileVersionCollection Class](#fileversioncollection-class) | [FileVersionEvent Class](#fileversionevent-class) | [FileVersionEventCollection Class](#fileversioneventcollection-class) |
-| [FileVersionEventPropertyNames Class](#fileversioneventpropertynames-class) | [FileVersionEventType Enum](#fileversioneventtype-enum) | [FileVersionObjectPropertyNames Class](#fileversionobjectpropertynames-class) |
-| [FileVersionPropertyNames Class](#fileversionpropertynames-class) | [FlowSynchronizationResult Class](#flowsynchronizationresult-class) | [FlowSynchronizationResultPropertyNames Class](#flowsynchronizationresultpropertynames-class) |
-| [FlowSynchronizationStatus Enum](#flowsynchronizationstatus-enum) | [Folder Class](#folder-class) | [FolderCollection Class](#foldercollection-class) |
-| [FolderCollectionAddParameters Class](#foldercollectionaddparameters-class) | [FolderColoringInformation Class](#foldercoloringinformation-class) | [FolderDeleteParameters Class](#folderdeleteparameters-class) |
-| [FolderObjectPropertyNames Class](#folderobjectpropertynames-class) | [FolderPropertyNames Class](#folderpropertynames-class) | [FollowedSitesParams Class](#followedsitesparams-class) |
-| [FontOption Class](#fontoption-class) | [FontPackageCreationParameters Class](#fontpackagecreationparameters-class) | [FontPackageStore Enum](#fontpackagestore-enum) |
-| [FooterAlignment Enum](#footeralignment-enum) | [FooterLayoutType Enum](#footerlayouttype-enum) | [FooterVariantThemeType Enum](#footervariantthemetype-enum) |
-| [Form Class](#form-class) | [FormCollection Class](#formcollection-class) | [FormDigestInfo Class](#formdigestinfo-class) |
-| [FormPropertyNames Class](#formpropertynames-class) | [GetListItemVersionsParameters Class](#getlistitemversionsparameters-class) | [GetListsParameters Class](#getlistsparameters-class) |
-| [GetNextAgreementWorkFlowRequest Class](#getnextagreementworkflowrequest-class) | [GridInitInfoType Class](#gridinitinfotype-class) | [Group Class](#group-class) |
-| [GroupCollection Class](#groupcollection-class) | [GroupCreationInformation Class](#groupcreationinformation-class) | [GroupObjectPropertyNames Class](#groupobjectpropertynames-class) |
-| [GroupPropertyNames Class](#grouppropertynames-class) | [Hashtag Class](#hashtag-class) | [HeaderLayoutType Enum](#headerlayouttype-enum) |
-| [HomeSiteNavConfiguration Class](#homesitenavconfiguration-class) | [HomeSiteReference Class](#homesitereference-class) | [HomeSitesDetails Class](#homesitesdetails-class) |
-| [HTMLFieldSecuritySetting Class](#htmlfieldsecuritysetting-class) | [HubSiteCreationInformation Class](#hubsitecreationinformation-class) | [InformationRightsManagementFileSettings Class](#informationrightsmanagementfilesettings-class) |
-| [InformationRightsManagementFileSettingsPropertyNames Class](#informationrightsmanagementfilesettingspropertynames-class) | [InformationRightsManagementSettings Class](#informationrightsmanagementsettings-class) | [InformationRightsManagementSettingsPropertyNames Class](#informationrightsmanagementsettingspropertynames-class) |
-| [IngestionTaskKey Class](#ingestiontaskkey-class) | [InsertFieldResponse Class](#insertfieldresponse-class) | [ItemOrderUpdateValue Class](#itemorderupdatevalue-class) |
-| [KnowledgeHub Class](#knowledgehub-class) | [KnowledgeHubSiteReference Class](#knowledgehubsitereference-class) | [KnowledgeSite Class](#knowledgesite-class) |
-| [LabelAccessControlData Class](#labelaccesscontroldata-class) | [Language Class](#language-class) | [LanguageCollection Class](#languagecollection-class) |
-| [LibraryDetails Class](#librarydetails-class) | [List Class](#list-class) | [ListBloomFilter Class](#listbloomfilter-class) |
-| [ListBloomFilterPropertyNames Class](#listbloomfilterpropertynames-class) | [ListCollection Class](#listcollection-class) | [ListCollectionPosition Class](#listcollectionposition-class) |
-| [ListCollectionPropertyNames Class](#listcollectionpropertynames-class) | [ListCreationInformation Class](#listcreationinformation-class) | [ListDataSource Class](#listdatasource-class) |
-| [ListDataValidationExceptionValue Class](#listdatavalidationexceptionvalue-class) | [ListDataValidationFailure Class](#listdatavalidationfailure-class) | [ListDataValidationFailureReason Enum](#listdatavalidationfailurereason-enum) |
-| [ListDataValidationType Enum](#listdatavalidationtype-enum) | [ListExperience Enum](#listexperience-enum) | [ListForm Class](#listform-class) |
-| [ListFormsAPI Class](#listformsapi-class) | [ListHomeItem Class](#listhomeitem-class) | [ListHomeItem2 Class](#listhomeitem2-class) |
-| [ListHomeItem2PropertyNames Class](#listhomeitem2propertynames-class) | [ListHomeItemCollection Class](#listhomeitemcollection-class) | [ListItem Class](#listitem-class) |
-| [ListItemCollection Class](#listitemcollection-class) | [ListItemCollectionPosition Class](#listitemcollectionposition-class) | [ListItemCollectionPropertyNames Class](#listitemcollectionpropertynames-class) |
-| [ListItemComplianceInfo Class](#listitemcomplianceinfo-class) | [ListItemCreationInformation Class](#listitemcreationinformation-class) | [ListItemCreationInformationUsingPath Class](#listitemcreationinformationusingpath-class) |
-| [ListItemDeleteParameters Class](#listitemdeleteparameters-class) | [ListItemEntityCollection Class](#listitementitycollection-class) | [ListItemFormUpdateValue Class](#listitemformupdatevalue-class) |
-| [ListItemObjectPropertyNames Class](#listitemobjectpropertynames-class) | [ListItemPropertyNames Class](#listitempropertynames-class) | [ListItemUpdateParameters Class](#listitemupdateparameters-class) |
-| [ListItemUpdateResults Class](#listitemupdateresults-class) | [ListItemUrlType Enum](#listitemurltype-enum) | [ListItemVersion Class](#listitemversion-class) |
-| [ListItemVersionCollection Class](#listitemversioncollection-class) | [ListItemVersionCollectionPosition Class](#listitemversioncollectionposition-class) | [ListItemVersionCollectionPropertyNames Class](#listitemversioncollectionpropertynames-class) |
-| [ListItemVersionObjectPropertyNames Class](#listitemversionobjectpropertynames-class) | [ListItemVersionPropertyNames Class](#listitemversionpropertynames-class) | [ListObjectPropertyNames Class](#listobjectpropertynames-class) |
-| [ListPageRenderType Enum](#listpagerendertype-enum) | [ListPropertyNames Class](#listpropertynames-class) | [ListTemplate Class](#listtemplate-class) |
-| [ListTemplateCollection Class](#listtemplatecollection-class) | [ListTemplatePropertyNames Class](#listtemplatepropertynames-class) | [ListTemplateType Enum](#listtemplatetype-enum) |
-| [LockFileData Class](#lockfiledata-class) | [LogoAlignment Enum](#logoalignment-enum) | [MachineLearningSampleMeta Class](#machinelearningsamplemeta-class) |
-| [MainLinkDetails Class](#mainlinkdetails-class) | [ManageChannelCapabilitiesRequest Class](#managechannelcapabilitiesrequest-class) | [MediaServiceUpdateParameters Class](#mediaserviceupdateparameters-class) |
-| [MicroServiceManager Class](#microservicemanager-class) | [MicroServiceUtilities Class](#microserviceutilities-class) | [MicroServiceWorkItemAuthCryptoProvider Class](#microserviceworkitemauthcryptoprovider-class) |
-| [MicroServiceWorkItemProperties Class](#microserviceworkitemproperties-class) | [MigrationJobProgress Class](#migrationjobprogress-class) | [MigrationJobState Enum](#migrationjobstate-enum) |
-| [MigrationNameConflictBehavior Enum](#migrationnameconflictbehavior-enum) | [MobileSettings Class](#mobilesettings-class) | [ModernizeHomepageResult Class](#modernizehomepageresult-class) |
-| [ModernizeHomepageResultPropertyNames Class](#modernizehomepageresultpropertynames-class) | [MountedFolderInfo Class](#mountedfolderinfo-class) | [MountedFolderInfoPropertyNames Class](#mountedfolderinfopropertynames-class) |
-| [MountPoint Class](#mountpoint-class) | [MountPointInfo Class](#mountpointinfo-class) | [MountPointInfoPropertyNames Class](#mountpointinfopropertynames-class) |
-| [MoveCopyOptions Class](#movecopyoptions-class) | [MoveCopyUtil Class](#movecopyutil-class) | [MoveOperations Enum](#moveoperations-enum) |
-| [MultiGeoCopyParameters Class](#multigeocopyparameters-class) | [Navigation Class](#navigation-class) | [NavigationNode Class](#navigationnode-class) |
-| [NavigationNodeCollection Class](#navigationnodecollection-class) | [NavigationNodeCreationInformation Class](#navigationnodecreationinformation-class) | [NavigationNodeObjectPropertyNames Class](#navigationnodeobjectpropertynames-class) |
-| [NavigationNodePropertyNames Class](#navigationnodepropertynames-class) | [NavigationObjectPropertyNames Class](#navigationobjectpropertynames-class) | [NavigationPropertyNames Class](#navigationpropertynames-class) |
-| [NewsCollection Class](#newscollection-class) | [NewsNotificationList Class](#newsnotificationlist-class) | [NgspAISettings Class](#ngspaisettings-class) |
-| [NgspDataCollection Class](#ngspdatacollection-class) | [NgspRequestParams Class](#ngsprequestparams-class) | [Nucleus Class](#nucleus-class) |
-| [ObjectSharingInformation Class](#objectsharinginformation-class) | [ObjectSharingInformationObjectPropertyNames Class](#objectsharinginformationobjectpropertynames-class) | [ObjectSharingInformationPropertyNames Class](#objectsharinginformationpropertynames-class) |
-| [ObjectSharingInformationUser Class](#objectsharinginformationuser-class) | [ObjectSharingInformationUserCollection Class](#objectsharinginformationusercollection-class) | [ObjectSharingInformationUserObjectPropertyNames Class](#objectsharinginformationuserobjectpropertynames-class) |
-| [ObjectSharingInformationUserPropertyNames Class](#objectsharinginformationuserpropertynames-class) | [ObjectSharingSettings Class](#objectsharingsettings-class) | [ObjectSharingSettingsObjectPropertyNames Class](#objectsharingsettingsobjectpropertynames-class) |
-| [ObjectSharingSettingsPropertyNames Class](#objectsharingsettingspropertynames-class) | [OneDriveItemCollection Class](#onedriveitemcollection-class) | [OpenWebOptions Enum](#openweboptions-enum) |
-| [OpenWebParameters Class](#openwebparameters-class) | [OrganizationNews Class](#organizationnews-class) | [OrganizationNewsSiteReference Class](#organizationnewssitereference-class) |
-| [OutputFileFormat Enum](#outputfileformat-enum) | [OverlayColorType Enum](#overlaycolortype-enum) | [OverlayGradientDirection Enum](#overlaygradientdirection-enum) |
-| [OwnedByMeParams Class](#ownedbymeparams-class) | [PageType Enum](#pagetype-enum) | [PeopleCollection Class](#peoplecollection-class) |
-| [PermissionKind Enum](#permissionkind-enum) | [PersonalListsProxy Class](#personallistsproxy-class) | [PickerSettings Class](#pickersettings-class) |
-| [PickerSettingsPropertyNames Class](#pickersettingspropertynames-class) | [PinnedItems Class](#pinneditems-class) | [PivotItem Class](#pivotitem-class) |
-| [Placeholder Class](#placeholder-class) | [PlaceholderV2 Class](#placeholderv2-class) | [PolicyTipUserAction Enum](#policytipuseraction-enum) |
-| [PolicyTipUserActionResult Enum](#policytipuseractionresult-enum) | [PortalAndOrgNewsSiteReference Class](#portalandorgnewssitereference-class) | [PowerPlatformEnvironment Class](#powerplatformenvironment-class) |
-| [PowerPlatformEnvironments Class](#powerplatformenvironments-class) | [Principal Class](#principal-class) | [PrincipalPropertyNames Class](#principalpropertynames-class) |
-| [PropertyValues Class](#propertyvalues-class) | [ProvisionedMigrationContainersInfo Class](#provisionedmigrationcontainersinfo-class) | [ProvisionedMigrationQueueInfo Class](#provisionedmigrationqueueinfo-class) |
-| [ProvisionedTemporaryAzureContainerInfo Class](#provisionedtemporaryazurecontainerinfo-class) | [PublishModernTemplatePayload Class](#publishmoderntemplatepayload-class) | [PublishSnippetPayload Class](#publishsnippetpayload-class) |
-| [PublishTemplateV2Payload Class](#publishtemplatev2payload-class) | [PushNotificationSubscriber Class](#pushnotificationsubscriber-class) | [PushNotificationSubscriberCollection Class](#pushnotificationsubscribercollection-class) |
-| [PushNotificationSubscriberObjectPropertyNames Class](#pushnotificationsubscriberobjectpropertynames-class) | [PushNotificationSubscriberPropertyNames Class](#pushnotificationsubscriberpropertynames-class) | [QuickAccessItemCollection Class](#quickaccessitemcollection-class) |
-| [QuickLaunchOptions Enum](#quicklaunchoptions-enum) | [RecentFileCollection Class](#recentfilecollection-class) | [RecentFilesParams Class](#recentfilesparams-class) |
-| [RecentList Class](#recentlist-class) | [RecentListCollection Class](#recentlistcollection-class) | [RecentListPropertyNames Class](#recentlistpropertynames-class) |
-| [RecentListProxy Class](#recentlistproxy-class) | [RecentSitesParams Class](#recentsitesparams-class) | [RecipientLimitsInfo Class](#recipientlimitsinfo-class) |
-| [RecommendationCollection Class](#recommendationcollection-class) | [RecycleBinItem Class](#recyclebinitem-class) | [RecycleBinItemCollection Class](#recyclebinitemcollection-class) |
-| [RecycleBinItemCollectionPropertyNames Class](#recyclebinitemcollectionpropertynames-class) | [RecycleBinItemObjectPropertyNames Class](#recyclebinitemobjectpropertynames-class) | [RecycleBinItemPropertyNames Class](#recyclebinitempropertynames-class) |
-| [RecycleBinItemState Enum](#recyclebinitemstate-enum) | [RecycleBinItemType Enum](#recyclebinitemtype-enum) | [RecycleBinOrderBy Enum](#recyclebinorderby-enum) |
-| [RecycleBinQueryInformation Class](#recyclebinqueryinformation-class) | [RegionalSettings Class](#regionalsettings-class) | [RegionalSettingsObjectPropertyNames Class](#regionalsettingsobjectpropertynames-class) |
-| [RegionalSettingsPropertyNames Class](#regionalsettingspropertynames-class) | [RelatedField Class](#relatedfield-class) | [RelatedFieldCollection Class](#relatedfieldcollection-class) |
-| [RelatedFieldObjectPropertyNames Class](#relatedfieldobjectpropertynames-class) | [RelatedFieldPropertyNames Class](#relatedfieldpropertynames-class) | [RelatedItem Class](#relateditem-class) |
-| [RelatedItemManager Class](#relateditemmanager-class) | [RelationshipDeleteBehaviorType Enum](#relationshipdeletebehaviortype-enum) | [RemoteWeb Class](#remoteweb-class) |
-| [RemoteWebObjectPropertyNames Class](#remotewebobjectpropertynames-class) | [RemoteWebPropertyNames Class](#remotewebpropertynames-class) | [RenderListContextMenuDataParameters Class](#renderlistcontextmenudataparameters-class) |
-| [RenderListDataOptions Enum](#renderlistdataoptions-enum) | [RenderListDataOverrideParameters Class](#renderlistdataoverrideparameters-class) | [RenderListDataParameters Class](#renderlistdataparameters-class) |
-| [RenderListFilterDataParameters Class](#renderlistfilterdataparameters-class) | [RenderListFormDataOptions Enum](#renderlistformdataoptions-enum) | [RenderListItemDataOptions Enum](#renderlistitemdataoptions-enum) |
-| [RequestContext Class](#requestcontext-class) | [RequestContextObjectPropertyNames Class](#requestcontextobjectpropertynames-class) | [RequestResourceConstants Class](#requestresourceconstants-class) |
-| [RequestResources Class](#requestresources-class) | [RequestType Enum](#requesttype-enum) | [RequestUserContext Class](#requestusercontext-class) |
-| [RequestUserContextObjectPropertyNames Class](#requestusercontextobjectpropertynames-class) | [RequestVariable Class](#requestvariable-class) | [RequestVariablePropertyNames Class](#requestvariablepropertynames-class) |
-| [ResourcePath Class](#resourcepath-class) | [ResourceVisualization Class](#resourcevisualization-class) | [RestrictAccessControlUpdate Class](#restrictaccesscontrolupdate-class) |
-| [RestrictContentOrgWidePolicyUpdate Class](#restrictcontentorgwidepolicyupdate-class) | [ReviewerInfo Class](#reviewerinfo-class) | [RoleAssignment Class](#roleassignment-class) |
-| [RoleAssignmentCollection Class](#roleassignmentcollection-class) | [RoleAssignmentCollectionObjectPropertyNames Class](#roleassignmentcollectionobjectpropertynames-class) | [RoleAssignmentObjectPropertyNames Class](#roleassignmentobjectpropertynames-class) |
-| [RoleAssignmentPropertyNames Class](#roleassignmentpropertynames-class) | [RoleDefinition Class](#roledefinition-class) | [RoleDefinitionBindingCollection Class](#roledefinitionbindingcollection-class) |
-| [RoleDefinitionCollection Class](#roledefinitioncollection-class) | [RoleDefinitionCreationInformation Class](#roledefinitioncreationinformation-class) | [RoleDefinitionPropertyNames Class](#roledefinitionpropertynames-class) |
-| [RoleType Enum](#roletype-enum) | [RuleOverrideOptions Enum](#ruleoverrideoptions-enum) | [RulesAssignmentModel Class](#rulesassignmentmodel-class) |
-| [RulesAssignmentModelResponse Class](#rulesassignmentmodelresponse-class) | [RulesController Class](#rulescontroller-class) | [RulesDefinition Class](#rulesdefinition-class) |
-| [RulesDefinitionGroup Class](#rulesdefinitiongroup-class) | [RulesProperties Class](#rulesproperties-class) | [RulesRisk Enum](#rulesrisk-enum) |
-| [RulesValidationAction Enum](#rulesvalidationaction-enum) | [RulesValidationController Class](#rulesvalidationcontroller-class) | [RulesValidationEntryRequest Class](#rulesvalidationentryrequest-class) |
-| [RulesValidationEntryResponse Class](#rulesvalidationentryresponse-class) | [SandboxedCodeActivationCapabilities Enum](#sandboxedcodeactivationcapabilities-enum) | [ScriptSafeDomain Class](#scriptsafedomain-class) |
-| [ScriptSafeDomainEntityData Class](#scriptsafedomainentitydata-class) | [ScriptSafeExternalEmbedding Enum](#scriptsafeexternalembedding-enum) | [ScriptTypeFactory Class](#scripttypefactory-class) |
-| [SearchBoxInNavBarType Enum](#searchboxinnavbartype-enum) | [SearchResultItemCollection Class](#searchresultitemcollection-class) | [SearchScopeType Enum](#searchscopetype-enum) |
-| [SecurableObject Class](#securableobject-class) | [SecurableObjectObjectPropertyNames Class](#securableobjectobjectpropertynames-class) | [SecurableObjectPropertyNames Class](#securableobjectpropertynames-class) |
-| [SemanticSearchEnqueueProxy Class](#semanticsearchenqueueproxy-class) | [SensitivityLabelCollection Class](#sensitivitylabelcollection-class) | [SensitivityLabelInfo Class](#sensitivitylabelinfo-class) |
-| [SensitivityLabelWorkItemType Enum](#sensitivitylabelworkitemtype-enum) | [ServerSettings Class](#serversettings-class) | [SharedWithMeItemCollection Class](#sharedwithmeitemcollection-class) |
-| [SharedWithUser Class](#sharedwithuser-class) | [SharedWithUserCollection Class](#sharedwithusercollection-class) | [SharePointIds Class](#sharepointids-class) |
-| [SharePointSharingSettings Class](#sharepointsharingsettings-class) | [SharePointSharingSettingsObjectPropertyNames Class](#sharepointsharingsettingsobjectpropertynames-class) | [SharePointSharingSettingsPropertyNames Class](#sharepointsharingsettingspropertynames-class) |
-| [SharingLinkAclState Enum](#sharinglinkaclstate-enum) | [SharingLinkData Class](#sharinglinkdata-class) | [SharingLinkInfo Class](#sharinglinkinfo-class) |
-| [SharingLinkKind Enum](#sharinglinkkind-enum) | [SharingLinkStatus Enum](#sharinglinkstatus-enum) | [SharingOperationStatusCode Enum](#sharingoperationstatuscode-enum) |
-| [SharingPermissionInformation Class](#sharingpermissioninformation-class) | [SharingPermissionInformationCollection Class](#sharingpermissioninformationcollection-class) | [SharingPermissionInformationPropertyNames Class](#sharingpermissioninformationpropertynames-class) |
-| [SharingPermissionKind Enum](#sharingpermissionkind-enum) | [SharingResult Class](#sharingresult-class) | [SharingResultObjectPropertyNames Class](#sharingresultobjectpropertynames-class) |
-| [SharingResultPropertyNames Class](#sharingresultpropertynames-class) | [SharingState Enum](#sharingstate-enum) | [SharingUserCollection Class](#sharingusercollection-class) |
-| [ShowInFiltersPaneStatus Enum](#showinfilterspanestatus-enum) | [Site Class](#site-class) | [SiteAISettings Class](#siteaisettings-class) |
-| [SiteAISettingsRequest Class](#siteaisettingsrequest-class) | [SiteObjectPropertyNames Class](#siteobjectpropertynames-class) | [SitePageCreationMode Enum](#sitepagecreationmode-enum) |
-| [SitePropertyNames Class](#sitepropertynames-class) | [SiteTemplate Class](#sitetemplate-class) | [SiteThemes Class](#sitethemes-class) |
-| [SiteUrl Class](#siteurl-class) | [SiteVersionPolicyManager Class](#siteversionpolicymanager-class) | [SiteVersionPolicyManagerObjectPropertyNames Class](#siteversionpolicymanagerobjectpropertynames-class) |
-| [SiteVersionPolicyManagerPropertyNames Class](#siteversionpolicymanagerpropertynames-class) | [SmartCache Class](#smartcache-class) | [SmartTemplateContentType Class](#smarttemplatecontenttype-class) |
-| [Snippet Class](#snippet-class) | [SPAgreementResults Class](#spagreementresults-class) | [SPAgreementsSite Class](#spagreementssite-class) |
-| [SPAgreementState Enum](#spagreementstate-enum) | [SPAIPLabelExtractionStatus Enum](#spaiplabelextractionstatus-enum) | [SPChangeActivityType Enum](#spchangeactivitytype-enum) |
-| [SPClientUtility Class](#spclientutility-class) | [SPDataLeakagePreventionStatusInfo Class](#spdataleakagepreventionstatusinfo-class) | [SPDataLeakagePreventionStatusInfoPropertyNames Class](#spdataleakagepreventionstatusinfopropertynames-class) |
-| [SpecialFolderType Enum](#specialfoldertype-enum) | [SPEffectiveInformationRightsManagementSettingsSource Enum](#speffectiveinformationrightsmanagementsettingssource-enum) | [SPFocalPoint Class](#spfocalpoint-class) |
-| [SPHSite Class](#sphsite-class) | [SPHSiteReference Class](#sphsitereference-class) | [SPImageItem Class](#spimageitem-class) |
-| [SPIndirectB2BCollabMode Enum](#spindirectb2bcollabmode-enum) | [SPInvitationCreationResult Class](#spinvitationcreationresult-class) | [SPLargeOperation Class](#splargeoperation-class) |
-| [SPLargeOperationPropertyNames Class](#splargeoperationpropertynames-class) | [SPListItemVersionChange Class](#splistitemversionchange-class) | [SPListRule Class](#splistrule-class) |
-| [SPMigrationJobStatus Class](#spmigrationjobstatus-class) | [SPMigrationJobStatusCollection Class](#spmigrationjobstatuscollection-class) | [SPMigrationJobStatusPropertyNames Class](#spmigrationjobstatuspropertynames-class) |
-| [SPMoveAndShareFileInfo Class](#spmoveandsharefileinfo-class) | [SPNavigationFlags Enum](#spnavigationflags-enum) | [SPOpenBinaryOptions Enum](#spopenbinaryoptions-enum) |
-| [SPPlaylist Class](#spplaylist-class) | [SPPlaylist_Subscriber Class](#spplaylist-subscriber-class) | [SPPlaylist_SubscriberPropertyNames Class](#spplaylist-subscriberpropertynames-class) |
-| [SPResourceEntry Class](#spresourceentry-class) | [SPResourceLCIDSource Enum](#spresourcelcidsource-enum) | [SPRuleAction Class](#spruleaction-class) |
-| [SPRuleUserInfo Class](#spruleuserinfo-class) | [SPScriptSafeDomainsCollection Class](#spscriptsafedomainscollection-class) | [SPSensivityLabelAssignmentMethod Enum](#spsensivitylabelassignmentmethod-enum) |
-| [SPSiteMembershipIndicator Enum](#spsitemembershipindicator-enum) | [SPSiteMoveState Enum](#spsitemovestate-enum) | [SPTeamChannelCapabilities Class](#spteamchannelcapabilities-class) |
-| [SPTeamsChannelType Enum](#spteamschanneltype-enum) | [SPVariantThemeType Enum](#spvariantthemetype-enum) | [SPVirusCheckStatus Enum](#spviruscheckstatus-enum) |
-| [StorageMetrics Class](#storagemetrics-class) | [StorageMetricsPropertyNames Class](#storagemetricspropertynames-class) | [SubwebQuery Class](#subwebquery-class) |
-| [SuggestedSitesParams Class](#suggestedsitesparams-class) | [SyntexCustomModelDeploymentModelInfo Class](#syntexcustommodeldeploymentmodelinfo-class) | [SyntexCustomModelDeploymentProperties Class](#syntexcustommodeldeploymentproperties-class) |
-| [SyntexCustomModelEndpointType Enum](#syntexcustommodelendpointtype-enum) | [SyntexCustomModelScenario Enum](#syntexcustommodelscenario-enum) | [SyntexCustomModelSetting Class](#syntexcustommodelsetting-class) |
-| [SyntexCustomModelTaskType Enum](#syntexcustommodeltasktype-enum) | [TabItem Class](#tabitem-class) | [TargetedSiteDetails Class](#targetedsitedetails-class) |
-| [TeamChannel Class](#teamchannel-class) | [TeamChannelManager Class](#teamchannelmanager-class) | [TeamChannelPropertyNames Class](#teamchannelpropertynames-class) |
-| [TeamSiteData Class](#teamsitedata-class) | [TeamSiteDataPropertyNames Class](#teamsitedatapropertynames-class) | [TemplateController Class](#templatecontroller-class) |
-| [TemplateFileType Enum](#templatefiletype-enum) | [TemplateMetaData Class](#templatemetadata-class) | [TemplatizationMetaData Class](#templatizationmetadata-class) |
-| [TemporaryFolderFileInfo Class](#temporaryfolderfileinfo-class) | [TenantAppInformation Class](#tenantappinformation-class) | [TenantAppInstance Class](#tenantappinstance-class) |
-| [TenantAppInstancePropertyNames Class](#tenantappinstancepropertynames-class) | [TenantAppUtility Class](#tenantapputility-class) | [TenantDataLossPreventionQuarantineSettings Class](#tenantdatalosspreventionquarantinesettings-class) |
-| [TenantDataLossPreventionQuarantineSettingsPropertyNames Class](#tenantdatalosspreventionquarantinesettingspropertynames-class) | [TenantSettings Class](#tenantsettings-class) | [TenantSettingsPropertyNames Class](#tenantsettingspropertynames-class) |
-| [TenantThemes Class](#tenantthemes-class) | [ThemeData Class](#themedata-class) | [ThemeInfo Class](#themeinfo-class) |
-| [ThemeInfoPropertyNames Class](#themeinfopropertynames-class) | [ThemeSource Enum](#themesource-enum) | [ThreadEngagementData Class](#threadengagementdata-class) |
-| [TimeZone Class](#timezone-class) | [TimeZoneCollection Class](#timezonecollection-class) | [TimeZoneInformation Class](#timezoneinformation-class) |
-| [TimeZonePropertyNames Class](#timezonepropertynames-class) | [UpdateAgreementESignConfigPayload Class](#updateagreementesignconfigpayload-class) | [UpdateAgreementMetaDataPayload Class](#updateagreementmetadatapayload-class) |
-| [UpdateAgreementStatePayload Class](#updateagreementstatepayload-class) | [UpdateTemplateInfo Class](#updatetemplateinfo-class) | [UpdateTemplateInfoV2 Class](#updatetemplateinfov2-class) |
-| [UpdateUploadedAgreementMetadataPayload Class](#updateuploadedagreementmetadatapayload-class) | [UpgradeInfo Class](#upgradeinfo-class) | [UpgradeStatus Enum](#upgradestatus-enum) |
-| [UpgradeType Enum](#upgradetype-enum) | [UploadDocumentInfo Class](#uploaddocumentinfo-class) | [UrlFieldFormatType Enum](#urlfieldformattype-enum) |
-| [UrlTarget Enum](#urltarget-enum) | [UrlZone Enum](#urlzone-enum) | [UsageInfo Class](#usageinfo-class) |
-| [User Class](#user-class) | [UserCollection Class](#usercollection-class) | [UserCreationInformation Class](#usercreationinformation-class) |
-| [UserCustomAction Class](#usercustomaction-class) | [UserCustomActionCollection Class](#usercustomactioncollection-class) | [UserCustomActionObjectPropertyNames Class](#usercustomactionobjectpropertynames-class) |
-| [UserCustomActionPropertyNames Class](#usercustomactionpropertynames-class) | [UserCustomActionRegistrationType Enum](#usercustomactionregistrationtype-enum) | [UserCustomActionScope Enum](#usercustomactionscope-enum) |
-| [UserIdInfo Class](#useridinfo-class) | [UserObjectPropertyNames Class](#userobjectpropertynames-class) | [UserPropertyNames Class](#userpropertynames-class) |
-| [UserResource Class](#userresource-class) | [UserResourceScope Enum](#userresourcescope-enum) | [UserResourceType Enum](#userresourcetype-enum) |
-| [UserSharingCapabilities Enum](#usersharingcapabilities-enum) | [ValidationActionType Enum](#validationactiontype-enum) | [VersionPolicyManager Class](#versionpolicymanager-class) |
-| [VersionPolicyManagerPropertyNames Class](#versionpolicymanagerpropertynames-class) | [VersionPolicySelectionParameters Class](#versionpolicyselectionparameters-class) | [VersionPolicyTrimMode Enum](#versionpolicytrimmode-enum) |
-| [View Class](#view-class) | [ViewCollection Class](#viewcollection-class) | [ViewCreationInformation Class](#viewcreationinformation-class) |
-| [ViewFieldCollection Class](#viewfieldcollection-class) | [ViewFieldCollectionPropertyNames Class](#viewfieldcollectionpropertynames-class) | [ViewObjectPropertyNames Class](#viewobjectpropertynames-class) |
-| [ViewPropertyNames Class](#viewpropertynames-class) | [ViewScope Enum](#viewscope-enum) | [ViewType Enum](#viewtype-enum) |
-| [Visualization Class](#visualization-class) | [VisualizationAppInfo Class](#visualizationappinfo-class) | [VisualizationAppMappedViewCollection Class](#visualizationappmappedviewcollection-class) |
-| [VisualizationAppSynchronizationResult Class](#visualizationappsynchronizationresult-class) | [VisualizationAppSynchronizationResultObjectPropertyNames Class](#visualizationappsynchronizationresultobjectpropertynames-class) | [VisualizationAppSynchronizationResultPropertyNames Class](#visualizationappsynchronizationresultpropertynames-class) |
-| [VisualizationAppSynchronizationStatus Enum](#visualizationappsynchronizationstatus-enum) | [VisualizationAppTarget Enum](#visualizationapptarget-enum) | [VisualizationField Class](#visualizationfield-class) |
-| [VisualizationStyleSet Class](#visualizationstyleset-class) | [VisualizationType Enum](#visualizationtype-enum) | [VivaConnectionsLicense Class](#vivaconnectionslicense-class) |
-| [VivaConnectionsUrlConfiguration Class](#vivaconnectionsurlconfiguration-class) | [Web Class](#web-class) | [WebCollection Class](#webcollection-class) |
-| [WebCreationInformation Class](#webcreationinformation-class) | [WebInformation Class](#webinformation-class) | [WebInformationPropertyNames Class](#webinformationpropertynames-class) |
-| [WebObjectPropertyNames Class](#webobjectpropertynames-class) | [WebPropertyNames Class](#webpropertynames-class) | [WebProxy Class](#webproxy-class) |
-| [WebRequestInfo Class](#webrequestinfo-class) | [WebResponseInfo Class](#webresponseinfo-class) | [WebTemplate Class](#webtemplate-class) |
-| [WebTemplateCollection Class](#webtemplatecollection-class) | [WebTemplatePropertyNames Class](#webtemplatepropertynames-class) | [WorkflowConfigurationCreateRequest Class](#workflowconfigurationcreaterequest-class) |
-| [WorkflowConfigurationEditRequest Class](#workflowconfigurationeditrequest-class) | [WorkflowConfigurationResponse Class](#workflowconfigurationresponse-class) | [WorkflowConfigurationSearchFilters Class](#workflowconfigurationsearchfilters-class) |
-| [FeatureScope Enum](#featurescope-enum) | [MnAGroupConnectedPreValidationCheckResult Enum](#mnagroupconnectedprevalidationcheckresult-enum) | [MnALicenseType Enum](#mnalicensetype-enum) |
-| [MnAStatusCode Enum](#mnastatuscode-enum) | [MnATenantIdentityMapCallCorrectnessCheckResult Enum](#mnatenantidentitymapcallcorrectnesscheckresult-enum) | [MnAUserLicenseCheckResult Enum](#mnauserlicensecheckresult-enum) |
-| [MnAWorkManagerContentType Enum](#mnaworkmanagercontenttype-enum) | [OrgRelationRole Enum](#orgrelationrole-enum) | [OrgRelationScenario Enum](#orgrelationscenario-enum) |
-| [OrgRelationState Enum](#orgrelationstate-enum) | [OrgRelationVerificationStatus Enum](#orgrelationverificationstatus-enum) | [PartnerCompanyIdLookupStatus Enum](#partnercompanyidlookupstatus-enum) |
-| [SPBlockDownloadFileTypeId Enum](#spblockdownloadfiletypeid-enum) | [TenantIdentityMapItemType Enum](#tenantidentitymapitemtype-enum) | [TenantIdentityMappingGroupField Enum](#tenantidentitymappinggroupfield-enum) |
-| [TenantIdentityMappingGroupType Enum](#tenantidentitymappinggrouptype-enum) | [TenantIdentityMappingUserField Enum](#tenantidentitymappinguserfield-enum) | [TenantIdentityMappingUserType Enum](#tenantidentitymappingusertype-enum) |
-| [TenantIdentityMigrationState Enum](#tenantidentitymigrationstate-enum) | [TenantIdentityMigrationStatus Enum](#tenantidentitymigrationstatus-enum) | [TenantStoreIdentityMigrationProperty Enum](#tenantstoreidentitymigrationproperty-enum) |
-| [AnalyticsUsageEntry Class](#analyticsusageentry-class) | [EventTypeId Enum](#eventtypeid-enum) | [AccessTokenOptionalClaim Class](#accesstokenoptionalclaim-class) |
-| [AccessTokenOptionalClaimPropertyNames Class](#accesstokenoptionalclaimpropertynames-class) | [NativeClient Class](#nativeclient-class) | [ClickManager Class](#clickmanager-class) |
-| [PageImpressionClient Class](#pageimpressionclient-class) | [TargetedSiteFlags Enum](#targetedsiteflags-enum) | [EngageDistributionInfo Class](#engagedistributioninfo-class) |
-| [BlockDownloadLinksFileType Enum](#blockdownloadlinksfiletype-enum) | [DocumentSharingManager Class](#documentsharingmanager-class) | [MainLinkAudience Enum](#mainlinkaudience-enum) |
-| [RemoveItemsFromSharedWithMeViewErrorCode Enum](#removeitemsfromsharedwithmeviewerrorcode-enum) | [Role Enum](#role-enum) | [SharedObjectType Enum](#sharedobjecttype-enum) |
-| [SharedWithMeViewItemRemovalResult Class](#sharedwithmeviewitemremovalresult-class) | [SharingDomainRestrictionMode Enum](#sharingdomainrestrictionmode-enum) | [SharingEntityResultReason Enum](#sharingentityresultreason-enum) |
-| [SharingLinkExpressOptions Enum](#sharinglinkexpressoptions-enum) | [SharingScope Enum](#sharingscope-enum) | [SharingSettingPolicyType Enum](#sharingsettingpolicytype-enum) |
-| [SharingVariant Enum](#sharingvariant-enum) | [UserRoleAssignment Class](#userroleassignment-class) | [UserSharingResult Class](#usersharingresult-class) |
-| [WebSharingManager Class](#websharingmanager-class) | [SiteHealthResult Class](#sitehealthresult-class) | [SiteHealthStatusType Enum](#sitehealthstatustype-enum) |
-| [SiteHealthSummary Class](#sitehealthsummary-class) | [SiteHealthSummaryPropertyNames Class](#sitehealthsummarypropertynames-class) | [ArchiveStatusType Enum](#archivestatustype-enum) |
-| [AutofillColumnInfo Class](#autofillcolumninfo-class) | [DateTimeFormat Enum](#datetimeformat-enum) | [EmailProperties Class](#emailproperties-class) |
-| [FileHandlerWopiProperties Class](#filehandlerwopiproperties-class) | [FileHandlerWopiPropertiesPropertyNames Class](#filehandlerwopipropertiespropertynames-class) | [IconSize Enum](#iconsize-enum) |
-| [JsonTheme Class](#jsontheme-class) | [KnowledgeAgentScopeMode Enum](#knowledgeagentscopemode-enum) | [LLMColumnInfo Class](#llmcolumninfo-class) |
-| [LogAppErrorResult Enum](#logapperrorresult-enum) | [PolicyLicenseUtilities Class](#policylicenseutilities-class) | [PrincipalInfo Class](#principalinfo-class) |
-| [PrincipalSource Enum](#principalsource-enum) | [PrincipalType Enum](#principaltype-enum) | [SPSocialSwitch Class](#spsocialswitch-class) |
-| [SPWOPIFrameAction Enum](#spwopiframeaction-enum) | [SyntexSiteScopeContentCenterMode Enum](#syntexsitescopecontentcentermode-enum) | [ThemingOptions Class](#themingoptions-class) |
-| [UploadStatus Class](#uploadstatus-class) | [UploadStatusPropertyNames Class](#uploadstatuspropertynames-class) | [Utility Class](#utility-class) |
-| [WebAppExtUrlPair Class](#webappexturlpair-class) | [WebAppUrlsByAction Class](#webappurlsbyaction-class) | [WikiPageCreationInformation Class](#wikipagecreationinformation-class) |
-| [WopiHostUtility Class](#wopihostutility-class) | [WopiProperties Class](#wopiproperties-class) | [WopiPropertiesPropertyNames Class](#wopipropertiespropertynames-class) |
-| [WopiWebAppProperties Class](#wopiwebappproperties-class) | [LimitedWebPartManager Class](#limitedwebpartmanager-class) | [LimitedWebPartManagerObjectPropertyNames Class](#limitedwebpartmanagerobjectpropertynames-class) |
-| [LimitedWebPartManagerPropertyNames Class](#limitedwebpartmanagerpropertynames-class) | [PersonalizationScope Enum](#personalizationscope-enum) | [TileData Class](#tiledata-class) |
-| [WebPart Class](#webpart-class) | [WebPartDefinition Class](#webpartdefinition-class) | [WebPartDefinitionCollection Class](#webpartdefinitioncollection-class) |
-| [WebPartDefinitionObjectPropertyNames Class](#webpartdefinitionobjectpropertynames-class) | [WebPartDefinitionPropertyNames Class](#webpartdefinitionpropertynames-class) | [WebPartExportMode Enum](#webpartexportmode-enum) |
-| [WebPartObjectPropertyNames Class](#webpartobjectpropertynames-class) | [WebPartPropertyNames Class](#webpartpropertynames-class) | [WorkflowAssociation Class](#workflowassociation-class) |
-| [WorkflowAssociationCollection Class](#workflowassociationcollection-class) | [WorkflowAssociationCreationInformation Class](#workflowassociationcreationinformation-class) | [WorkflowAssociationPropertyNames Class](#workflowassociationpropertynames-class) |
-| [WorkflowTemplate Class](#workflowtemplate-class) | [WorkflowTemplateCollection Class](#workflowtemplatecollection-class) | [WorkflowTemplatePropertyNames Class](#workflowtemplatepropertynames-class) |
-| [DependencyPropertyType Enum](#dependencypropertytype-enum) | [HostedApp Class](#hostedapp-class) | [HostedAppAddResponse Class](#hostedappaddresponse-class) |
-| [HostedAppAddResponsePropertyNames Class](#hostedappaddresponsepropertynames-class) | [HostedAppsManager Class](#hostedappsmanager-class) | [Spfx3rdPartyCustomPrincipalInfo Class](#spfx3rdpartycustomprincipalinfo-class) |
-| [Spfx3rdPartyCustomPrincipalInfoPropertyNames Class](#spfx3rdpartycustomprincipalinfopropertynames-class) | [StorageEntity Class](#storageentity-class) | [StorageEntityPropertyNames Class](#storageentitypropertynames-class) |
-| [CommentsDisabledScope Enum](#commentsdisabledscope-enum) | [SPActiveContainerCollection Class](#spactivecontainercollection-class) | [SPActiveContainerMemberProperties Class](#spactivecontainermemberproperties-class) |
-| [SPActiveContainerProperties Class](#spactivecontainerproperties-class) | [SPContainerReadOnlyReason Enum](#spcontainerreadonlyreason-enum) | [TemplateAPI Class](#templateapi-class) |
-| [DocumentField Class](#documentfield-class) | [Template Class](#template-class) | [AddTemplateFieldsRequest Class](#addtemplatefieldsrequest-class) |
-| [CreateTemplateRequest Class](#createtemplaterequest-class) | [CreateTemplateUsingStreamRequest Class](#createtemplateusingstreamrequest-class) | [DocumentLocation Class](#documentlocation-class) |
-| [FieldInput Class](#fieldinput-class) | [FieldsVersionType Enum](#fieldsversiontype-enum) | [FieldUpdate Class](#fieldupdate-class) |
-| [FileReference Class](#filereference-class) | [UpdateTemplateFieldRequest Class](#updatetemplatefieldrequest-class) | [ContentControlStdContent Class](#contentcontrolstdcontent-class) |
-| [ShortcutInformation Class](#shortcutinformation-class) | [NewsSourceType Enum](#newssourcetype-enum) | [OOBContentChoice Enum](#oobcontentchoice-enum) |
-| [VivaExperienceType Enum](#vivaexperiencetype-enum) | [AddAuditTrailEntryModel Class](#addaudittrailentrymodel-class) | [CancelAgreementModel Class](#cancelagreementmodel-class) |
-| [CompleteAgreementModelV4 Class](#completeagreementmodelv4-class) | [CreateAgreementModelV2 Class](#createagreementmodelv2-class) | [DeclineAgreementModel Class](#declineagreementmodel-class) |
-| [InitializeAgreementModel Class](#initializeagreementmodel-class) | [InitializeWriteBackModel Class](#initializewritebackmodel-class) | [SignAgreementModel Class](#signagreementmodel-class) |
-| [UpdateAuditTrailEntryModel Class](#updateaudittrailentrymodel-class) | [UpdateWriteBackFileModel Class](#updatewritebackfilemodel-class) | [WriteBackLocationModel Class](#writebacklocationmodel-class) |
-| [ErrorCode Enum](#errorcode-enum) | [FileStatus Class](#filestatus-class) | [FileStatusPropertyNames Class](#filestatuspropertynames-class) |
-| [RemovedStatus Class](#removedstatus-class) | [RemovedStatusPropertyNames Class](#removedstatuspropertynames-class) | [GroupSiteRelationship Enum](#groupsiterelationship-enum) |
-| [BaseGptRequestOptions Class](#basegptrequestoptions-class) | [BaseGptResponse Class](#basegptresponse-class) | [ChatGptRequestOptions Class](#chatgptrequestoptions-class) |
-| [ChatGptResponse Class](#chatgptresponse-class) | [ChatGptResponseChoice Class](#chatgptresponsechoice-class) | [ChatMessageRole Enum](#chatmessagerole-enum) |
-| [ContentPart Class](#contentpart-class) | [GptAsyncExecuteResponse Class](#gptasyncexecuteresponse-class) | [GptAsyncSubmitResponse Class](#gptasyncsubmitresponse-class) |
-| [GptEmbeddingsRequestOptions Class](#gptembeddingsrequestoptions-class) | [GptEmbeddingsResponse Class](#gptembeddingsresponse-class) | [GptEmbeddingsResponseData Class](#gptembeddingsresponsedata-class) |
-| [GptRequestOptions Class](#gptrequestoptions-class) | [GptResponse Class](#gptresponse-class) | [GptResponseChoice Class](#gptresponsechoice-class) |
-| [GptResponseUsage Class](#gptresponseusage-class) | [ImageContentPart Class](#imagecontentpart-class) | [ImageUrl Class](#imageurl-class) |
-| [MessageEntry Class](#messageentry-class) | [PromptTokenDetails Class](#prompttokendetails-class) | [StickyRoutingOptions Class](#stickyroutingoptions-class) |
-| [TextContentPart Class](#textcontentpart-class) | [DocumentPublishRequest Class](#documentpublishrequest-class) | [DocumentPublishResponse Class](#documentpublishresponse-class) |
-| [DocumentUnpublishRequest Class](#documentunpublishrequest-class) | [DocumentUnpublishResponse Class](#documentunpublishresponse-class) | [SiteCollectionAppCatalogAllowedCollection Class](#sitecollectionappcatalogallowedcollection-class) |
-| [SiteCollectionAppCatalogAllowedItem Class](#sitecollectionappcatalogalloweditem-class) | [SiteCollectionAppCatalogAllowedItemPropertyNames Class](#sitecollectionappcatalogalloweditempropertynames-class) | [SiteCollectionCorporateCatalogAccessor Class](#sitecollectioncorporatecatalogaccessor-class) |
-| [SPAddinInstanceInfo Class](#spaddininstanceinfo-class) | [SPAddinPermissionFailedInfo Class](#spaddinpermissionfailedinfo-class) | [SPAddinPermissionInfo Class](#spaddinpermissioninfo-class) |
-| [SPAddinPermissionRequest Class](#spaddinpermissionrequest-class) | [SPAddinPermissionResponse Class](#spaddinpermissionresponse-class) | [SPAddinPrincipalInfo Class](#spaddinprincipalinfo-class) |
-| [SPAppAddAndDeployResponseInfomation Class](#spappaddanddeployresponseinfomation-class) | [SPAvailableAddinsResponse Class](#spavailableaddinsresponse-class) | [SPErrorWithServerRelativeUrl Class](#sperrorwithserverrelativeurl-class) |
-| [SPFailToTriggerUninstallAddinJobResponse Class](#spfailtotriggeruninstalladdinjobresponse-class) | [SPGetAddinPrincipalsResponse Class](#spgetaddinprincipalsresponse-class) | [SPSiteCollectionScopedPermissionInfo Class](#spsitecollectionscopedpermissioninfo-class) |
-| [SPStoreAppCreateByIdInformation Class](#spstoreappcreatebyidinformation-class) | [SPStoreAppRequestInformation Class](#spstoreapprequestinformation-class) | [SPStoreAppResponseInformation Class](#spstoreappresponseinformation-class) |
-| [SPTenantScopedPermissionInfo Class](#sptenantscopedpermissioninfo-class) | [SPTriggeredUninstallAddinJobResponse Class](#sptriggereduninstalladdinjobresponse-class) | [SPUninstallAddinErrorDetail Class](#spuninstalladdinerrordetail-class) |
-| [SPUninstallAddinJobDetail Class](#spuninstalladdinjobdetail-class) | [SPUninstallAddinResponse Class](#spuninstalladdinresponse-class) | [StoreAppCreationInformation Class](#storeappcreationinformation-class) |
-| [TeamsPackageDownload Class](#teamspackagedownload-class) | [TenantCorporateCatalogAccessor Class](#tenantcorporatecatalogaccessor-class) | [TenantCorporateCatalogAccessorObjectPropertyNames Class](#tenantcorporatecatalogaccessorobjectpropertynames-class) |
-| [NavigationSource Enum](#navigationsource-enum) | [Document Class](#document-class) | [DocumentReference Class](#documentreference-class) |
-| [Folder Class](#folder-class) | [Item Class](#item-class) | [ItemReference Class](#itemreference-class) |
-| [ItemsList Class](#itemslist-class) | [Library Class](#library-class) | [NavigatableItem Class](#navigatableitem-class) |
-| [NewsArticle Class](#newsarticle-class) | [NewsSourceType Enum](#newssourcetype-enum) | [NewsType Enum](#newstype-enum) |
-| [Person Class](#person-class) | [PersonReference Class](#personreference-class) | [SerializableType Class](#serializabletype-class) |
-| [SPOSite Class](#sposite-class) | [SPOSiteReference Class](#spositereference-class) | [SPOSocialListFollowedSiteItem Class](#sposociallistfollowedsiteitem-class) |
-| [AppDetails Class](#appdetails-class) | [AppDetailsPropertyNames Class](#appdetailspropertynames-class) | [AppIconInfo Class](#appiconinfo-class) |
-| [AppIconInfoPropertyNames Class](#appiconinfopropertynames-class) | [HomeSiteConfigurationParam Class](#homesiteconfigurationparam-class) | [TargetedLicenseType Enum](#targetedlicensetype-enum) |
-| [SPSharingWorkItemAuthCryptoProvider Class](#spsharingworkitemauthcryptoprovider-class) | [BAAAErrorCode Enum](#baaaerrorcode-enum) | [BAAATaskConcurrencePolicy Enum](#baaataskconcurrencepolicy-enum) |
-| [BAAATaskType Enum](#baaatasktype-enum) | [ItemProviderType Enum](#itemprovidertype-enum) | [ResponseStatus Enum](#responsestatus-enum) |
-| [OperationType Enum](#operationtype-enum) | [SmartCacheItem Class](#smartcacheitem-class) | [SmartCacheItemPropertyNames Class](#smartcacheitempropertynames-class) |
-| [SPStartUtilitiesProxy Class](#spstartutilitiesproxy-class) | [TenantCdnUrl Class](#tenantcdnurl-class) | [SiteScriptStore Enum](#sitescriptstore-enum) |
-| [ModuleLink Class](#modulelink-class) | [ResourceManifestInformation Class](#resourcemanifestinformation-class) | [ResourceManifestInformationPropertyNames Class](#resourcemanifestinformationpropertynames-class) |
+| [ReportTimeWindow Enum](#reporttimewindow-enum) | [AgreementsSolutionBillingOperation Enum](#agreementssolutionbillingoperation-enum) | [ApprovalsController Class](#approvalscontroller-class) |
+| [ApproveItemApprovalRequestPayload Class](#approveitemapprovalrequestpayload-class) | [CancelItemApprovalRequestPayload Class](#cancelitemapprovalrequestpayload-class) | [CreateItemApprovalRequestPayload Class](#createitemapprovalrequestpayload-class) |
+| [FieldCreationParameters Class](#fieldcreationparameters-class) | [FieldInsertionItem Class](#fieldinsertionitem-class) | [FieldInsertionPayload Class](#fieldinsertionpayload-class) |
+| [FieldItemInsertionDetails Class](#fielditeminsertiondetails-class) | [RejectItemApprovalRequestPayload Class](#rejectitemapprovalrequestpayload-class) | [TemplateCreationParameters Class](#templatecreationparameters-class) |
+| [ClientPeoplePickerQueryParameters Class](#clientpeoplepickerqueryparameters-class) | [ClientPeoplePickerWebServiceInterface Class](#clientpeoplepickerwebserviceinterface-class) | [PeoplePickerQuerySettings Class](#peoplepickerquerysettings-class) |
+| [PickerEntityInformation Class](#pickerentityinformation-class) | [PickerEntityInformationPropertyNames Class](#pickerentityinformationpropertynames-class) | [PickerEntityInformationRequest Class](#pickerentityinformationrequest-class) |
+| [SPACSServicePrincipalInfo Class](#spacsserviceprincipalinfo-class) | [BaselineSecurityModeThirdPartyAppHPASetting Class](#baselinesecuritymodethirdpartyapphpasetting-class) | [JITDlpExecutionMode Enum](#jitdlpexecutionmode-enum) |
+| [SPJitDlpPolicyData Class](#spjitdlppolicydata-class) | [OrgAssetsLibraryConfigParam Class](#orgassetslibraryconfigparam-class) | [BusinessAppMigrationOperationStatus Enum](#businessappmigrationoperationstatus-enum) |
+| [AccessRequests Class](#accessrequests-class) | [AddFieldOptions Enum](#addfieldoptions-enum) | [AdditionalAccessStatus Enum](#additionalaccessstatus-enum) |
+| [AdditionalAccessStatusResponseCode Enum](#additionalaccessstatusresponsecode-enum) | [AgreementController Class](#agreementcontroller-class) | [AgreementCountryResponse Class](#agreementcountryresponse-class) |
+| [AgreementDataPair Class](#agreementdatapair-class) | [AgreementDocument Class](#agreementdocument-class) | [AgreementDocumentsInfo Class](#agreementdocumentsinfo-class) |
+| [AgreementImportData Class](#agreementimportdata-class) | [AgreementLocation Class](#agreementlocation-class) | [AgreementLocationData Class](#agreementlocationdata-class) |
+| [AgreementMetaData Class](#agreementmetadata-class) | [AgreementPermissionsController Class](#agreementpermissionscontroller-class) | [AgreementPermissionsData Class](#agreementpermissionsdata-class) |
+| [AgreementReportBaseData Class](#agreementreportbasedata-class) | [AgreementReportFilter Class](#agreementreportfilter-class) | [AgreementReportsController Class](#agreementreportscontroller-class) |
+| [AgreementSearchParameters Class](#agreementsearchparameters-class) | [AgreementsSolutionEnabledSitesResponse Class](#agreementssolutionenabledsitesresponse-class) | [AgreementsSolutionFileContext Class](#agreementssolutionfilecontext-class) |
+| [AgreementSummaryData Class](#agreementsummarydata-class) | [AgreementWorkFlowResponse Class](#agreementworkflowresponse-class) | [Alert Class](#alert-class) |
+| [AlertCollection Class](#alertcollection-class) | [AlertCreationInformation Class](#alertcreationinformation-class) | [AlertDeliveryChannel Enum](#alertdeliverychannel-enum) |
+| [AlertEventType Enum](#alerteventtype-enum) | [AlertFrequency Enum](#alertfrequency-enum) | [AlertObjectPropertyNames Class](#alertobjectpropertynames-class) |
+| [AlertPropertyNames Class](#alertpropertynames-class) | [AlertStatus Enum](#alertstatus-enum) | [AlertType Enum](#alerttype-enum) |
+| [AlternateUrl Class](#alternateurl-class) | [AlternateUrlPropertyNames Class](#alternateurlpropertynames-class) | [AnonymousLinkType Enum](#anonymouslinktype-enum) |
+| [App Class](#app-class) | [AppCatalog Class](#appcatalog-class) | [AppConfiguration Class](#appconfiguration-class) |
+| [AppConfigurationPropertyNames Class](#appconfigurationpropertynames-class) | [AppInstance Class](#appinstance-class) | [AppInstanceErrorDetails Class](#appinstanceerrordetails-class) |
+| [AppInstanceErrorDetailsPropertyNames Class](#appinstanceerrordetailspropertynames-class) | [AppInstanceErrorSource Enum](#appinstanceerrorsource-enum) | [AppInstanceErrorType Enum](#appinstanceerrortype-enum) |
+| [AppInstancePropertyNames Class](#appinstancepropertynames-class) | [AppInstanceStatus Enum](#appinstancestatus-enum) | [AppLicense Class](#applicense-class) |
+| [AppLicenseCollection Class](#applicensecollection-class) | [AppLicenseType Enum](#applicensetype-enum) | [AppPrincipal Class](#appprincipal-class) |
+| [AppPrincipalConfiguration Class](#appprincipalconfiguration-class) | [AppPrincipalCredential Class](#appprincipalcredential-class) | [AppPrincipalCredentialReference Class](#appprincipalcredentialreference-class) |
+| [AppPrincipalIdentityProvider Class](#appprincipalidentityprovider-class) | [AppPrincipalManager Class](#appprincipalmanager-class) | [AppPrincipalName Class](#appprincipalname-class) |
+| [AppPrincipalPropertyNames Class](#appprincipalpropertynames-class) | [AppProperties Class](#appproperties-class) | [AppPropertyNames Class](#apppropertynames-class) |
+| [ApprovalRequest Class](#approvalrequest-class) | [ApprovalRequestPropertyNames Class](#approvalrequestpropertynames-class) | [Approvals Class](#approvals-class) |
+| [ApprovalsCreateRequestParameters Class](#approvalscreaterequestparameters-class) | [ApprovalsManager Class](#approvalsmanager-class) | [ApprovalsProperties Class](#approvalsproperties-class) |
+| [ApproverSource Enum](#approversource-enum) | [AppSettingsInTeams Class](#appsettingsinteams-class) | [AppSiteContext Class](#appsitecontext-class) |
+| [AppSiteContextUtility Class](#appsitecontextutility-class) | [AppStatus Enum](#appstatus-enum) | [AppTile Class](#apptile-class) |
+| [AppTileCollection Class](#apptilecollection-class) | [AppTileProperties Class](#apptileproperties-class) | [AppTilePropertyNames Class](#apptilepropertynames-class) |
+| [AppType Enum](#apptype-enum) | [AppViewCreationInfo Class](#appviewcreationinfo-class) | [ArchiveStatus Enum](#archivestatus-enum) |
+| [AsyncReadJobInfo Class](#asyncreadjobinfo-class) | [AsyncReadOptions Class](#asyncreadoptions-class) | [Attachment Class](#attachment-class) |
+| [AttachmentCollection Class](#attachmentcollection-class) | [AttachmentCreationInformation Class](#attachmentcreationinformation-class) | [AttachmentPropertyNames Class](#attachmentpropertynames-class) |
+| [Audience Class](#audience-class) | [Audit Class](#audit-class) | [AuditMaskType Enum](#auditmasktype-enum) |
+| [AuditPropertyNames Class](#auditpropertynames-class) | [AutoLabellingWorkInformation Class](#autolabellingworkinformation-class) | [BasePermissions Class](#basepermissions-class) |
+| [BaseRequestParams Class](#baserequestparams-class) | [BaseType Enum](#basetype-enum) | [BrandCenter Class](#brandcenter-class) |
+| [BrandCenterConfiguration Class](#brandcenterconfiguration-class) | [BrandFontFileDeleteResult Class](#brandfontfiledeleteresult-class) | [Broker Class](#broker-class) |
+| [BrowserFileHandling Enum](#browserfilehandling-enum) | [BUSettingsConfigurationController Class](#busettingsconfigurationcontroller-class) | [CAAEFieldElement Class](#caaefieldelement-class) |
+| [CAAESnippetElement Class](#caaesnippetelement-class) | [CAFieldValue Class](#cafieldvalue-class) | [CalendarType Enum](#calendartype-enum) |
+| [CamlQuery Class](#camlquery-class) | [CampaignCommunicationEntity Class](#campaigncommunicationentity-class) | [CampaignEntity Class](#campaignentity-class) |
+| [CampaignSummary Class](#campaignsummary-class) | [CampaignUserInfo Class](#campaignuserinfo-class) | [Change Class](#change-class) |
+| [ChangeAlert Class](#changealert-class) | [ChangeAlertPropertyNames Class](#changealertpropertynames-class) | [ChangeAppConsentPrincipal Class](#changeappconsentprincipal-class) |
+| [ChangeAppConsentPrincipalPropertyNames Class](#changeappconsentprincipalpropertynames-class) | [ChangeCollection Class](#changecollection-class) | [ChangeCollectionPropertyNames Class](#changecollectionpropertynames-class) |
+| [ChangeContentType Class](#changecontenttype-class) | [ChangeContentTypePropertyNames Class](#changecontenttypepropertynames-class) | [ChangeField Class](#changefield-class) |
+| [ChangeFieldPropertyNames Class](#changefieldpropertynames-class) | [ChangeFile Class](#changefile-class) | [ChangeFilePropertyNames Class](#changefilepropertynames-class) |
+| [ChangeFolder Class](#changefolder-class) | [ChangeFolderPropertyNames Class](#changefolderpropertynames-class) | [ChangeGroup Class](#changegroup-class) |
+| [ChangeGroupPropertyNames Class](#changegrouppropertynames-class) | [ChangeItem Class](#changeitem-class) | [ChangeItemPropertyNames Class](#changeitempropertynames-class) |
+| [ChangeList Class](#changelist-class) | [ChangeListObjectPropertyNames Class](#changelistobjectpropertynames-class) | [ChangeListPropertyNames Class](#changelistpropertynames-class) |
+| [ChangeLogItemQuery Class](#changelogitemquery-class) | [ChangePropertyNames Class](#changepropertynames-class) | [ChangeQuery Class](#changequery-class) |
+| [ChangeSite Class](#changesite-class) | [ChangeToken Class](#changetoken-class) | [ChangeType Enum](#changetype-enum) |
+| [ChangeUser Class](#changeuser-class) | [ChangeUserPropertyNames Class](#changeuserpropertynames-class) | [ChangeView Class](#changeview-class) |
+| [ChangeViewPropertyNames Class](#changeviewpropertynames-class) | [ChangeWeb Class](#changeweb-class) | [ChangeWebPropertyNames Class](#changewebpropertynames-class) |
+| [ChannelCapabilities Class](#channelcapabilities-class) | [CheckedOutFile Class](#checkedoutfile-class) | [CheckedOutFileCollection Class](#checkedoutfilecollection-class) |
+| [CheckedOutFileObjectPropertyNames Class](#checkedoutfileobjectpropertynames-class) | [CheckedOutFilePropertyNames Class](#checkedoutfilepropertynames-class) | [CheckinType Enum](#checkintype-enum) |
+| [CheckOutType Enum](#checkouttype-enum) | [ChoiceFormatType Enum](#choiceformattype-enum) | [ClassificationResult Class](#classificationresult-class) |
+| [ClientContext Class](#clientcontext-class) | [CoAuthConfiguration Class](#coauthconfiguration-class) | [CoAuthConnectivityUpdateReason Enum](#coauthconnectivityupdatereason-enum) |
+| [ColumnTypeInfo Class](#columntypeinfo-class) | [CompatibilityRange Class](#compatibilityrange-class) | [ConfigurationData Class](#configurationdata-class) |
+| [ConfiguredUserInfo Class](#configureduserinfo-class) | [ContentAssemblyFileInfo Class](#contentassemblyfileinfo-class) | [ContentAssemblyFormAnswer Class](#contentassemblyformanswer-class) |
+| [ContentAssemblyModernTemplateColumnsMappingInfo Class](#contentassemblymoderntemplatecolumnsmappinginfo-class) | [ContentControlInfo Class](#contentcontrolinfo-class) | [ContentSolution Class](#contentsolution-class) |
+| [ContentSolutionObjectPropertyNames Class](#contentsolutionobjectpropertynames-class) | [ContentType Class](#contenttype-class) | [ContentTypeCollection Class](#contenttypecollection-class) |
+| [ContentTypeCreationInformation Class](#contenttypecreationinformation-class) | [ContentTypeId Class](#contenttypeid-class) | [ContentTypeObjectPropertyNames Class](#contenttypeobjectpropertynames-class) |
+| [ContentTypePropertyNames Class](#contenttypepropertynames-class) | [CopyJobProgress Class](#copyjobprogress-class) | [CopyMigrationInfo Class](#copymigrationinfo-class) |
+| [CopyMigrationOptions Class](#copymigrationoptions-class) | [CopySourceInfo Class](#copysourceinfo-class) | [CountByDate Class](#countbydate-class) |
+| [CreatableItemInfo Class](#creatableiteminfo-class) | [CreatableItemInfoCollection Class](#creatableiteminfocollection-class) | [CreatablesInfo Class](#creatablesinfo-class) |
+| [CreatablesInfoPropertyNames Class](#creatablesinfopropertynames-class) | [CreateAgreementFolderInfo Class](#createagreementfolderinfo-class) | [CreateHVCSItemApprovalRequestParameters Class](#createhvcsitemapprovalrequestparameters-class) |
+| [CreateTemplateResponse Class](#createtemplateresponse-class) | [CurrencyInformation Class](#currencyinformation-class) | [CurrencyInformationCollection Class](#currencyinformationcollection-class) |
+| [CurrencyList Class](#currencylist-class) | [CustomActionElement Class](#customactionelement-class) | [CustomActionElementCollection Class](#customactionelementcollection-class) |
+| [CustomerKeyInfo Class](#customerkeyinfo-class) | [CustomerKeyStatus Enum](#customerkeystatus-enum) | [CustomerKeyStatusInfo Class](#customerkeystatusinfo-class) |
+| [CustomerKeyVaultInfo Class](#customerkeyvaultinfo-class) | [CustomerKeyVaultKeyType Enum](#customerkeyvaultkeytype-enum) | [CustomerRecoveryKeyMode Enum](#customerrecoverykeymode-enum) |
+| [CustomizedFormsPage Class](#customizedformspage-class) | [CustomizedFormsPageCollection Class](#customizedformspagecollection-class) | [CustomizedPageStatus Enum](#customizedpagestatus-enum) |
+| [DashboardItem Class](#dashboarditem-class) | [DashboardItemInfo Class](#dashboarditeminfo-class) | [DateTimeFieldFormatType Enum](#datetimefieldformattype-enum) |
+| [DateTimeFieldFriendlyFormatType Enum](#datetimefieldfriendlyformattype-enum) | [DesktopSettings Class](#desktopsettings-class) | [DestinationLibraryInfo Class](#destinationlibraryinfo-class) |
+| [DeviationAnalysisRule Class](#deviationanalysisrule-class) | [DeviationAnalysisRulesController Class](#deviationanalysisrulescontroller-class) | [DlpPolicyTip Class](#dlppolicytip-class) |
+| [DlpPolicyTipPropertyNames Class](#dlppolicytippropertynames-class) | [DocumentGenerationInfo Class](#documentgenerationinfo-class) | [DocumentLibraryInformation Class](#documentlibraryinformation-class) |
+| [DocumentLocation Class](#documentlocation-class) | [DocumentTemplateType Enum](#documenttemplatetype-enum) | [DraftVisibilityType Enum](#draftvisibilitytype-enum) |
+| [EffectiveBasePermissions Class](#effectivebasepermissions-class) | [EffectiveInformationRightsManagementSettings Class](#effectiveinformationrightsmanagementsettings-class) | [EffectiveInformationRightsManagementSettingsPropertyNames Class](#effectiveinformationrightsmanagementsettingspropertynames-class) |
+| [EmployeeEngagement Class](#employeeengagement-class) | [EncryptionOption Class](#encryptionoption-class) | [EnqueueJobInformation Class](#enqueuejobinformation-class) |
+| [EnqueueJobStatus Enum](#enqueuejobstatus-enum) | [eSign Class](#esign-class) | [eSignInternal Class](#esigninternal-class) |
+| [eSignSelectedWriteBackInternal Class](#esignselectedwritebackinternal-class) | [EventReceiverDefinition Class](#eventreceiverdefinition-class) | [EventReceiverDefinitionCollection Class](#eventreceiverdefinitioncollection-class) |
+| [EventReceiverDefinitionCreationInformation Class](#eventreceiverdefinitioncreationinformation-class) | [EventReceiverDefinitionPropertyNames Class](#eventreceiverdefinitionpropertynames-class) | [EventReceiverSynchronization Enum](#eventreceiversynchronization-enum) |
+| [EventReceiverType Enum](#eventreceivertype-enum) | [ExceptionDetails Class](#exceptiondetails-class) | [ExternalAppPrincipalCreationParameters Class](#externalappprincipalcreationparameters-class) |
+| [FavoritedItemsParams Class](#favoriteditemsparams-class) | [FavoriteItemCollection Class](#favoriteitemcollection-class) | [FavoriteListHomeItem Class](#favoritelisthomeitem-class) |
+| [FavoriteLists Class](#favoritelists-class) | [FavoriteListsSubstrate Class](#favoritelistssubstrate-class) | [Feature Class](#feature-class) |
+| [FeatureCollection Class](#featurecollection-class) | [FeatureDefinitionScope Enum](#featuredefinitionscope-enum) | [FeaturePropertyNames Class](#featurepropertynames-class) |
+| [Field Class](#field-class) | [FieldCalculated Class](#fieldcalculated-class) | [FieldCalculatedErrorValue Class](#fieldcalculatederrorvalue-class) |
+| [FieldCalculatedPropertyNames Class](#fieldcalculatedpropertynames-class) | [FieldChoice Class](#fieldchoice-class) | [FieldChoicePropertyNames Class](#fieldchoicepropertynames-class) |
+| [FieldCollection Class](#fieldcollection-class) | [FieldCollectionPropertyNames Class](#fieldcollectionpropertynames-class) | [FieldComputed Class](#fieldcomputed-class) |
+| [FieldComputedPropertyNames Class](#fieldcomputedpropertynames-class) | [FieldCurrency Class](#fieldcurrency-class) | [FieldCurrencyPropertyNames Class](#fieldcurrencypropertynames-class) |
+| [FieldDateTime Class](#fielddatetime-class) | [FieldDateTimePropertyNames Class](#fielddatetimepropertynames-class) | [FieldGeolocation Class](#fieldgeolocation-class) |
+| [FieldGeolocationValue Class](#fieldgeolocationvalue-class) | [FieldGuid Class](#fieldguid-class) | [FieldIndexStatus Enum](#fieldindexstatus-enum) |
+| [FieldLink Class](#fieldlink-class) | [FieldLinkCollection Class](#fieldlinkcollection-class) | [FieldLinkCreationInformation Class](#fieldlinkcreationinformation-class) |
+| [FieldLinkPropertyNames Class](#fieldlinkpropertynames-class) | [FieldLocation Class](#fieldlocation-class) | [FieldLookup Class](#fieldlookup-class) |
+| [FieldLookupPropertyNames Class](#fieldlookuppropertynames-class) | [FieldLookupValue Class](#fieldlookupvalue-class) | [FieldMultiChoice Class](#fieldmultichoice-class) |
+| [FieldMultiChoicePropertyNames Class](#fieldmultichoicepropertynames-class) | [FieldMultiLineText Class](#fieldmultilinetext-class) | [FieldMultiLineTextPropertyNames Class](#fieldmultilinetextpropertynames-class) |
+| [FieldNumber Class](#fieldnumber-class) | [FieldNumberPropertyNames Class](#fieldnumberpropertynames-class) | [FieldObjectPropertyNames Class](#fieldobjectpropertynames-class) |
+| [FieldPropertyNames Class](#fieldpropertynames-class) | [FieldRatingScale Class](#fieldratingscale-class) | [FieldRatingScalePropertyNames Class](#fieldratingscalepropertynames-class) |
+| [FieldRatingScaleQuestionAnswer Class](#fieldratingscalequestionanswer-class) | [FieldStringValues Class](#fieldstringvalues-class) | [FieldText Class](#fieldtext-class) |
+| [FieldTextPropertyNames Class](#fieldtextpropertynames-class) | [FieldThumbnail Class](#fieldthumbnail-class) | [FieldType Enum](#fieldtype-enum) |
+| [FieldUrl Class](#fieldurl-class) | [FieldUrlPropertyNames Class](#fieldurlpropertynames-class) | [FieldUrlValue Class](#fieldurlvalue-class) |
+| [FieldUser Class](#fielduser-class) | [FieldUserPropertyNames Class](#fielduserpropertynames-class) | [FieldUserSelectionMode Enum](#fielduserselectionmode-enum) |
+| [FieldUserValue Class](#fielduservalue-class) | [FieldValuesWithUrl Class](#fieldvalueswithurl-class) | [File Class](#file-class) |
+| [FileArchiveStatus Enum](#filearchivestatus-enum) | [FileCollection Class](#filecollection-class) | [FileCollectionAddParameters Class](#filecollectionaddparameters-class) |
+| [FileCreationInformation Class](#filecreationinformation-class) | [FileDeleteParameters Class](#filedeleteparameters-class) | [FileLevel Enum](#filelevel-enum) |
+| [FileObjectPropertyNames Class](#fileobjectpropertynames-class) | [FilePropertyNames Class](#filepropertynames-class) | [FileSaveBinaryInformation Class](#filesavebinaryinformation-class) |
+| [FileSystemObjectType Enum](#filesystemobjecttype-enum) | [FileVersion Class](#fileversion-class) | [FileVersionBatchDeleteMode Enum](#fileversionbatchdeletemode-enum) |
+| [FileVersionBatchDeleteParameters Class](#fileversionbatchdeleteparameters-class) | [FileVersionCollection Class](#fileversioncollection-class) | [FileVersionEvent Class](#fileversionevent-class) |
+| [FileVersionEventCollection Class](#fileversioneventcollection-class) | [FileVersionEventPropertyNames Class](#fileversioneventpropertynames-class) | [FileVersionEventType Enum](#fileversioneventtype-enum) |
+| [FileVersionObjectPropertyNames Class](#fileversionobjectpropertynames-class) | [FileVersionPropertyNames Class](#fileversionpropertynames-class) | [FlowSynchronizationResult Class](#flowsynchronizationresult-class) |
+| [FlowSynchronizationResultPropertyNames Class](#flowsynchronizationresultpropertynames-class) | [FlowSynchronizationStatus Enum](#flowsynchronizationstatus-enum) | [Folder Class](#folder-class) |
+| [FolderCollection Class](#foldercollection-class) | [FolderCollectionAddParameters Class](#foldercollectionaddparameters-class) | [FolderColoringInformation Class](#foldercoloringinformation-class) |
+| [FolderDeleteParameters Class](#folderdeleteparameters-class) | [FolderObjectPropertyNames Class](#folderobjectpropertynames-class) | [FolderPropertyNames Class](#folderpropertynames-class) |
+| [FollowedSitesParams Class](#followedsitesparams-class) | [FontOption Class](#fontoption-class) | [FontPackageCreationParameters Class](#fontpackagecreationparameters-class) |
+| [FontPackageStore Enum](#fontpackagestore-enum) | [FooterAlignment Enum](#footeralignment-enum) | [FooterLayoutType Enum](#footerlayouttype-enum) |
+| [FooterVariantThemeType Enum](#footervariantthemetype-enum) | [Form Class](#form-class) | [FormCollection Class](#formcollection-class) |
+| [FormDigestInfo Class](#formdigestinfo-class) | [FormPropertyNames Class](#formpropertynames-class) | [GetListItemVersionsParameters Class](#getlistitemversionsparameters-class) |
+| [GetListsParameters Class](#getlistsparameters-class) | [GetNextAgreementWorkFlowRequest Class](#getnextagreementworkflowrequest-class) | [GridInitInfoType Class](#gridinitinfotype-class) |
+| [Group Class](#group-class) | [GroupCollection Class](#groupcollection-class) | [GroupCreationInformation Class](#groupcreationinformation-class) |
+| [GroupObjectPropertyNames Class](#groupobjectpropertynames-class) | [GroupPropertyNames Class](#grouppropertynames-class) | [Hashtag Class](#hashtag-class) |
+| [HeaderLayoutType Enum](#headerlayouttype-enum) | [HomeSiteNavConfiguration Class](#homesitenavconfiguration-class) | [HomeSiteReference Class](#homesitereference-class) |
+| [HomeSitesDetails Class](#homesitesdetails-class) | [HTMLFieldSecuritySetting Class](#htmlfieldsecuritysetting-class) | [HubSiteCreationInformation Class](#hubsitecreationinformation-class) |
+| [InformationRightsManagementFileSettings Class](#informationrightsmanagementfilesettings-class) | [InformationRightsManagementFileSettingsPropertyNames Class](#informationrightsmanagementfilesettingspropertynames-class) | [InformationRightsManagementSettings Class](#informationrightsmanagementsettings-class) |
+| [InformationRightsManagementSettingsPropertyNames Class](#informationrightsmanagementsettingspropertynames-class) | [IngestionTaskKey Class](#ingestiontaskkey-class) | [InsertFieldResponse Class](#insertfieldresponse-class) |
+| [ItemOrderUpdateValue Class](#itemorderupdatevalue-class) | [KnowledgeHub Class](#knowledgehub-class) | [KnowledgeHubSiteReference Class](#knowledgehubsitereference-class) |
+| [KnowledgeSite Class](#knowledgesite-class) | [LabelAccessControlData Class](#labelaccesscontroldata-class) | [Language Class](#language-class) |
+| [LanguageCollection Class](#languagecollection-class) | [LibraryDetails Class](#librarydetails-class) | [List Class](#list-class) |
+| [ListBloomFilter Class](#listbloomfilter-class) | [ListBloomFilterPropertyNames Class](#listbloomfilterpropertynames-class) | [ListCollection Class](#listcollection-class) |
+| [ListCollectionPosition Class](#listcollectionposition-class) | [ListCollectionPropertyNames Class](#listcollectionpropertynames-class) | [ListCreationInformation Class](#listcreationinformation-class) |
+| [ListDataSource Class](#listdatasource-class) | [ListDataValidationExceptionValue Class](#listdatavalidationexceptionvalue-class) | [ListDataValidationFailure Class](#listdatavalidationfailure-class) |
+| [ListDataValidationFailureReason Enum](#listdatavalidationfailurereason-enum) | [ListDataValidationType Enum](#listdatavalidationtype-enum) | [ListExperience Enum](#listexperience-enum) |
+| [ListForm Class](#listform-class) | [ListFormsAPI Class](#listformsapi-class) | [ListHomeItem Class](#listhomeitem-class) |
+| [ListHomeItem2 Class](#listhomeitem2-class) | [ListHomeItem2PropertyNames Class](#listhomeitem2propertynames-class) | [ListHomeItemCollection Class](#listhomeitemcollection-class) |
+| [ListItem Class](#listitem-class) | [ListItemCollection Class](#listitemcollection-class) | [ListItemCollectionPosition Class](#listitemcollectionposition-class) |
+| [ListItemCollectionPropertyNames Class](#listitemcollectionpropertynames-class) | [ListItemComplianceInfo Class](#listitemcomplianceinfo-class) | [ListItemCreationInformation Class](#listitemcreationinformation-class) |
+| [ListItemCreationInformationUsingPath Class](#listitemcreationinformationusingpath-class) | [ListItemDeleteParameters Class](#listitemdeleteparameters-class) | [ListItemEntityCollection Class](#listitementitycollection-class) |
+| [ListItemFormUpdateValue Class](#listitemformupdatevalue-class) | [ListItemObjectPropertyNames Class](#listitemobjectpropertynames-class) | [ListItemPropertyNames Class](#listitempropertynames-class) |
+| [ListItemUpdateParameters Class](#listitemupdateparameters-class) | [ListItemUpdateResults Class](#listitemupdateresults-class) | [ListItemUrlType Enum](#listitemurltype-enum) |
+| [ListItemVersion Class](#listitemversion-class) | [ListItemVersionCollection Class](#listitemversioncollection-class) | [ListItemVersionCollectionPosition Class](#listitemversioncollectionposition-class) |
+| [ListItemVersionCollectionPropertyNames Class](#listitemversioncollectionpropertynames-class) | [ListItemVersionObjectPropertyNames Class](#listitemversionobjectpropertynames-class) | [ListItemVersionPropertyNames Class](#listitemversionpropertynames-class) |
+| [ListObjectPropertyNames Class](#listobjectpropertynames-class) | [ListPageRenderType Enum](#listpagerendertype-enum) | [ListPropertyNames Class](#listpropertynames-class) |
+| [ListTemplate Class](#listtemplate-class) | [ListTemplateCollection Class](#listtemplatecollection-class) | [ListTemplatePropertyNames Class](#listtemplatepropertynames-class) |
+| [ListTemplateType Enum](#listtemplatetype-enum) | [LockFileData Class](#lockfiledata-class) | [LogoAlignment Enum](#logoalignment-enum) |
+| [MachineLearningSampleMeta Class](#machinelearningsamplemeta-class) | [MainLinkDetails Class](#mainlinkdetails-class) | [ManageChannelCapabilitiesRequest Class](#managechannelcapabilitiesrequest-class) |
+| [MediaServiceUpdateParameters Class](#mediaserviceupdateparameters-class) | [MicroServiceManager Class](#microservicemanager-class) | [MicroServiceUtilities Class](#microserviceutilities-class) |
+| [MicroServiceWorkItemAuthCryptoProvider Class](#microserviceworkitemauthcryptoprovider-class) | [MicroServiceWorkItemProperties Class](#microserviceworkitemproperties-class) | [MigrationJobProgress Class](#migrationjobprogress-class) |
+| [MigrationJobState Enum](#migrationjobstate-enum) | [MigrationNameConflictBehavior Enum](#migrationnameconflictbehavior-enum) | [MobileSettings Class](#mobilesettings-class) |
+| [ModernizeHomepageResult Class](#modernizehomepageresult-class) | [ModernizeHomepageResultPropertyNames Class](#modernizehomepageresultpropertynames-class) | [MountedFolderInfo Class](#mountedfolderinfo-class) |
+| [MountedFolderInfoPropertyNames Class](#mountedfolderinfopropertynames-class) | [MountPoint Class](#mountpoint-class) | [MountPointInfo Class](#mountpointinfo-class) |
+| [MountPointInfoPropertyNames Class](#mountpointinfopropertynames-class) | [MoveCopyOptions Class](#movecopyoptions-class) | [MoveCopyUtil Class](#movecopyutil-class) |
+| [MoveOperations Enum](#moveoperations-enum) | [MultiGeoCopyParameters Class](#multigeocopyparameters-class) | [Navigation Class](#navigation-class) |
+| [NavigationNode Class](#navigationnode-class) | [NavigationNodeCollection Class](#navigationnodecollection-class) | [NavigationNodeCreationInformation Class](#navigationnodecreationinformation-class) |
+| [NavigationNodeObjectPropertyNames Class](#navigationnodeobjectpropertynames-class) | [NavigationNodePropertyNames Class](#navigationnodepropertynames-class) | [NavigationObjectPropertyNames Class](#navigationobjectpropertynames-class) |
+| [NavigationPropertyNames Class](#navigationpropertynames-class) | [NewsCollection Class](#newscollection-class) | [NewsNotificationList Class](#newsnotificationlist-class) |
+| [NgspAISettings Class](#ngspaisettings-class) | [NgspDataCollection Class](#ngspdatacollection-class) | [NgspRequestParams Class](#ngsprequestparams-class) |
+| [Nucleus Class](#nucleus-class) | [ObjectSharingInformation Class](#objectsharinginformation-class) | [ObjectSharingInformationObjectPropertyNames Class](#objectsharinginformationobjectpropertynames-class) |
+| [ObjectSharingInformationPropertyNames Class](#objectsharinginformationpropertynames-class) | [ObjectSharingInformationUser Class](#objectsharinginformationuser-class) | [ObjectSharingInformationUserCollection Class](#objectsharinginformationusercollection-class) |
+| [ObjectSharingInformationUserObjectPropertyNames Class](#objectsharinginformationuserobjectpropertynames-class) | [ObjectSharingInformationUserPropertyNames Class](#objectsharinginformationuserpropertynames-class) | [ObjectSharingSettings Class](#objectsharingsettings-class) |
+| [ObjectSharingSettingsObjectPropertyNames Class](#objectsharingsettingsobjectpropertynames-class) | [ObjectSharingSettingsPropertyNames Class](#objectsharingsettingspropertynames-class) | [OneDriveItemCollection Class](#onedriveitemcollection-class) |
+| [OpenWebOptions Enum](#openweboptions-enum) | [OpenWebParameters Class](#openwebparameters-class) | [OrganizationNews Class](#organizationnews-class) |
+| [OrganizationNewsSiteReference Class](#organizationnewssitereference-class) | [OutputFileFormat Enum](#outputfileformat-enum) | [OverlayColorType Enum](#overlaycolortype-enum) |
+| [OverlayGradientDirection Enum](#overlaygradientdirection-enum) | [OwnedByMeParams Class](#ownedbymeparams-class) | [PageType Enum](#pagetype-enum) |
+| [PeopleCollection Class](#peoplecollection-class) | [PermissionKind Enum](#permissionkind-enum) | [PersonalListsProxy Class](#personallistsproxy-class) |
+| [PickerSettings Class](#pickersettings-class) | [PickerSettingsPropertyNames Class](#pickersettingspropertynames-class) | [PinnedItems Class](#pinneditems-class) |
+| [PivotItem Class](#pivotitem-class) | [Placeholder Class](#placeholder-class) | [PlaceholderV2 Class](#placeholderv2-class) |
+| [PolicyTipUserAction Enum](#policytipuseraction-enum) | [PolicyTipUserActionResult Enum](#policytipuseractionresult-enum) | [PortalAndOrgNewsSiteReference Class](#portalandorgnewssitereference-class) |
+| [PowerPlatformEnvironment Class](#powerplatformenvironment-class) | [PowerPlatformEnvironments Class](#powerplatformenvironments-class) | [Principal Class](#principal-class) |
+| [PrincipalPropertyNames Class](#principalpropertynames-class) | [PropertyValues Class](#propertyvalues-class) | [ProvisionedMigrationContainersInfo Class](#provisionedmigrationcontainersinfo-class) |
+| [ProvisionedMigrationQueueInfo Class](#provisionedmigrationqueueinfo-class) | [ProvisionedTemporaryAzureContainerInfo Class](#provisionedtemporaryazurecontainerinfo-class) | [PublishModernTemplatePayload Class](#publishmoderntemplatepayload-class) |
+| [PublishSnippetPayload Class](#publishsnippetpayload-class) | [PublishTemplateV2Payload Class](#publishtemplatev2payload-class) | [PushNotificationSubscriber Class](#pushnotificationsubscriber-class) |
+| [PushNotificationSubscriberCollection Class](#pushnotificationsubscribercollection-class) | [PushNotificationSubscriberObjectPropertyNames Class](#pushnotificationsubscriberobjectpropertynames-class) | [PushNotificationSubscriberPropertyNames Class](#pushnotificationsubscriberpropertynames-class) |
+| [QuickAccessItemCollection Class](#quickaccessitemcollection-class) | [QuickLaunchOptions Enum](#quicklaunchoptions-enum) | [RecentFileCollection Class](#recentfilecollection-class) |
+| [RecentFilesParams Class](#recentfilesparams-class) | [RecentList Class](#recentlist-class) | [RecentListCollection Class](#recentlistcollection-class) |
+| [RecentListPropertyNames Class](#recentlistpropertynames-class) | [RecentListProxy Class](#recentlistproxy-class) | [RecentSitesParams Class](#recentsitesparams-class) |
+| [RecipientLimitsInfo Class](#recipientlimitsinfo-class) | [RecommendationCollection Class](#recommendationcollection-class) | [RecycleBinItem Class](#recyclebinitem-class) |
+| [RecycleBinItemCollection Class](#recyclebinitemcollection-class) | [RecycleBinItemCollectionPropertyNames Class](#recyclebinitemcollectionpropertynames-class) | [RecycleBinItemObjectPropertyNames Class](#recyclebinitemobjectpropertynames-class) |
+| [RecycleBinItemPropertyNames Class](#recyclebinitempropertynames-class) | [RecycleBinItemState Enum](#recyclebinitemstate-enum) | [RecycleBinItemType Enum](#recyclebinitemtype-enum) |
+| [RecycleBinOrderBy Enum](#recyclebinorderby-enum) | [RecycleBinQueryInformation Class](#recyclebinqueryinformation-class) | [RegionalSettings Class](#regionalsettings-class) |
+| [RegionalSettingsObjectPropertyNames Class](#regionalsettingsobjectpropertynames-class) | [RegionalSettingsPropertyNames Class](#regionalsettingspropertynames-class) | [RelatedField Class](#relatedfield-class) |
+| [RelatedFieldCollection Class](#relatedfieldcollection-class) | [RelatedFieldObjectPropertyNames Class](#relatedfieldobjectpropertynames-class) | [RelatedFieldPropertyNames Class](#relatedfieldpropertynames-class) |
+| [RelatedItem Class](#relateditem-class) | [RelatedItemManager Class](#relateditemmanager-class) | [RelationshipDeleteBehaviorType Enum](#relationshipdeletebehaviortype-enum) |
+| [RemoteWeb Class](#remoteweb-class) | [RemoteWebObjectPropertyNames Class](#remotewebobjectpropertynames-class) | [RemoteWebPropertyNames Class](#remotewebpropertynames-class) |
+| [RenderListContextMenuDataParameters Class](#renderlistcontextmenudataparameters-class) | [RenderListDataOptions Enum](#renderlistdataoptions-enum) | [RenderListDataOverrideParameters Class](#renderlistdataoverrideparameters-class) |
+| [RenderListDataParameters Class](#renderlistdataparameters-class) | [RenderListFilterDataParameters Class](#renderlistfilterdataparameters-class) | [RenderListFormDataOptions Enum](#renderlistformdataoptions-enum) |
+| [RenderListItemDataOptions Enum](#renderlistitemdataoptions-enum) | [RequestContext Class](#requestcontext-class) | [RequestContextObjectPropertyNames Class](#requestcontextobjectpropertynames-class) |
+| [RequestResourceConstants Class](#requestresourceconstants-class) | [RequestResources Class](#requestresources-class) | [RequestType Enum](#requesttype-enum) |
+| [RequestUserContext Class](#requestusercontext-class) | [RequestUserContextObjectPropertyNames Class](#requestusercontextobjectpropertynames-class) | [RequestVariable Class](#requestvariable-class) |
+| [RequestVariablePropertyNames Class](#requestvariablepropertynames-class) | [ResourcePath Class](#resourcepath-class) | [ResourceVisualization Class](#resourcevisualization-class) |
+| [RestrictAccessControlUpdate Class](#restrictaccesscontrolupdate-class) | [RestrictContentOrgWidePolicyUpdate Class](#restrictcontentorgwidepolicyupdate-class) | [ReviewerInfo Class](#reviewerinfo-class) |
+| [RoleAssignment Class](#roleassignment-class) | [RoleAssignmentCollection Class](#roleassignmentcollection-class) | [RoleAssignmentCollectionObjectPropertyNames Class](#roleassignmentcollectionobjectpropertynames-class) |
+| [RoleAssignmentObjectPropertyNames Class](#roleassignmentobjectpropertynames-class) | [RoleAssignmentPropertyNames Class](#roleassignmentpropertynames-class) | [RoleDefinition Class](#roledefinition-class) |
+| [RoleDefinitionBindingCollection Class](#roledefinitionbindingcollection-class) | [RoleDefinitionCollection Class](#roledefinitioncollection-class) | [RoleDefinitionCreationInformation Class](#roledefinitioncreationinformation-class) |
+| [RoleDefinitionPropertyNames Class](#roledefinitionpropertynames-class) | [RoleType Enum](#roletype-enum) | [RuleOverrideOptions Enum](#ruleoverrideoptions-enum) |
+| [RulesAssignmentModel Class](#rulesassignmentmodel-class) | [RulesAssignmentModelResponse Class](#rulesassignmentmodelresponse-class) | [RulesController Class](#rulescontroller-class) |
+| [RulesDefinition Class](#rulesdefinition-class) | [RulesDefinitionGroup Class](#rulesdefinitiongroup-class) | [RulesProperties Class](#rulesproperties-class) |
+| [RulesRisk Enum](#rulesrisk-enum) | [RulesValidationAction Enum](#rulesvalidationaction-enum) | [RulesValidationController Class](#rulesvalidationcontroller-class) |
+| [RulesValidationEntryRequest Class](#rulesvalidationentryrequest-class) | [RulesValidationEntryResponse Class](#rulesvalidationentryresponse-class) | [SandboxedCodeActivationCapabilities Enum](#sandboxedcodeactivationcapabilities-enum) |
+| [ScriptSafeDomain Class](#scriptsafedomain-class) | [ScriptSafeDomainEntityData Class](#scriptsafedomainentitydata-class) | [ScriptSafeExternalEmbedding Enum](#scriptsafeexternalembedding-enum) |
+| [ScriptTypeFactory Class](#scripttypefactory-class) | [SearchBoxInNavBarType Enum](#searchboxinnavbartype-enum) | [SearchResultItemCollection Class](#searchresultitemcollection-class) |
+| [SearchScopeType Enum](#searchscopetype-enum) | [SecurableObject Class](#securableobject-class) | [SecurableObjectObjectPropertyNames Class](#securableobjectobjectpropertynames-class) |
+| [SecurableObjectPropertyNames Class](#securableobjectpropertynames-class) | [SemanticSearchEnqueueProxy Class](#semanticsearchenqueueproxy-class) | [SensitivityLabelCollection Class](#sensitivitylabelcollection-class) |
+| [SensitivityLabelInfo Class](#sensitivitylabelinfo-class) | [SensitivityLabelWorkItemType Enum](#sensitivitylabelworkitemtype-enum) | [ServerSettings Class](#serversettings-class) |
+| [SharedWithMeItemCollection Class](#sharedwithmeitemcollection-class) | [SharedWithUser Class](#sharedwithuser-class) | [SharedWithUserCollection Class](#sharedwithusercollection-class) |
+| [SharePointIds Class](#sharepointids-class) | [SharePointSharingSettings Class](#sharepointsharingsettings-class) | [SharePointSharingSettingsObjectPropertyNames Class](#sharepointsharingsettingsobjectpropertynames-class) |
+| [SharePointSharingSettingsPropertyNames Class](#sharepointsharingsettingspropertynames-class) | [SharingLinkAclState Enum](#sharinglinkaclstate-enum) | [SharingLinkData Class](#sharinglinkdata-class) |
+| [SharingLinkInfo Class](#sharinglinkinfo-class) | [SharingLinkKind Enum](#sharinglinkkind-enum) | [SharingLinkStatus Enum](#sharinglinkstatus-enum) |
+| [SharingOperationStatusCode Enum](#sharingoperationstatuscode-enum) | [SharingPermissionInformation Class](#sharingpermissioninformation-class) | [SharingPermissionInformationCollection Class](#sharingpermissioninformationcollection-class) |
+| [SharingPermissionInformationPropertyNames Class](#sharingpermissioninformationpropertynames-class) | [SharingPermissionKind Enum](#sharingpermissionkind-enum) | [SharingResult Class](#sharingresult-class) |
+| [SharingResultObjectPropertyNames Class](#sharingresultobjectpropertynames-class) | [SharingResultPropertyNames Class](#sharingresultpropertynames-class) | [SharingState Enum](#sharingstate-enum) |
+| [SharingUserCollection Class](#sharingusercollection-class) | [ShowInFiltersPaneStatus Enum](#showinfilterspanestatus-enum) | [Site Class](#site-class) |
+| [SiteAISettings Class](#siteaisettings-class) | [SiteAISettingsRequest Class](#siteaisettingsrequest-class) | [SiteObjectPropertyNames Class](#siteobjectpropertynames-class) |
+| [SitePageCreationMode Enum](#sitepagecreationmode-enum) | [SitePropertyNames Class](#sitepropertynames-class) | [SiteTemplate Class](#sitetemplate-class) |
+| [SiteThemes Class](#sitethemes-class) | [SiteUrl Class](#siteurl-class) | [SiteVersionPolicyManager Class](#siteversionpolicymanager-class) |
+| [SiteVersionPolicyManagerObjectPropertyNames Class](#siteversionpolicymanagerobjectpropertynames-class) | [SiteVersionPolicyManagerPropertyNames Class](#siteversionpolicymanagerpropertynames-class) | [SmartCache Class](#smartcache-class) |
+| [SmartTemplateContentType Class](#smarttemplatecontenttype-class) | [Snippet Class](#snippet-class) | [SPAgreementResults Class](#spagreementresults-class) |
+| [SPAgreementsSite Class](#spagreementssite-class) | [SPAgreementState Enum](#spagreementstate-enum) | [SPAIPLabelExtractionStatus Enum](#spaiplabelextractionstatus-enum) |
+| [SPChangeActivityType Enum](#spchangeactivitytype-enum) | [SPClientUtility Class](#spclientutility-class) | [SPDataLeakagePreventionStatusInfo Class](#spdataleakagepreventionstatusinfo-class) |
+| [SPDataLeakagePreventionStatusInfoPropertyNames Class](#spdataleakagepreventionstatusinfopropertynames-class) | [SpecialFolderType Enum](#specialfoldertype-enum) | [SPEffectiveInformationRightsManagementSettingsSource Enum](#speffectiveinformationrightsmanagementsettingssource-enum) |
+| [SPFocalPoint Class](#spfocalpoint-class) | [SPHSite Class](#sphsite-class) | [SPHSiteReference Class](#sphsitereference-class) |
+| [SPImageItem Class](#spimageitem-class) | [SPIndirectB2BCollabMode Enum](#spindirectb2bcollabmode-enum) | [SPInvitationCreationResult Class](#spinvitationcreationresult-class) |
+| [SPLargeOperation Class](#splargeoperation-class) | [SPLargeOperationPropertyNames Class](#splargeoperationpropertynames-class) | [SPListItemVersionChange Class](#splistitemversionchange-class) |
+| [SPListRule Class](#splistrule-class) | [SPMigrationJobStatus Class](#spmigrationjobstatus-class) | [SPMigrationJobStatusCollection Class](#spmigrationjobstatuscollection-class) |
+| [SPMigrationJobStatusPropertyNames Class](#spmigrationjobstatuspropertynames-class) | [SPMoveAndShareFileInfo Class](#spmoveandsharefileinfo-class) | [SPNavigationFlags Enum](#spnavigationflags-enum) |
+| [SPOpenBinaryOptions Enum](#spopenbinaryoptions-enum) | [SPPlaylist Class](#spplaylist-class) | [SPPlaylist_Subscriber Class](#spplaylist-subscriber-class) |
+| [SPPlaylist_SubscriberPropertyNames Class](#spplaylist-subscriberpropertynames-class) | [SPResourceEntry Class](#spresourceentry-class) | [SPResourceLCIDSource Enum](#spresourcelcidsource-enum) |
+| [SPRuleAction Class](#spruleaction-class) | [SPRuleUserInfo Class](#spruleuserinfo-class) | [SPScriptSafeDomainsCollection Class](#spscriptsafedomainscollection-class) |
+| [SPSensivityLabelAssignmentMethod Enum](#spsensivitylabelassignmentmethod-enum) | [SPSiteMembershipIndicator Enum](#spsitemembershipindicator-enum) | [SPSiteMoveState Enum](#spsitemovestate-enum) |
+| [SPTeamChannelCapabilities Class](#spteamchannelcapabilities-class) | [SPTeamsChannelType Enum](#spteamschanneltype-enum) | [SPVariantThemeType Enum](#spvariantthemetype-enum) |
+| [SPVirusCheckStatus Enum](#spviruscheckstatus-enum) | [StorageMetrics Class](#storagemetrics-class) | [StorageMetricsPropertyNames Class](#storagemetricspropertynames-class) |
+| [SubwebQuery Class](#subwebquery-class) | [SuggestedSitesParams Class](#suggestedsitesparams-class) | [SyntexCustomModelDeploymentModelInfo Class](#syntexcustommodeldeploymentmodelinfo-class) |
+| [SyntexCustomModelDeploymentProperties Class](#syntexcustommodeldeploymentproperties-class) | [SyntexCustomModelEndpointType Enum](#syntexcustommodelendpointtype-enum) | [SyntexCustomModelScenario Enum](#syntexcustommodelscenario-enum) |
+| [SyntexCustomModelSetting Class](#syntexcustommodelsetting-class) | [SyntexCustomModelTaskType Enum](#syntexcustommodeltasktype-enum) | [TabItem Class](#tabitem-class) |
+| [TargetedSiteDetails Class](#targetedsitedetails-class) | [TeamChannel Class](#teamchannel-class) | [TeamChannelManager Class](#teamchannelmanager-class) |
+| [TeamChannelPropertyNames Class](#teamchannelpropertynames-class) | [TeamSiteData Class](#teamsitedata-class) | [TeamSiteDataPropertyNames Class](#teamsitedatapropertynames-class) |
+| [TemplateController Class](#templatecontroller-class) | [TemplateFileType Enum](#templatefiletype-enum) | [TemplateMetaData Class](#templatemetadata-class) |
+| [TemplatizationMetaData Class](#templatizationmetadata-class) | [TemporaryFolderFileInfo Class](#temporaryfolderfileinfo-class) | [TenantAppInformation Class](#tenantappinformation-class) |
+| [TenantAppInstance Class](#tenantappinstance-class) | [TenantAppInstancePropertyNames Class](#tenantappinstancepropertynames-class) | [TenantAppUtility Class](#tenantapputility-class) |
+| [TenantDataLossPreventionQuarantineSettings Class](#tenantdatalosspreventionquarantinesettings-class) | [TenantDataLossPreventionQuarantineSettingsPropertyNames Class](#tenantdatalosspreventionquarantinesettingspropertynames-class) | [TenantSettings Class](#tenantsettings-class) |
+| [TenantSettingsPropertyNames Class](#tenantsettingspropertynames-class) | [TenantThemes Class](#tenantthemes-class) | [ThemeData Class](#themedata-class) |
+| [ThemeInfo Class](#themeinfo-class) | [ThemeInfoPropertyNames Class](#themeinfopropertynames-class) | [ThemeSource Enum](#themesource-enum) |
+| [ThreadEngagementData Class](#threadengagementdata-class) | [TimeZone Class](#timezone-class) | [TimeZoneCollection Class](#timezonecollection-class) |
+| [TimeZoneInformation Class](#timezoneinformation-class) | [TimeZonePropertyNames Class](#timezonepropertynames-class) | [UpdateAgreementESignConfigPayload Class](#updateagreementesignconfigpayload-class) |
+| [UpdateAgreementMetaDataPayload Class](#updateagreementmetadatapayload-class) | [UpdateAgreementStatePayload Class](#updateagreementstatepayload-class) | [UpdateTemplateInfo Class](#updatetemplateinfo-class) |
+| [UpdateTemplateInfoV2 Class](#updatetemplateinfov2-class) | [UpdateUploadedAgreementMetadataPayload Class](#updateuploadedagreementmetadatapayload-class) | [UpgradeInfo Class](#upgradeinfo-class) |
+| [UpgradeStatus Enum](#upgradestatus-enum) | [UpgradeType Enum](#upgradetype-enum) | [UploadDocumentInfo Class](#uploaddocumentinfo-class) |
+| [UrlFieldFormatType Enum](#urlfieldformattype-enum) | [UrlTarget Enum](#urltarget-enum) | [UrlZone Enum](#urlzone-enum) |
+| [UsageInfo Class](#usageinfo-class) | [User Class](#user-class) | [UserCollection Class](#usercollection-class) |
+| [UserCreationInformation Class](#usercreationinformation-class) | [UserCustomAction Class](#usercustomaction-class) | [UserCustomActionCollection Class](#usercustomactioncollection-class) |
+| [UserCustomActionObjectPropertyNames Class](#usercustomactionobjectpropertynames-class) | [UserCustomActionPropertyNames Class](#usercustomactionpropertynames-class) | [UserCustomActionRegistrationType Enum](#usercustomactionregistrationtype-enum) |
+| [UserCustomActionScope Enum](#usercustomactionscope-enum) | [UserIdInfo Class](#useridinfo-class) | [UserObjectPropertyNames Class](#userobjectpropertynames-class) |
+| [UserPropertyNames Class](#userpropertynames-class) | [UserResource Class](#userresource-class) | [UserResourceScope Enum](#userresourcescope-enum) |
+| [UserResourceType Enum](#userresourcetype-enum) | [UserSharingCapabilities Enum](#usersharingcapabilities-enum) | [ValidationActionType Enum](#validationactiontype-enum) |
+| [VersionPolicyManager Class](#versionpolicymanager-class) | [VersionPolicyManagerPropertyNames Class](#versionpolicymanagerpropertynames-class) | [VersionPolicySelectionParameters Class](#versionpolicyselectionparameters-class) |
+| [VersionPolicyTrimMode Enum](#versionpolicytrimmode-enum) | [View Class](#view-class) | [ViewCollection Class](#viewcollection-class) |
+| [ViewCreationInformation Class](#viewcreationinformation-class) | [ViewFieldCollection Class](#viewfieldcollection-class) | [ViewFieldCollectionPropertyNames Class](#viewfieldcollectionpropertynames-class) |
+| [ViewObjectPropertyNames Class](#viewobjectpropertynames-class) | [ViewPropertyNames Class](#viewpropertynames-class) | [ViewScope Enum](#viewscope-enum) |
+| [ViewType Enum](#viewtype-enum) | [Visualization Class](#visualization-class) | [VisualizationAppInfo Class](#visualizationappinfo-class) |
+| [VisualizationAppMappedViewCollection Class](#visualizationappmappedviewcollection-class) | [VisualizationAppSynchronizationResult Class](#visualizationappsynchronizationresult-class) | [VisualizationAppSynchronizationResultObjectPropertyNames Class](#visualizationappsynchronizationresultobjectpropertynames-class) |
+| [VisualizationAppSynchronizationResultPropertyNames Class](#visualizationappsynchronizationresultpropertynames-class) | [VisualizationAppSynchronizationStatus Enum](#visualizationappsynchronizationstatus-enum) | [VisualizationAppTarget Enum](#visualizationapptarget-enum) |
+| [VisualizationField Class](#visualizationfield-class) | [VisualizationStyleSet Class](#visualizationstyleset-class) | [VisualizationType Enum](#visualizationtype-enum) |
+| [VivaConnectionsLicense Class](#vivaconnectionslicense-class) | [VivaConnectionsUrlConfiguration Class](#vivaconnectionsurlconfiguration-class) | [Web Class](#web-class) |
+| [WebCollection Class](#webcollection-class) | [WebCreationInformation Class](#webcreationinformation-class) | [WebInformation Class](#webinformation-class) |
+| [WebInformationPropertyNames Class](#webinformationpropertynames-class) | [WebObjectPropertyNames Class](#webobjectpropertynames-class) | [WebPropertyNames Class](#webpropertynames-class) |
+| [WebProxy Class](#webproxy-class) | [WebRequestInfo Class](#webrequestinfo-class) | [WebResponseInfo Class](#webresponseinfo-class) |
+| [WebTemplate Class](#webtemplate-class) | [WebTemplateCollection Class](#webtemplatecollection-class) | [WebTemplatePropertyNames Class](#webtemplatepropertynames-class) |
+| [WorkflowConfigurationCreateRequest Class](#workflowconfigurationcreaterequest-class) | [WorkflowConfigurationEditRequest Class](#workflowconfigurationeditrequest-class) | [WorkflowConfigurationResponse Class](#workflowconfigurationresponse-class) |
+| [WorkflowConfigurationSearchFilters Class](#workflowconfigurationsearchfilters-class) | [FeatureScope Enum](#featurescope-enum) | [MnAGroupConnectedPreValidationCheckResult Enum](#mnagroupconnectedprevalidationcheckresult-enum) |
+| [MnALicenseType Enum](#mnalicensetype-enum) | [MnAStatusCode Enum](#mnastatuscode-enum) | [MnATenantIdentityMapCallCorrectnessCheckResult Enum](#mnatenantidentitymapcallcorrectnesscheckresult-enum) |
+| [MnAUserLicenseCheckResult Enum](#mnauserlicensecheckresult-enum) | [MnAWorkManagerContentType Enum](#mnaworkmanagercontenttype-enum) | [OrgRelationRole Enum](#orgrelationrole-enum) |
+| [OrgRelationScenario Enum](#orgrelationscenario-enum) | [OrgRelationState Enum](#orgrelationstate-enum) | [OrgRelationVerificationStatus Enum](#orgrelationverificationstatus-enum) |
+| [PartnerCompanyIdLookupStatus Enum](#partnercompanyidlookupstatus-enum) | [SPBlockDownloadFileTypeId Enum](#spblockdownloadfiletypeid-enum) | [TenantIdentityMapItemType Enum](#tenantidentitymapitemtype-enum) |
+| [TenantIdentityMappingGroupField Enum](#tenantidentitymappinggroupfield-enum) | [TenantIdentityMappingGroupType Enum](#tenantidentitymappinggrouptype-enum) | [TenantIdentityMappingUserField Enum](#tenantidentitymappinguserfield-enum) |
+| [TenantIdentityMappingUserType Enum](#tenantidentitymappingusertype-enum) | [TenantIdentityMigrationState Enum](#tenantidentitymigrationstate-enum) | [TenantIdentityMigrationStatus Enum](#tenantidentitymigrationstatus-enum) |
+| [TenantStoreIdentityMigrationProperty Enum](#tenantstoreidentitymigrationproperty-enum) | [AnalyticsUsageEntry Class](#analyticsusageentry-class) | [EventTypeId Enum](#eventtypeid-enum) |
+| [AccessTokenOptionalClaim Class](#accesstokenoptionalclaim-class) | [AccessTokenOptionalClaimPropertyNames Class](#accesstokenoptionalclaimpropertynames-class) | [NativeClient Class](#nativeclient-class) |
+| [ClickManager Class](#clickmanager-class) | [PageImpressionClient Class](#pageimpressionclient-class) | [TargetedSiteFlags Enum](#targetedsiteflags-enum) |
+| [EngageDistributionInfo Class](#engagedistributioninfo-class) | [BlockDownloadLinksFileType Enum](#blockdownloadlinksfiletype-enum) | [DocumentSharingManager Class](#documentsharingmanager-class) |
+| [MainLinkAudience Enum](#mainlinkaudience-enum) | [RemoveItemsFromSharedWithMeViewErrorCode Enum](#removeitemsfromsharedwithmeviewerrorcode-enum) | [Role Enum](#role-enum) |
+| [SharedObjectType Enum](#sharedobjecttype-enum) | [SharedWithMeViewItemRemovalResult Class](#sharedwithmeviewitemremovalresult-class) | [SharingDomainRestrictionMode Enum](#sharingdomainrestrictionmode-enum) |
+| [SharingEntityResultReason Enum](#sharingentityresultreason-enum) | [SharingLinkExpressOptions Enum](#sharinglinkexpressoptions-enum) | [SharingScope Enum](#sharingscope-enum) |
+| [SharingSettingPolicyType Enum](#sharingsettingpolicytype-enum) | [SharingVariant Enum](#sharingvariant-enum) | [UserRoleAssignment Class](#userroleassignment-class) |
+| [UserSharingResult Class](#usersharingresult-class) | [WebSharingManager Class](#websharingmanager-class) | [SiteHealthResult Class](#sitehealthresult-class) |
+| [SiteHealthStatusType Enum](#sitehealthstatustype-enum) | [SiteHealthSummary Class](#sitehealthsummary-class) | [SiteHealthSummaryPropertyNames Class](#sitehealthsummarypropertynames-class) |
+| [ArchiveStatusType Enum](#archivestatustype-enum) | [AutofillColumnInfo Class](#autofillcolumninfo-class) | [DateTimeFormat Enum](#datetimeformat-enum) |
+| [EmailProperties Class](#emailproperties-class) | [FileHandlerWopiProperties Class](#filehandlerwopiproperties-class) | [FileHandlerWopiPropertiesPropertyNames Class](#filehandlerwopipropertiespropertynames-class) |
+| [IconSize Enum](#iconsize-enum) | [JsonTheme Class](#jsontheme-class) | [KnowledgeAgentScopeMode Enum](#knowledgeagentscopemode-enum) |
+| [LLMColumnInfo Class](#llmcolumninfo-class) | [LogAppErrorResult Enum](#logapperrorresult-enum) | [PolicyLicenseUtilities Class](#policylicenseutilities-class) |
+| [PrincipalInfo Class](#principalinfo-class) | [PrincipalSource Enum](#principalsource-enum) | [PrincipalType Enum](#principaltype-enum) |
+| [SmartWikiEntryScopeValue Enum](#smartwikientryscopevalue-enum) | [SPSocialSwitch Class](#spsocialswitch-class) | [SPWOPIFrameAction Enum](#spwopiframeaction-enum) |
+| [SyntexSiteScopeContentCenterMode Enum](#syntexsitescopecontentcentermode-enum) | [ThemingOptions Class](#themingoptions-class) | [UploadStatus Class](#uploadstatus-class) |
+| [UploadStatusPropertyNames Class](#uploadstatuspropertynames-class) | [Utility Class](#utility-class) | [WebAppExtUrlPair Class](#webappexturlpair-class) |
+| [WebAppUrlsByAction Class](#webappurlsbyaction-class) | [WikiPageCreationInformation Class](#wikipagecreationinformation-class) | [WopiHostUtility Class](#wopihostutility-class) |
+| [WopiProperties Class](#wopiproperties-class) | [WopiPropertiesPropertyNames Class](#wopipropertiespropertynames-class) | [WopiWebAppProperties Class](#wopiwebappproperties-class) |
+| [LimitedWebPartManager Class](#limitedwebpartmanager-class) | [LimitedWebPartManagerObjectPropertyNames Class](#limitedwebpartmanagerobjectpropertynames-class) | [LimitedWebPartManagerPropertyNames Class](#limitedwebpartmanagerpropertynames-class) |
+| [PersonalizationScope Enum](#personalizationscope-enum) | [TileData Class](#tiledata-class) | [WebPart Class](#webpart-class) |
+| [WebPartDefinition Class](#webpartdefinition-class) | [WebPartDefinitionCollection Class](#webpartdefinitioncollection-class) | [WebPartDefinitionObjectPropertyNames Class](#webpartdefinitionobjectpropertynames-class) |
+| [WebPartDefinitionPropertyNames Class](#webpartdefinitionpropertynames-class) | [WebPartExportMode Enum](#webpartexportmode-enum) | [WebPartObjectPropertyNames Class](#webpartobjectpropertynames-class) |
+| [WebPartPropertyNames Class](#webpartpropertynames-class) | [WorkflowAssociation Class](#workflowassociation-class) | [WorkflowAssociationCollection Class](#workflowassociationcollection-class) |
+| [WorkflowAssociationCreationInformation Class](#workflowassociationcreationinformation-class) | [WorkflowAssociationPropertyNames Class](#workflowassociationpropertynames-class) | [WorkflowTemplate Class](#workflowtemplate-class) |
+| [WorkflowTemplateCollection Class](#workflowtemplatecollection-class) | [WorkflowTemplatePropertyNames Class](#workflowtemplatepropertynames-class) | [DependencyPropertyType Enum](#dependencypropertytype-enum) |
+| [HostedApp Class](#hostedapp-class) | [HostedAppAddResponse Class](#hostedappaddresponse-class) | [HostedAppAddResponsePropertyNames Class](#hostedappaddresponsepropertynames-class) |
+| [HostedAppsManager Class](#hostedappsmanager-class) | [Spfx3rdPartyCustomPrincipalInfo Class](#spfx3rdpartycustomprincipalinfo-class) | [Spfx3rdPartyCustomPrincipalInfoPropertyNames Class](#spfx3rdpartycustomprincipalinfopropertynames-class) |
+| [StorageEntity Class](#storageentity-class) | [StorageEntityPropertyNames Class](#storageentitypropertynames-class) | [CommentsDisabledScope Enum](#commentsdisabledscope-enum) |
+| [SPActiveContainerCollection Class](#spactivecontainercollection-class) | [SPActiveContainerMemberProperties Class](#spactivecontainermemberproperties-class) | [SPActiveContainerProperties Class](#spactivecontainerproperties-class) |
+| [SPContainerReadOnlyReason Enum](#spcontainerreadonlyreason-enum) | [TemplateAPI Class](#templateapi-class) | [DocumentField Class](#documentfield-class) |
+| [Template Class](#template-class) | [AddTemplateFieldsRequest Class](#addtemplatefieldsrequest-class) | [CreateTemplateRequest Class](#createtemplaterequest-class) |
+| [CreateTemplateUsingStreamRequest Class](#createtemplateusingstreamrequest-class) | [DocumentLocation Class](#documentlocation-class) | [FieldInput Class](#fieldinput-class) |
+| [FieldsVersionType Enum](#fieldsversiontype-enum) | [FieldUpdate Class](#fieldupdate-class) | [FileReference Class](#filereference-class) |
+| [UpdateTemplateFieldRequest Class](#updatetemplatefieldrequest-class) | [ContentControlStdContent Class](#contentcontrolstdcontent-class) | [ShortcutInformation Class](#shortcutinformation-class) |
+| [NewsSourceType Enum](#newssourcetype-enum) | [OOBContentChoice Enum](#oobcontentchoice-enum) | [VivaExperienceType Enum](#vivaexperiencetype-enum) |
+| [AddAuditTrailEntryModel Class](#addaudittrailentrymodel-class) | [CancelAgreementModel Class](#cancelagreementmodel-class) | [CompleteAgreementModelV4 Class](#completeagreementmodelv4-class) |
+| [CreateAgreementModelV2 Class](#createagreementmodelv2-class) | [DeclineAgreementModel Class](#declineagreementmodel-class) | [InitializeAgreementModel Class](#initializeagreementmodel-class) |
+| [InitializeWriteBackModel Class](#initializewritebackmodel-class) | [SignAgreementModel Class](#signagreementmodel-class) | [UpdateAuditTrailEntryModel Class](#updateaudittrailentrymodel-class) |
+| [UpdateWriteBackFileModel Class](#updatewritebackfilemodel-class) | [WriteBackLocationModel Class](#writebacklocationmodel-class) | [ErrorCode Enum](#errorcode-enum) |
+| [FileStatus Class](#filestatus-class) | [FileStatusPropertyNames Class](#filestatuspropertynames-class) | [RemovedStatus Class](#removedstatus-class) |
+| [RemovedStatusPropertyNames Class](#removedstatuspropertynames-class) | [GroupSiteRelationship Enum](#groupsiterelationship-enum) | [BaseGptRequestOptions Class](#basegptrequestoptions-class) |
+| [BaseGptResponse Class](#basegptresponse-class) | [ChatGptRequestOptions Class](#chatgptrequestoptions-class) | [ChatGptResponse Class](#chatgptresponse-class) |
+| [ChatGptResponseChoice Class](#chatgptresponsechoice-class) | [ChatMessageRole Enum](#chatmessagerole-enum) | [ContentPart Class](#contentpart-class) |
+| [GptAsyncExecuteResponse Class](#gptasyncexecuteresponse-class) | [GptAsyncSubmitResponse Class](#gptasyncsubmitresponse-class) | [GptEmbeddingsRequestOptions Class](#gptembeddingsrequestoptions-class) |
+| [GptEmbeddingsResponse Class](#gptembeddingsresponse-class) | [GptEmbeddingsResponseData Class](#gptembeddingsresponsedata-class) | [GptRequestOptions Class](#gptrequestoptions-class) |
+| [GptResponse Class](#gptresponse-class) | [GptResponseChoice Class](#gptresponsechoice-class) | [GptResponseUsage Class](#gptresponseusage-class) |
+| [ImageContentPart Class](#imagecontentpart-class) | [ImageUrl Class](#imageurl-class) | [MessageEntry Class](#messageentry-class) |
+| [PromptTokenDetails Class](#prompttokendetails-class) | [StickyRoutingOptions Class](#stickyroutingoptions-class) | [TextContentPart Class](#textcontentpart-class) |
+| [DocumentPublishRequest Class](#documentpublishrequest-class) | [DocumentPublishResponse Class](#documentpublishresponse-class) | [DocumentUnpublishRequest Class](#documentunpublishrequest-class) |
+| [DocumentUnpublishResponse Class](#documentunpublishresponse-class) | [SiteCollectionAppCatalogAllowedCollection Class](#sitecollectionappcatalogallowedcollection-class) | [SiteCollectionAppCatalogAllowedItem Class](#sitecollectionappcatalogalloweditem-class) |
+| [SiteCollectionAppCatalogAllowedItemPropertyNames Class](#sitecollectionappcatalogalloweditempropertynames-class) | [SiteCollectionCorporateCatalogAccessor Class](#sitecollectioncorporatecatalogaccessor-class) | [SPAddinInstanceInfo Class](#spaddininstanceinfo-class) |
+| [SPAddinPermissionFailedInfo Class](#spaddinpermissionfailedinfo-class) | [SPAddinPermissionInfo Class](#spaddinpermissioninfo-class) | [SPAddinPermissionRequest Class](#spaddinpermissionrequest-class) |
+| [SPAddinPermissionResponse Class](#spaddinpermissionresponse-class) | [SPAddinPrincipalInfo Class](#spaddinprincipalinfo-class) | [SPAppAddAndDeployResponseInfomation Class](#spappaddanddeployresponseinfomation-class) |
+| [SPAvailableAddinsResponse Class](#spavailableaddinsresponse-class) | [SPErrorWithServerRelativeUrl Class](#sperrorwithserverrelativeurl-class) | [SPFailToTriggerUninstallAddinJobResponse Class](#spfailtotriggeruninstalladdinjobresponse-class) |
+| [SPGetAddinPrincipalsResponse Class](#spgetaddinprincipalsresponse-class) | [SPSiteCollectionScopedPermissionInfo Class](#spsitecollectionscopedpermissioninfo-class) | [SPStoreAppCreateByIdInformation Class](#spstoreappcreatebyidinformation-class) |
+| [SPStoreAppRequestInformation Class](#spstoreapprequestinformation-class) | [SPStoreAppResponseInformation Class](#spstoreappresponseinformation-class) | [SPTenantScopedPermissionInfo Class](#sptenantscopedpermissioninfo-class) |
+| [SPTriggeredUninstallAddinJobResponse Class](#sptriggereduninstalladdinjobresponse-class) | [SPUninstallAddinErrorDetail Class](#spuninstalladdinerrordetail-class) | [SPUninstallAddinJobDetail Class](#spuninstalladdinjobdetail-class) |
+| [SPUninstallAddinResponse Class](#spuninstalladdinresponse-class) | [StoreAppCreationInformation Class](#storeappcreationinformation-class) | [TeamsPackageDownload Class](#teamspackagedownload-class) |
+| [TenantCorporateCatalogAccessor Class](#tenantcorporatecatalogaccessor-class) | [TenantCorporateCatalogAccessorObjectPropertyNames Class](#tenantcorporatecatalogaccessorobjectpropertynames-class) | [NavigationSource Enum](#navigationsource-enum) |
+| [Document Class](#document-class) | [DocumentReference Class](#documentreference-class) | [Folder Class](#folder-class) |
+| [Item Class](#item-class) | [ItemReference Class](#itemreference-class) | [ItemsList Class](#itemslist-class) |
+| [Library Class](#library-class) | [NavigatableItem Class](#navigatableitem-class) | [NewsArticle Class](#newsarticle-class) |
+| [NewsSourceType Enum](#newssourcetype-enum) | [NewsType Enum](#newstype-enum) | [Person Class](#person-class) |
+| [PersonReference Class](#personreference-class) | [SerializableType Class](#serializabletype-class) | [SPOSite Class](#sposite-class) |
+| [SPOSiteReference Class](#spositereference-class) | [SPOSocialListFollowedSiteItem Class](#sposociallistfollowedsiteitem-class) | [AppDetails Class](#appdetails-class) |
+| [AppDetailsPropertyNames Class](#appdetailspropertynames-class) | [AppIconInfo Class](#appiconinfo-class) | [AppIconInfoPropertyNames Class](#appiconinfopropertynames-class) |
+| [HomeSiteConfigurationParam Class](#homesiteconfigurationparam-class) | [TargetedLicenseType Enum](#targetedlicensetype-enum) | [SPSharingWorkItemAuthCryptoProvider Class](#spsharingworkitemauthcryptoprovider-class) |
+| [BAAAErrorCode Enum](#baaaerrorcode-enum) | [BAAATaskConcurrencePolicy Enum](#baaataskconcurrencepolicy-enum) | [BAAATaskType Enum](#baaatasktype-enum) |
+| [ItemProviderType Enum](#itemprovidertype-enum) | [ResponseStatus Enum](#responsestatus-enum) | [OperationType Enum](#operationtype-enum) |
+| [SmartCacheItem Class](#smartcacheitem-class) | [SmartCacheItemPropertyNames Class](#smartcacheitempropertynames-class) | [SPStartUtilitiesProxy Class](#spstartutilitiesproxy-class) |
+| [TenantCdnUrl Class](#tenantcdnurl-class) | [SiteScriptStore Enum](#sitescriptstore-enum) | [ModuleLink Class](#modulelink-class) |
+| [ResourceManifestInformation Class](#resourcemanifestinformation-class) | [ResourceManifestInformationPropertyNames Class](#resourcemanifestinformationpropertynames-class) |   |
 ## EntityInstanceIdEncoder Class
 
 Namespace: Microsoft.BusinessData.Infrastructure
@@ -2037,6 +2038,7 @@ Namespace: Microsoft.SharePoint.Administration.TenantAdmin
 | **HighVolumeDownload** |  |
 | **HighVolumeDelete** |  |
 | **HighVolumeShare** |  |
+| **MassDeletion** |  |
 ## ContentManagementAssessmentOperationResult Class
 
 Namespace: Microsoft.SharePoint.Administration.TenantAdmin
@@ -2397,6 +2399,7 @@ Namespace: Microsoft.SharePoint.Administration.TenantAdmin
 | **UserNotFound** |  |
 | **NotLocalRegion** |  |
 | **NotEnabled** |  |
+| **NotLocalFarm** |  |
 ## OwnershipPolicyResourceStorage Class
 
 Namespace: Microsoft.SharePoint.Administration.TenantAdmin
@@ -2645,6 +2648,7 @@ Namespace: Microsoft.SharePoint.Administration.TenantAdmin
 | **TotalNotificationCount** |  |
 | **Url** |  |
 | **SiteId** |  |
+| **LastNotifiedOn** |  |
 ## PolicyResourceState Enum
 
 Namespace: Microsoft.SharePoint.Administration.TenantAdmin
@@ -4539,6 +4543,7 @@ Namespace: Microsoft.SharePoint.Administration.TenantAdmin.SPOAdminReportInsight
 | **TenantAdminSiteLifecycle** |  |
 | **TenantAdminCatalogManagement** |  |
 | **TenantAdminSiteStorageDetails** |  |
+| **TenantAdminAppIntelligence** |  |
 ## DatasetMetadataInfo Class
 
 Namespace: Microsoft.SharePoint.Administration.TenantAdmin.SPOAdminReportInsights.Models
@@ -4559,6 +4564,7 @@ Base class: ClientValueObject
 | **lastSyncedInADLSDate** | string |  |
 | **subType** | string |  |
 | **uploadFileToADLSProgressStatus** | string |  |
+| **window** | string |  |
 | **TypeId** | string |  |
 ### Methods
 
@@ -4578,6 +4584,7 @@ Base class: ClientValueObject
 | Name | Type | Summary |
 |---|---|---|
 | **feature** | string |  |
+| **reportName** | string |  |
 | **subTypes** | IList<string> |  |
 | **TypeId** | string |  |
 ### Methods
@@ -4597,6 +4604,7 @@ Base class: ClientValueObject
 
 | Name | Type | Summary |
 |---|---|---|
+| **appIntelligence** | IList<[DatasetMetadataInfo](#datasetmetadatainfo-class)> |  |
 | **catalogManagement** | IList<[DatasetMetadataInfo](#datasetmetadatainfo-class)> |  |
 | **featureId** | string |  |
 | **sitePermissions** | IList<[DatasetMetadataInfo](#datasetmetadatainfo-class)> |  |
@@ -4634,6 +4642,7 @@ Base class: [DatasetMetadataInfo](#datasetmetadatainfo-class)
 | **lastSyncedInADLSDate** | string |  |
 | **subType** | string |  |
 | **uploadFileToADLSProgressStatus** | string |  |
+| **window** | string |  |
 ### Methods
 
 | Name | Returns | Summary |
@@ -4659,6 +4668,8 @@ Namespace: Microsoft.SharePoint.Administration.TenantAdmin.SPOAdminReportInsight
 | **TestReport** |  |
 | **Unknown** |  |
 | **SiteStorageDetails** |  |
+| **AppIntelligenceAssessment** |  |
+| **AppIntelligenceDetail** |  |
 ## FilteredReportExportMetadata Class
 
 Namespace: Microsoft.SharePoint.Administration.TenantAdmin.SPOAdminReportInsights.Models
@@ -4700,6 +4711,20 @@ Base class: ClientValueObject
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
+## ReportTimeWindow Enum
+
+Namespace: Microsoft.SharePoint.Administration.TenantAdmin.SPOAdminReportInsights.Models
+
+
+
+### Values
+
+| Name | Summary |
+|---|---|
+| **Last1Day** |  |
+| **Last7Days** |  |
+| **Last14Days** |  |
+| **Last28Days** |  |
 ## AgreementsSolutionBillingOperation Enum
 
 Namespace: Microsoft.SharePoint.Agreements.Billing
@@ -14860,6 +14885,7 @@ Base class: [SecurableObject](#securableobject-class)
 | **GetItems([CamlQuery](#camlquery-class) query)** | [ListItemCollection](#listitemcollection-class) |  |
 | **GetListDataAsStream(ClientRuntimeContext context, string listFullUrl, [RenderListDataParameters](#renderlistdataparameters-class) parameters, [RenderListDataOverrideParameters](#renderlistdataoverrideparameters-class) overrideParameters)** | ClientResult<Stream> |  |
 | **GetListDataFromIDAsStream(ClientRuntimeContext context, Guid docId, string siteRouteKey, [RenderListDataParameters](#renderlistdataparameters-class) parameters, [RenderListDataOverrideParameters](#renderlistdataoverrideparameters-class) overrideParameters, string webId)** | ClientResult<Stream> |  |
+| **GetListDataFromIDBySiteIdAsStream(ClientRuntimeContext context, Guid docId, Guid siteId, [RenderListDataParameters](#renderlistdataparameters-class) parameters, [RenderListDataOverrideParameters](#renderlistdataoverrideparameters-class) overrideParameters, string webId)** | ClientResult<Stream> |  |
 | **GetLookupFieldChoices(string targetFieldName, string pagingInfo)** | ClientResult<string> |  |
 | **GetMappedApp(Guid appId, [VisualizationAppTarget](#visualizationapptarget-enum) visualizationAppTarget)** | [VisualizationAppSynchronizationResult](#visualizationappsynchronizationresult-class) |  |
 | **GetMappedApps([VisualizationAppTarget](#visualizationapptarget-enum) visualizationAppTarget)** | [VisualizationAppSynchronizationResult](#visualizationappsynchronizationresult-class) |  |
@@ -15413,6 +15439,7 @@ Base class: [SecurableObject](#securableobject-class)
 | **RefreshLoad()** | void |  |
 | **SetCommentsDisabled(bool value)** | void |  |
 | **SetComplianceTag(string complianceTag, bool isTagPolicyHold, bool isTagPolicyRecord, bool isEventBasedTag, bool isTagSuperLock, bool isUnlockedAsDefault)** | void |  |
+| **SetComplianceTagV2(string complianceTag, bool isTagPolicyHold, bool isTagPolicyRecord, bool isEventBasedTag, bool isTagSuperLock, bool isUnlockedAsDefault, bool doNotEnforceTagPolicyHoldForVersions)** | void |  |
 | **SetComplianceTagWithExplicitMetasUpdate(string complianceTag, int complianceFlags, DateTime complianceTagWrittenTime, string userEmailAddress)** | void |  |
 | **SetComplianceTagWithHold(string complianceTag)** | void |  |
 | **SetComplianceTagWithMetaInfo(string complianceTag, bool blockDelete, bool blockEdit, DateTime complianceTagWrittenTime, string userEmailAddress, bool isTagSuperLock, bool isRecordUnlockedAsDefault)** | void |  |
@@ -18224,7 +18251,6 @@ Namespace: Microsoft.SharePoint.Client
 | Name | Returns | Summary |
 |---|---|---|
 | **DeltaSync(ClientRuntimeContext context, int top, string startDateTime, string skipToken)** | ClientResult<string> |  |
-| **GetRecentFiles(ClientRuntimeContext context, int top, string skipToken)** | ClientResult<string> |  |
 | **GetRecommendations(ClientRuntimeContext context, int top)** | ClientResult<string> |  |
 ## RecentFilesParams Class
 
@@ -20648,6 +20674,7 @@ Namespace: Microsoft.SharePoint.Client
 | **CompletedSuccessfully** |  |
 | **AccessRequestsQueued** |  |
 | **ParentListIsNull** |  |
+| **SharingBlockedByCircleOfWork** |  |
 | **ConsumerRetainInheritedPermissionsRequired** |  |
 | **ExternalSharingNotAllowedViaB2BGuestInviteSetting** |  |
 | **SharingToBlockedDomainB2BCollaborationSettings** |  |
@@ -26114,6 +26141,7 @@ Namespace: Microsoft.SharePoint.Client.Sharing
 | **SharingToGuestUserNotCurrentlyOnSharedChannelNotAllowed** |  |
 | **InvitationBlockedByAADB2BCollaborationSettings** |  |
 | **SharingToBlockedBySiteRAC** |  |
+| **SharingBlockedByCircleOfWork** |  |
 ## SharingLinkExpressOptions Enum
 
 Namespace: Microsoft.SharePoint.Client.Sharing
@@ -26653,6 +26681,20 @@ Namespace: Microsoft.SharePoint.Client.Utilities
 | **All** |  |
 | **AppConsentPrincipal** |  |
 | **ReservedForFutureUse** |  |
+## SmartWikiEntryScopeValue Enum
+
+Namespace: Microsoft.SharePoint.Client.Utilities
+
+
+
+### Values
+
+| Name | Summary |
+|---|---|
+| **NoSites** |  |
+| **AllSites** |  |
+| **ExcludeSelectedSites** |  |
+| **IncludeSelectedSites** |  |
 ## SPSocialSwitch Class
 
 Namespace: Microsoft.SharePoint.Client.Utilities

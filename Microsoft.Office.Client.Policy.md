@@ -954,6 +954,7 @@ Base class: ClientObject
 | **SetAllowFilesWithKeepLabelToBeDeletedSPO(ClientRuntimeContext context, bool allowDeletion)** | void |  |
 | **SetComplianceTagOnBulkItems(ClientRuntimeContext context, IList<int> itemIds, string listUrl, string complianceTagValue)** | IList<int> |  |
 | **SetContainerRetentionPolicy(string siteId, Guid defaultContainerLabel)** | void |  |
+| **SetDoNotEnforceTagPolicyHoldForVersions(string complianceTagName, bool value)** | void |  |
 | **SetHoldGracePeriodInDays(ClientRuntimeContext context, int gracePeriodInDays)** | void |  |
 | **SetListComplianceTag(ClientRuntimeContext context, string listUrl, string complianceTagValue, bool blockDelete, bool blockEdit, bool syncToItems)** | void |  |
 | **SetListComplianceTagWithMetaInfo(ClientRuntimeContext context, string listUrl, string complianceTagValue, bool blockDelete, bool blockEdit, DateTime complianceTagWrittenTime, string userEmailAddress, bool syncToItems)** | void |  |

@@ -1328,6 +1328,7 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SitePermissions** |  |
 | **UserPermissions** |  |
 | **DetailedEEEU** |  |
+| **GroupPermissions** |  |
 ## ReportStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
@@ -1731,7 +1732,6 @@ Base class: ClientObject
 | **BlockDownloadLinksFileType** | [BlockDownloadLinksFileTypes](#blockdownloadlinksfiletypes-enum) |  |
 | **BlockDownloadMicrosoft365GroupIds** | Guid[] |  |
 | **BlockDownloadPolicy** | bool |  |
-| **BlockDownloadPolicyFileTypeIds** | IList<string> |  |
 | **BlockGuestsAsSiteAdmin** | SharingState |  |
 | **BonusDiskQuota** | long |  |
 | **ClearGroupId** | bool |  |
@@ -1811,6 +1811,7 @@ Base class: ClientObject
 | **RemoveVersionExpirationFileTypeOverride** | string[] |  |
 | **RequestFilesLinkEnabled** | bool |  |
 | **RequestFilesLinkExpirationInDays** | int |  |
+| **RestrictAccessControlForAgenticUser** | bool |  |
 | **RestrictContentOrgWideSearch** | bool |  |
 | **RestrictedAccessControl** | bool |  |
 | **RestrictedAccessControlGroups** | Guid[] |  |
@@ -1900,7 +1901,6 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **BlockDownloadLinksFileType** | string |  |
 | **BlockDownloadMicrosoft365GroupIds** | string |  |
 | **BlockDownloadPolicy** | string |  |
-| **BlockDownloadPolicyFileTypeIds** | string |  |
 | **BlockGuestsAsSiteAdmin** | string |  |
 | **BonusDiskQuota** | string |  |
 | **ClearGroupId** | string |  |
@@ -1980,6 +1980,7 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **RemoveVersionExpirationFileTypeOverride** | string |  |
 | **RequestFilesLinkEnabled** | string |  |
 | **RequestFilesLinkExpirationInDays** | string |  |
+| **RestrictAccessControlForAgenticUser** | string |  |
 | **RestrictContentOrgWideSearch** | string |  |
 | **RestrictedAccessControl** | string |  |
 | **RestrictedAccessControlGroups** | string |  |
@@ -2678,6 +2679,8 @@ Base class: ClientValueObject
 | **DetailedEEEUReportMaxRowCount** | int |  |
 | **DetailedEEEUSchemaVersion** | int |  |
 | **EEEUType** | string |  |
+| **EntriesWithNoData** | IList<string> |  |
+| **InvalidEntries** | IList<string> |  |
 | **InvalidUserEntries** | IList<string> |  |
 | **LabelId** | Guid |  |
 | **LabelName** | string |  |
@@ -2700,6 +2703,7 @@ Base class: ClientValueObject
 | **SitesFoundEEEU** | int |  |
 | **SitesFoundSharingLink** | int |  |
 | **Status** | string |  |
+| **TargetGroupNames** | IList<string> |  |
 | **TemplatesEEEU** | IList<string> |  |
 | **TemplatesSitePermissions** | IList<string> |  |
 | **TriggeredDateTime** | string |  |
@@ -3546,6 +3550,7 @@ Base class: ClientValueObject
 |---|---|---|
 | **AgentID** | string |  |
 | **AgentName** | string |  |
+| **AgentPlatform** | string |  |
 | **AgentType** | string |  |
 | **AgentVersion** | string |  |
 | **Department** | string |  |
@@ -3663,7 +3668,11 @@ Base class: ClientValueObject
 | Name | Type | Summary |
 |---|---|---|
 | **AgentName** | string |  |
+| **AgentPlatform** | string |  |
 | **AgentType** | string |  |
+| **IncludeAgentPlatform** | bool |  |
+| **IncludeOperations** | bool |  |
+| **Operations** | string |  |
 | **RequestVolume** | long |  |
 | **SitesAccessed** | long |  |
 | **TypeId** | string |  |
@@ -4684,12 +4693,17 @@ Base class: ClientValueObject
 | **AppOnlyPermissions** | IList<string> |  |
 | **CopilotEmbeddedChatHosts** | IList<string> |  |
 | **DelegatedPermissions** | IList<string> |  |
+| **EnableAutoExpirationVersionTrim** | [NullableBoolean](#nullableboolean-enum) |  |
+| **ExpireVersionsAfterDays** | int |  |
+| **FileTypesForVersionExpiration** | string[] |  |
 | **ItemMajorVersionLimit** | int |  |
 | **OverrideTenantSharingCapability** | bool |  |
 | **OverrideTenantSharingCapabilityNullable** | [NullableBoolean](#nullableboolean-enum) |  |
 | **OwningApplicationId** | Guid |  |
 | **OwningApplicationName** | string |  |
+| **RemoveVersionExpirationFileTypeOverride** | string[] |  |
 | **SharingCapability** | [SharingCapabilities](#sharingcapabilities-enum) |  |
+| **VersionPolicyFileTypeOverride** | [SPOFileVersionFileTypePolicySettings](#spofileversionfiletypepolicysettings-class)[] |  |
 | **TypeId** | string |  |
 ### Methods
 
@@ -5189,6 +5203,7 @@ Base class: ClientObject
 | **IsMultipleVivaConnectionsFlightEnabled** | bool |  |
 | **IsOnlyCertifiedAppsAllowed** | bool |  |
 | **IsSelfServiceContainerTypeManagementEnabled** | bool |  |
+| **IsTenantAdminReadOnlyAdvanceNoticeEnabled** | bool |  |
 | **IsUnmanagedSyncClientForTenantRestricted** | bool |  |
 | **IsUnmanagedSyncClientRestrictionFlightEnabled** | bool |  |
 | **IsVivaHomeFlightEnabled** | bool |  |
@@ -5306,6 +5321,9 @@ Base class: ClientObject
 | **SignInAccelerationDomain** | string |  |
 | **SiteOwnerManageLegacyServicePrincipalEnabled** | bool |  |
 | **SiteOwnersCanAccessMissingContent** | bool |  |
+| **SmartWikiEntryScope** | SmartWikiEntryScopeValue |  |
+| **SmartWikiEntrySiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **SmartWikiEntrySiteList** | IEnumerable<Guid> |  |
 | **SocialBarOnSitePagesDisabled** | bool |  |
 | **SpecialCharactersStateInFileFolderNames** | [SpecialCharactersState](#specialcharactersstate-enum) |  |
 | **SPJitDlpPolicyData** | SPJitDlpPolicyData |  |
@@ -5396,6 +5414,7 @@ Base class: ClientObject
 | **ApplyBrandFontPackageById(Guid fontPackageID, string targetWebUrl)** | void |  |
 | **ApplyListDesign(string webUrl, Guid listDesignId)** | ClientObjectList<[TenantSiteScriptActionResult](#tenantsitescriptactionresult-class)> |  |
 | **ApplySiteDesign(string webUrl, Guid siteDesignId)** | ClientObjectList<[TenantSiteScriptActionResult](#tenantsitescriptactionresult-class)> |  |
+| **ApplySPOContainerTypeFileVersionPolicy(Guid containerTypeId, [SPOFileVersionPolicySettings](#spofileversionpolicysettings-class) versionPolicy, IList<TenantApplyFileVersionPolicyRequestAction> requestActions)** | [SpoOperation](#spooperation-class) |  |
 | **ApplyTenantFileVersionPolicy([SPOFileVersionPolicySettings](#spofileversionpolicysettings-class) versionPolicy, IList<TenantApplyFileVersionPolicyRequestAction> tenantApplyFileVersionPolicyRequestActions)** | [SpoOperation](#spooperation-class) |  |
 | **ArchiveSiteById(Guid siteId)** | [SpoOperation](#spooperation-class) |  |
 | **ArchiveSiteByUrl(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
@@ -5529,6 +5548,8 @@ Base class: ClientObject
 | **GetSPOContainersByApplicationId(Guid owningApplicationId, bool paged, string pagingToken, [SPContainerArchiveStatusFilterProperties](#spcontainerarchivestatusfilterproperties-enum) archiveStatus)** | ClientResult<[SPContainerCollection](#spcontainercollection-class)> |  |
 | **GetSPOContainerTypeById(Guid containerTypeId, [SPContainerTypeTenantType](#spcontainertypetenanttype-enum) containerTenantType)** | ClientResult<[SPContainerTypeProperties](#spcontainertypeproperties-class)> |  |
 | **GetSPOContainerTypeConfigurationByContainerTypeId(Guid containerTypeId)** | ClientResult<[SPContainerTypeConfigurationProperties](#spcontainertypeconfigurationproperties-class)> |  |
+| **GetSPOContainerTypeFileVersionPolicyJobImpact(Guid containerTypeId, [SPOFileVersionPolicySettings](#spofileversionpolicysettings-class) versionPolicy)** | ClientResult<[SPOTenantVersionPolicyImpact](#spotenantversionpolicyimpact-class)> |  |
+| **GetSPOContainerTypeFileVersionPolicyJobProgress(Guid containerTypeId)** | ClientResult<string> |  |
 | **GetSPOContainerTypes([SPContainerTypeTenantType](#spcontainertypetenanttype-enum) containerTenantType)** | IList<[SPContainerTypeProperties](#spcontainertypeproperties-class)> |  |
 | **GetSPOCopilotPromoUsageStatistics()** | ClientResult<[SPOCopilotPromoUsage](#spocopilotpromousage-class)> |  |
 | **GetSPOCrossTenantContentMoveState(MnAWorkManagerContentType workManagerContentType, string partnerHostUrl, string sourceContentKey, Guid siteMoveId, int mnAMoveState, int mnAMoveDirection, uint limit, DateTime moveStartTime, DateTime moveEndTime, OrgRelationRole partnerRole)** | ClientResult<string> |  |
@@ -5562,6 +5583,7 @@ Base class: ClientObject
 | **GetTenantInstances()** | ClientObjectList<[SPOTenantInstance](#spotenantinstance-class)> |  |
 | **GetTenantTheme(string name)** | [ThemeProperties](#themeproperties-class) |  |
 | **GetTenantUserIdentityMappingItem(TenantIdentityMappingUserField field, string value)** | ClientObjectList<[SPOTenantUserIdentityMapping](#spotenantuseridentitymapping-class)> |  |
+| **GetUseGraphUrlSettings()** | ClientResult<string> |  |
 | **GetUserMigrationProperties(string userPrincipalName)** | [UserMigrationProperties](#usermigrationproperties-class) |  |
 | **GetUserMigrationPropertiesByFilter([UserMigrationPropertiesEnumerableFilter](#usermigrationpropertiesenumerablefilter-class) userMigrationPropertiesEnumerableFilter)** | [UserMigrationPropertiesEnumerable](#usermigrationpropertiesenumerable-class) |  |
 | **GetVersionPolicyForDocLibsJobProgress(string siteUrl)** | ClientResult<string> |  |
@@ -5629,6 +5651,7 @@ Base class: ClientObject
 | **RemoveSPOContainerByContainerSiteUrl(string containerSiteUrl)** | void |  |
 | **RemoveSPOContainerRole(string ContainerId, string loginName, string roleName)** | void |  |
 | **RemoveSPOContainerType([SPDeletedContainerTypeProperties](#spdeletedcontainertypeproperties-class) spDeletedContainerTypeProperties)** | void |  |
+| **RemoveSPOContainerTypeFileVersionPolicyJob(Guid containerTypeId)** | [SpoOperation](#spooperation-class) |  |
 | **RemoveSPORestrictedSearchAllowedList(IList<string> siteUrls)** | void |  |
 | **RemoveSPOTenantOrgRelation(OrgRelationScenario scenario, OrgRelationRole partnerRole, string partnerMySiteHostUrl)** | void |  |
 | **RemoveSPOTenantSiteUserInvitations(string siteUrl, string emailAddress, bool countOnly)** | ClientResult<int> |  |
@@ -5674,6 +5697,7 @@ Base class: ClientObject
 | **SetRestrictedSiteCreationForApps(bool shouldUpdateEnabled, bool enabled, bool shouldUpdateMode, RestrictedSiteCreationMode mode, bool shouldUpdateSiteType, RestrictedSiteCreationSiteType siteType, IList<Guid> appIds)** | void |  |
 | **SetRestrictedSiteCreationForAppsAuditOnly(bool auditOnly)** | void |  |
 | **SetSiteAdmin(string siteUrl, string loginName, bool isSiteAdmin)** | User |  |
+| **SetSmartWikiEntrySettings(SmartWikiEntryScopeValue scope, Guid[] siteIds)** | void |  |
 | **SetSPEmbeddedApplicationPermissions([SPSyntexApplicationProperties](#spsyntexapplicationproperties-class) spSyntexApplicationProperties)** | ClientResult<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)> |  |
 | **SetSPEmbeddedApplicationProperties([SPSyntexApplicationProperties](#spsyntexapplicationproperties-class) spSyntexApplicationProperties)** | ClientResult<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)> |  |
 | **SetSPHSite(string sphSiteUrl)** | ClientResult<string> |  |
@@ -5694,6 +5718,9 @@ Base class: ClientObject
 | **SetTenantCdnPolicy([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, [SPOTenantCdnPolicyType](#spotenantcdnpolicytype-enum) policyType, string policyValue)** | void |  |
 | **SetTenantIdentityMigrationState(TenantIdentityMigrationState state)** | void |  |
 | **SetTenantOutOfBoxSiteTemplateSettings([TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class) updateInfo)** | ClientResult<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)> |  |
+| **SetUseGraphUrlAppsListSetting(string useGraphUrlAppsList)** | void |  |
+| **SetUseGraphUrlIsEnabledSetting(bool useGraphUrlIsEnabled)** | void |  |
+| **SetUseGraphUrlSettings(bool useGraphUrlIsEnabled, string useGraphUrlAppsList)** | void |  |
 | **SetWebTheme(string themeName, string webUrl)** | ClientResult<string> |  |
 | **SetWorkflows2013Enabled(bool enabled)** | void |  |
 | **StartSPOCrossTenantContentMove(MnAWorkManagerContentType workManagerContentType, string sourceContentKey, string targetContentKey, string targetCrossTenantHostUrl, DateTime preferredMoveBeginDate, DateTime preferredMoveEndDate, bool validationOnly, bool force)** | ClientResult<string> |  |
@@ -6277,6 +6304,7 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **IsMultipleVivaConnectionsFlightEnabled** | string |  |
 | **IsOnlyCertifiedAppsAllowed** | string |  |
 | **IsSelfServiceContainerTypeManagementEnabled** | string |  |
+| **IsTenantAdminReadOnlyAdvanceNoticeEnabled** | string |  |
 | **IsUnmanagedSyncClientForTenantRestricted** | string |  |
 | **IsUnmanagedSyncClientRestrictionFlightEnabled** | string |  |
 | **IsVivaHomeFlightEnabled** | string |  |
@@ -6394,6 +6422,9 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SignInAccelerationDomain** | string |  |
 | **SiteOwnerManageLegacyServicePrincipalEnabled** | string |  |
 | **SiteOwnersCanAccessMissingContent** | string |  |
+| **SmartWikiEntryScope** | string |  |
+| **SmartWikiEntrySiteInfoList** | string |  |
+| **SmartWikiEntrySiteList** | string |  |
 | **SocialBarOnSitePagesDisabled** | string |  |
 | **SpecialCharactersStateInFileFolderNames** | string |  |
 | **SPJitDlpPolicyData** | string |  |
