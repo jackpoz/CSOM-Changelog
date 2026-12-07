@@ -1,116 +1,116 @@
-# Microsoft.ProjectServer.Client.dll v.16.1.0.0 API documentation
+# Microsoft.ProjectServer.Client v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [AccrueAt Enum](#accrueat-enum) | [EventHandlerPropertyNames Class](#eventhandlerpropertynames-class) | [QueueJob Class](#queuejob-class) |
-| [Assignment Class](#assignment-class) | [EventPropertyNames Class](#eventpropertynames-class) | [QueueJobCollection Class](#queuejobcollection-class) |
-| [AssignmentCreationInformation Class](#assignmentcreationinformation-class) | [FixedCostAccrual Enum](#fixedcostaccrual-enum) | [QueueJobObjectPropertyNames Class](#queuejobobjectpropertynames-class) |
-| [AssignmentObjectPropertyNames Class](#assignmentobjectpropertynames-class) | [JobState Enum](#jobstate-enum) | [QueueJobPropertyNames Class](#queuejobpropertynames-class) |
-| [AssignmentPropertyNames Class](#assignmentpropertynames-class) | [LookupCost Class](#lookupcost-class) | [QueueMsgType Enum](#queuemsgtype-enum) |
-| [BaseCalendarException Class](#basecalendarexception-class) | [LookupCostPropertyNames Class](#lookupcostpropertynames-class) | [ReadyToLeaveProjectStageValue Enum](#readytoleaveprojectstagevalue-enum) |
-| [BookingType Enum](#bookingtype-enum) | [LookupDate Class](#lookupdate-class) | [ResourceCalendarException Class](#resourcecalendarexception-class) |
-| [Calendar Class](#calendar-class) | [LookupDatePropertyNames Class](#lookupdatepropertynames-class) | [ResourceEngagement Class](#resourceengagement-class) |
-| [CalendarCollection Class](#calendarcollection-class) | [LookupDuration Class](#lookupduration-class) | [ResourceEngagementCollection Class](#resourceengagementcollection-class) |
-| [CalendarCreationInformation Class](#calendarcreationinformation-class) | [LookupDurationPropertyNames Class](#lookupdurationpropertynames-class) | [ResourceEngagementComment Class](#resourceengagementcomment-class) |
-| [CalendarException Class](#calendarexception-class) | [LookupEntry Class](#lookupentry-class) | [ResourceEngagementPropertyNames Class](#resourceengagementpropertynames-class) |
-| [CalendarExceptionCollection Class](#calendarexceptioncollection-class) | [LookupEntryCollection Class](#lookupentrycollection-class) | [ResourceEngagementTimephasedCollection Class](#resourceengagementtimephasedcollection-class) |
-| [CalendarExceptionCreationInformation Class](#calendarexceptioncreationinformation-class) | [LookupEntryCreationInformation Class](#lookupentrycreationinformation-class) | [ResourceEngagementTimephasedPeriod Class](#resourceengagementtimephasedperiod-class) |
-| [CalendarExceptionObjectPropertyNames Class](#calendarexceptionobjectpropertynames-class) | [LookupEntryPropertyNames Class](#lookupentrypropertynames-class) | [ResourcePlan Class](#resourceplan-class) |
-| [CalendarExceptionPropertyNames Class](#calendarexceptionpropertynames-class) | [LookupEntryValue Class](#lookupentryvalue-class) | [ResourcePlanObjectPropertyNames Class](#resourceplanobjectpropertynames-class) |
-| [CalendarObjectPropertyNames Class](#calendarobjectpropertynames-class) | [LookupMask Class](#lookupmask-class) | [ResourcePlanPropertyNames Class](#resourceplanpropertynames-class) |
-| [CalendarPropertyNames Class](#calendarpropertynames-class) | [LookupNumber Class](#lookupnumber-class) | [ResourceType Enum](#resourcetype-enum) |
-| [CalendarRecurrenceDays Enum](#calendarrecurrencedays-enum) | [LookupNumberPropertyNames Class](#lookupnumberpropertynames-class) | [ScriptTypeFactory Class](#scripttypefactory-class) |
-| [CalendarRecurrenceType Enum](#calendarrecurrencetype-enum) | [LookupTable Class](#lookuptable-class) | [ServiceStatus Class](#servicestatus-class) |
-| [CalendarRecurrenceWeek Enum](#calendarrecurrenceweek-enum) | [LookupTableCollection Class](#lookuptablecollection-class) | [ServiceStatusPropertyNames Class](#servicestatuspropertynames-class) |
-| [CommittedDecisionResult Enum](#committeddecisionresult-enum) | [LookupTableConstants Enum](#lookuptableconstants-enum) | [Stage Class](#stage-class) |
-| [ConstraintType Enum](#constrainttype-enum) | [LookupTableCreationInformation Class](#lookuptablecreationinformation-class) | [StageCollection Class](#stagecollection-class) |
-| [CostRateCreationInformation Class](#costratecreationinformation-class) | [LookupTableMaskSequence Enum](#lookuptablemasksequence-enum) | [StageCreationInformation Class](#stagecreationinformation-class) |
-| [CostRateTableName Enum](#costratetablename-enum) | [LookupTableObjectPropertyNames Class](#lookuptableobjectpropertynames-class) | [StageCustomField Class](#stagecustomfield-class) |
-| [CurrencySymbolPosition Enum](#currencysymbolposition-enum) | [LookupTablePropertyNames Class](#lookuptablepropertynames-class) | [StageCustomFieldCollection Class](#stagecustomfieldcollection-class) |
-| [CustomField Class](#customfield-class) | [LookupTables Class](#lookuptables-class) | [StageCustomFieldCreationInformation Class](#stagecustomfieldcreationinformation-class) |
-| [CustomFieldCollection Class](#customfieldcollection-class) | [LookupTableSortOrder Enum](#lookuptablesortorder-enum) | [StageCustomFieldObjectPropertyNames Class](#stagecustomfieldobjectpropertynames-class) |
-| [CustomFieldCreationInformation Class](#customfieldcreationinformation-class) | [LookupText Class](#lookuptext-class) | [StageCustomFieldPropertyNames Class](#stagecustomfieldpropertynames-class) |
-| [CustomFieldObjectPropertyNames Class](#customfieldobjectpropertynames-class) | [LookupTextObjectPropertyNames Class](#lookuptextobjectpropertynames-class) | [StageDetailPage Class](#stagedetailpage-class) |
-| [CustomFieldPropertyNames Class](#customfieldpropertynames-class) | [LookupTextPropertyNames Class](#lookuptextpropertynames-class) | [StageDetailPageCollection Class](#stagedetailpagecollection-class) |
-| [CustomFieldRollupType Enum](#customfieldrolluptype-enum) | [OvertimeRateFormat Enum](#overtimerateformat-enum) | [StageDetailPageCreationInformation Class](#stagedetailpagecreationinformation-class) |
-| [CustomFieldType Enum](#customfieldtype-enum) | [PageSizes Class](#pagesizes-class) | [StageDetailPageObjectPropertyNames Class](#stagedetailpageobjectpropertynames-class) |
-| [DeletedPublishedAssignment Class](#deletedpublishedassignment-class) | [PageSizesPropertyNames Class](#pagesizespropertynames-class) | [StageDetailPagePropertyNames Class](#stagedetailpagepropertynames-class) |
-| [DeletedPublishedAssignmentCollection Class](#deletedpublishedassignmentcollection-class) | [Phase Class](#phase-class) | [StageObjectPropertyNames Class](#stageobjectpropertynames-class) |
-| [DeletedPublishedAssignmentPropertyNames Class](#deletedpublishedassignmentpropertynames-class) | [PhaseCollection Class](#phasecollection-class) | [StagePropertyNames Class](#stagepropertynames-class) |
-| [DependencyType Enum](#dependencytype-enum) | [PhaseCreationInformation Class](#phasecreationinformation-class) | [StandardRateFormat Enum](#standardrateformat-enum) |
-| [DraftAssignment Class](#draftassignment-class) | [PhaseObjectPropertyNames Class](#phaseobjectpropertynames-class) | [StatusApprovalType Enum](#statusapprovaltype-enum) |
-| [DraftAssignmentCollection Class](#draftassignmentcollection-class) | [PhasePropertyNames Class](#phasepropertynames-class) | [StatusAssignment Class](#statusassignment-class) |
-| [DraftAssignmentObjectPropertyNames Class](#draftassignmentobjectpropertynames-class) | [PlanAssignment Class](#planassignment-class) | [StatusAssignmentCollection Class](#statusassignmentcollection-class) |
-| [DraftAssignmentPropertyNames Class](#draftassignmentpropertynames-class) | [PlanAssignmentCollection Class](#planassignmentcollection-class) | [StatusAssignmentCreationInformation Class](#statusassignmentcreationinformation-class) |
-| [DraftProject Class](#draftproject-class) | [PlanAssignmentCreationInformation Class](#planassignmentcreationinformation-class) | [StatusAssignmentHistoryLine Class](#statusassignmenthistoryline-class) |
-| [DraftProjectObjectPropertyNames Class](#draftprojectobjectpropertynames-class) | [PlanAssignmentInterval Class](#planassignmentinterval-class) | [StatusAssignmentHistoryLineCollection Class](#statusassignmenthistorylinecollection-class) |
-| [DraftProjectPropertyNames Class](#draftprojectpropertynames-class) | [PlanAssignmentIntervalCollection Class](#planassignmentintervalcollection-class) | [StatusAssignmentHistoryLineObjectPropertyNames Class](#statusassignmenthistorylineobjectpropertynames-class) |
-| [DraftProjectResource Class](#draftprojectresource-class) | [PlanAssignmentIntervalCreationInformation Class](#planassignmentintervalcreationinformation-class) | [StatusAssignmentHistoryLinePropertyNames Class](#statusassignmenthistorylinepropertynames-class) |
-| [DraftProjectResourceCollection Class](#draftprojectresourcecollection-class) | [PlanAssignmentIntervalPropertyNames Class](#planassignmentintervalpropertynames-class) | [StatusAssignmentObjectPropertyNames Class](#statusassignmentobjectpropertynames-class) |
-| [DraftProjectResourceObjectPropertyNames Class](#draftprojectresourceobjectpropertynames-class) | [PlanAssignmentObjectPropertyNames Class](#planassignmentobjectpropertynames-class) | [StatusAssignmentPropertyNames Class](#statusassignmentpropertynames-class) |
-| [DraftProjectResourcePropertyNames Class](#draftprojectresourcepropertynames-class) | [PlanAssignmentPropertyNames Class](#planassignmentpropertynames-class) | [StatusTask Class](#statustask-class) |
-| [DraftTask Class](#drafttask-class) | [Project Class](#project-class) | [StatusTaskCreationInformation Class](#statustaskcreationinformation-class) |
-| [DraftTaskCollection Class](#drafttaskcollection-class) | [ProjectCollection Class](#projectcollection-class) | [StatusTaskObjectPropertyNames Class](#statustaskobjectpropertynames-class) |
-| [DraftTaskLink Class](#drafttasklink-class) | [ProjectContext Class](#projectcontext-class) | [StatusTaskPropertyNames Class](#statustaskpropertynames-class) |
-| [DraftTaskLinkCollection Class](#drafttasklinkcollection-class) | [ProjectCreationInformation Class](#projectcreationinformation-class) | [StatusTransactionState Enum](#statustransactionstate-enum) |
-| [DraftTaskLinkObjectPropertyNames Class](#drafttasklinkobjectpropertynames-class) | [ProjectDetailPage Class](#projectdetailpage-class) | [StatusUpdateType Enum](#statusupdatetype-enum) |
-| [DraftTaskLinkPropertyNames Class](#drafttasklinkpropertynames-class) | [ProjectDetailPageCollection Class](#projectdetailpagecollection-class) | [StrategicImpactBehavior Enum](#strategicimpactbehavior-enum) |
-| [DraftTaskObjectPropertyNames Class](#drafttaskobjectpropertynames-class) | [ProjectDetailPageCollectionObjectPropertyNames Class](#projectdetailpagecollectionobjectpropertynames-class) | [Task Class](#task-class) |
-| [DraftTaskPropertyNames Class](#drafttaskpropertynames-class) | [ProjectDetailPageCreationInformation Class](#projectdetailpagecreationinformation-class) | [TaskCreationInformation Class](#taskcreationinformation-class) |
-| [Engagement Class](#engagement-class) | [ProjectDetailPageObjectPropertyNames Class](#projectdetailpageobjectpropertynames-class) | [TaskLink Class](#tasklink-class) |
-| [EngagementComment Class](#engagementcomment-class) | [ProjectDetailPagePropertyNames Class](#projectdetailpagepropertynames-class) | [TaskLinkCreationInformation Class](#tasklinkcreationinformation-class) |
-| [EngagementCommentCollection Class](#engagementcommentcollection-class) | [ProjectDetailPageType Enum](#projectdetailpagetype-enum) | [TaskLinkPropertyNames Class](#tasklinkpropertynames-class) |
-| [EngagementCommentObjectPropertyNames Class](#engagementcommentobjectpropertynames-class) | [ProjectEngagement Class](#projectengagement-class) | [TaskObjectPropertyNames Class](#taskobjectpropertynames-class) |
-| [EngagementCommentPropertyNames Class](#engagementcommentpropertynames-class) | [ProjectEngagementCollection Class](#projectengagementcollection-class) | [TaskPropertyNames Class](#taskpropertynames-class) |
-| [EngagementContourType Enum](#engagementcontourtype-enum) | [ProjectEngagementComment Class](#projectengagementcomment-class) | [TaskType Enum](#tasktype-enum) |
-| [EngagementCreationInformation Class](#engagementcreationinformation-class) | [ProjectEngagementCreationInformation Class](#projectengagementcreationinformation-class) | [TimePhase Class](#timephase-class) |
-| [EngagementObjectPropertyNames Class](#engagementobjectpropertynames-class) | [ProjectEngagementPropertyNames Class](#projectengagementpropertynames-class) | [TimePhaseObjectPropertyNames Class](#timephaseobjectpropertynames-class) |
-| [EngagementPropertyNames Class](#engagementpropertynames-class) | [ProjectEngagementTimephasedCollection Class](#projectengagementtimephasedcollection-class) | [TimePhasePropertyNames Class](#timephasepropertynames-class) |
-| [EngagementSaveConflictException Class](#engagementsaveconflictexception-class) | [ProjectEngagementTimephasedPeriod Class](#projectengagementtimephasedperiod-class) | [TimeScale Enum](#timescale-enum) |
-| [EngagementStatus Enum](#engagementstatus-enum) | [ProjectObjectPropertyNames Class](#projectobjectpropertynames-class) | [TimeSheet Class](#timesheet-class) |
-| [EngagementTimephasedPeriod Class](#engagementtimephasedperiod-class) | [ProjectPropertyNames Class](#projectpropertynames-class) | [TimeSheetEntryMode Enum](#timesheetentrymode-enum) |
-| [EngagementTimephasedPeriodCreationInformation Class](#engagementtimephasedperiodcreationinformation-class) | [ProjectResource Class](#projectresource-class) | [TimeSheetLine Class](#timesheetline-class) |
-| [EngagementTimephasedPeriodPropertyNames Class](#engagementtimephasedperiodpropertynames-class) | [ProjectResourceCreationInformation Class](#projectresourcecreationinformation-class) | [TimeSheetLineClass Enum](#timesheetlineclass-enum) |
-| [EnterpriseProjectType Class](#enterpriseprojecttype-class) | [ProjectResourceObjectPropertyNames Class](#projectresourceobjectpropertynames-class) | [TimeSheetLineCollection Class](#timesheetlinecollection-class) |
-| [EnterpriseProjectTypeCollection Class](#enterpriseprojecttypecollection-class) | [ProjectResourcePropertyNames Class](#projectresourcepropertynames-class) | [TimeSheetLineCreationInformation Class](#timesheetlinecreationinformation-class) |
-| [EnterpriseProjectTypeCreationInformation Class](#enterpriseprojecttypecreationinformation-class) | [ProjectServer Class](#projectserver-class) | [TimeSheetLineObjectPropertyNames Class](#timesheetlineobjectpropertynames-class) |
-| [EnterpriseProjectTypeObjectPropertyNames Class](#enterpriseprojecttypeobjectpropertynames-class) | [ProjectServerData Class](#projectserverdata-class) | [TimeSheetLinePropertyNames Class](#timesheetlinepropertynames-class) |
-| [EnterpriseProjectTypePropertyNames Class](#enterpriseprojecttypepropertynames-class) | [ProjectServerObjectPropertyNames Class](#projectserverobjectpropertynames-class) | [TimeSheetLineStatus Enum](#timesheetlinestatus-enum) |
-| [EnterpriseProjectTypeSiteCreationOptions Enum](#enterpriseprojecttypesitecreationoptions-enum) | [ProjectServerPropertyNames Class](#projectserverpropertynames-class) | [TimeSheetObjectPropertyNames Class](#timesheetobjectpropertynames-class) |
-| [EnterpriseResource Class](#enterpriseresource-class) | [ProjectSummaryTask Class](#projectsummarytask-class) | [TimeSheetPeriod Class](#timesheetperiod-class) |
-| [EnterpriseResourceCollection Class](#enterpriseresourcecollection-class) | [ProjectSummaryTaskPropertyNames Class](#projectsummarytaskpropertynames-class) | [TimeSheetPeriodCollection Class](#timesheetperiodcollection-class) |
-| [EnterpriseResourceCostRate Class](#enterpriseresourcecostrate-class) | [ProjectType Enum](#projecttype-enum) | [TimeSheetPeriodObjectPropertyNames Class](#timesheetperiodobjectpropertynames-class) |
-| [EnterpriseResourceCostRateCollection Class](#enterpriseresourcecostratecollection-class) | [ProjectUtilizationType Enum](#projectutilizationtype-enum) | [TimeSheetPeriodPropertyNames Class](#timesheetperiodpropertynames-class) |
-| [EnterpriseResourceCostRatePropertyNames Class](#enterpriseresourcecostratepropertynames-class) | [PublishedAssignment Class](#publishedassignment-class) | [TimeSheetPropertyNames Class](#timesheetpropertynames-class) |
-| [EnterpriseResourceCostRateTable Class](#enterpriseresourcecostratetable-class) | [PublishedAssignmentCollection Class](#publishedassignmentcollection-class) | [TimeSheetStatus Enum](#timesheetstatus-enum) |
-| [EnterpriseResourceCostRateTableCollection Class](#enterpriseresourcecostratetablecollection-class) | [PublishedAssignmentObjectPropertyNames Class](#publishedassignmentobjectpropertynames-class) | [TimeSheetValidationType Enum](#timesheetvalidationtype-enum) |
-| [EnterpriseResourceCostRateTableObjectPropertyNames Class](#enterpriseresourcecostratetableobjectpropertynames-class) | [PublishedAssignmentPropertyNames Class](#publishedassignmentpropertynames-class) | [TimeSheetWork Class](#timesheetwork-class) |
-| [EnterpriseResourceCostRateTablePropertyNames Class](#enterpriseresourcecostratetablepropertynames-class) | [PublishedProject Class](#publishedproject-class) | [TimeSheetWorkCollection Class](#timesheetworkcollection-class) |
-| [EnterpriseResourceCreationInformation Class](#enterpriseresourcecreationinformation-class) | [PublishedProjectObjectPropertyNames Class](#publishedprojectobjectpropertynames-class) | [TimeSheetWorkCreationInformation Class](#timesheetworkcreationinformation-class) |
-| [EnterpriseResourceObjectPropertyNames Class](#enterpriseresourceobjectpropertynames-class) | [PublishedProjectPropertyNames Class](#publishedprojectpropertynames-class) | [TimeSheetWorkPropertyNames Class](#timesheetworkpropertynames-class) |
-| [EnterpriseResourcePropertyNames Class](#enterpriseresourcepropertynames-class) | [PublishedProjectResource Class](#publishedprojectresource-class) | [TrackingMode Enum](#trackingmode-enum) |
-| [EnterpriseResourceType Enum](#enterpriseresourcetype-enum) | [PublishedProjectResourceCollection Class](#publishedprojectresourcecollection-class) | [UpdateProjectStageStatusFieldValue Enum](#updateprojectstagestatusfieldvalue-enum) |
-| [EntityType Class](#entitytype-class) | [PublishedProjectResourceObjectPropertyNames Class](#publishedprojectresourceobjectpropertynames-class) | [UtilizationType Enum](#utilizationtype-enum) |
-| [EntityTypePropertyNames Class](#entitytypepropertynames-class) | [PublishedProjectResourcePropertyNames Class](#publishedprojectresourcepropertynames-class) | [WorkContourType Enum](#workcontourtype-enum) |
-| [EntityTypes Class](#entitytypes-class) | [PublishedTask Class](#publishedtask-class) | [WorkflowActivities Class](#workflowactivities-class) |
-| [EntityTypesObjectPropertyNames Class](#entitytypesobjectpropertynames-class) | [PublishedTaskCollection Class](#publishedtaskcollection-class) | [WorkflowDesigner Class](#workflowdesigner-class) |
-| [Event Class](#event-class) | [PublishedTaskLink Class](#publishedtasklink-class) | [WorkflowDesignerField Class](#workflowdesignerfield-class) |
-| [EventCollection Class](#eventcollection-class) | [PublishedTaskLinkCollection Class](#publishedtasklinkcollection-class) | [WorkflowDesignerFieldCollection Class](#workflowdesignerfieldcollection-class) |
-| [EventHandler Class](#eventhandler-class) | [PublishedTaskLinkObjectPropertyNames Class](#publishedtasklinkobjectpropertynames-class) | [WorkflowDesignerFieldObjectPropertyNames Class](#workflowdesignerfieldobjectpropertynames-class) |
-| [EventHandlerCollection Class](#eventhandlercollection-class) | [PublishedTaskLinkPropertyNames Class](#publishedtasklinkpropertynames-class) | [WorkflowDesignerFieldPropertyNames Class](#workflowdesignerfieldpropertynames-class) |
-| [EventHandlerCreationInformation Class](#eventhandlercreationinformation-class) | [PublishedTaskObjectPropertyNames Class](#publishedtaskobjectpropertynames-class) | [WorkflowDesignerObjectPropertyNames Class](#workflowdesignerobjectpropertynames-class) |
-| [EventHandlerObjectPropertyNames Class](#eventhandlerobjectpropertynames-class) | [PublishedTaskPropertyNames Class](#publishedtaskpropertynames-class) | [WorkFormat Enum](#workformat-enum) |
-# AccrueAt Enum
+| [AccrueAt Enum](#accrueat-enum) | [Assignment Class](#assignment-class) | [AssignmentCreationInformation Class](#assignmentcreationinformation-class) |
+| [AssignmentObjectPropertyNames Class](#assignmentobjectpropertynames-class) | [AssignmentPropertyNames Class](#assignmentpropertynames-class) | [BaseCalendarException Class](#basecalendarexception-class) |
+| [BookingType Enum](#bookingtype-enum) | [Calendar Class](#calendar-class) | [CalendarCollection Class](#calendarcollection-class) |
+| [CalendarCreationInformation Class](#calendarcreationinformation-class) | [CalendarException Class](#calendarexception-class) | [CalendarExceptionCollection Class](#calendarexceptioncollection-class) |
+| [CalendarExceptionCreationInformation Class](#calendarexceptioncreationinformation-class) | [CalendarExceptionObjectPropertyNames Class](#calendarexceptionobjectpropertynames-class) | [CalendarExceptionPropertyNames Class](#calendarexceptionpropertynames-class) |
+| [CalendarObjectPropertyNames Class](#calendarobjectpropertynames-class) | [CalendarPropertyNames Class](#calendarpropertynames-class) | [CalendarRecurrenceDays Enum](#calendarrecurrencedays-enum) |
+| [CalendarRecurrenceType Enum](#calendarrecurrencetype-enum) | [CalendarRecurrenceWeek Enum](#calendarrecurrenceweek-enum) | [CommittedDecisionResult Enum](#committeddecisionresult-enum) |
+| [ConstraintType Enum](#constrainttype-enum) | [CostRateCreationInformation Class](#costratecreationinformation-class) | [CostRateTableName Enum](#costratetablename-enum) |
+| [CurrencySymbolPosition Enum](#currencysymbolposition-enum) | [CustomField Class](#customfield-class) | [CustomFieldCollection Class](#customfieldcollection-class) |
+| [CustomFieldCreationInformation Class](#customfieldcreationinformation-class) | [CustomFieldObjectPropertyNames Class](#customfieldobjectpropertynames-class) | [CustomFieldPropertyNames Class](#customfieldpropertynames-class) |
+| [CustomFieldRollupType Enum](#customfieldrolluptype-enum) | [CustomFieldType Enum](#customfieldtype-enum) | [DeletedPublishedAssignment Class](#deletedpublishedassignment-class) |
+| [DeletedPublishedAssignmentCollection Class](#deletedpublishedassignmentcollection-class) | [DeletedPublishedAssignmentPropertyNames Class](#deletedpublishedassignmentpropertynames-class) | [DependencyType Enum](#dependencytype-enum) |
+| [DraftAssignment Class](#draftassignment-class) | [DraftAssignmentCollection Class](#draftassignmentcollection-class) | [DraftAssignmentObjectPropertyNames Class](#draftassignmentobjectpropertynames-class) |
+| [DraftAssignmentPropertyNames Class](#draftassignmentpropertynames-class) | [DraftProject Class](#draftproject-class) | [DraftProjectObjectPropertyNames Class](#draftprojectobjectpropertynames-class) |
+| [DraftProjectPropertyNames Class](#draftprojectpropertynames-class) | [DraftProjectResource Class](#draftprojectresource-class) | [DraftProjectResourceCollection Class](#draftprojectresourcecollection-class) |
+| [DraftProjectResourceObjectPropertyNames Class](#draftprojectresourceobjectpropertynames-class) | [DraftProjectResourcePropertyNames Class](#draftprojectresourcepropertynames-class) | [DraftTask Class](#drafttask-class) |
+| [DraftTaskCollection Class](#drafttaskcollection-class) | [DraftTaskLink Class](#drafttasklink-class) | [DraftTaskLinkCollection Class](#drafttasklinkcollection-class) |
+| [DraftTaskLinkObjectPropertyNames Class](#drafttasklinkobjectpropertynames-class) | [DraftTaskLinkPropertyNames Class](#drafttasklinkpropertynames-class) | [DraftTaskObjectPropertyNames Class](#drafttaskobjectpropertynames-class) |
+| [DraftTaskPropertyNames Class](#drafttaskpropertynames-class) | [Engagement Class](#engagement-class) | [EngagementComment Class](#engagementcomment-class) |
+| [EngagementCommentCollection Class](#engagementcommentcollection-class) | [EngagementCommentObjectPropertyNames Class](#engagementcommentobjectpropertynames-class) | [EngagementCommentPropertyNames Class](#engagementcommentpropertynames-class) |
+| [EngagementContourType Enum](#engagementcontourtype-enum) | [EngagementCreationInformation Class](#engagementcreationinformation-class) | [EngagementObjectPropertyNames Class](#engagementobjectpropertynames-class) |
+| [EngagementPropertyNames Class](#engagementpropertynames-class) | [EngagementSaveConflictException Class](#engagementsaveconflictexception-class) | [EngagementStatus Enum](#engagementstatus-enum) |
+| [EngagementTimephasedPeriod Class](#engagementtimephasedperiod-class) | [EngagementTimephasedPeriodCreationInformation Class](#engagementtimephasedperiodcreationinformation-class) | [EngagementTimephasedPeriodPropertyNames Class](#engagementtimephasedperiodpropertynames-class) |
+| [EnterpriseProjectType Class](#enterpriseprojecttype-class) | [EnterpriseProjectTypeCollection Class](#enterpriseprojecttypecollection-class) | [EnterpriseProjectTypeCreationInformation Class](#enterpriseprojecttypecreationinformation-class) |
+| [EnterpriseProjectTypeObjectPropertyNames Class](#enterpriseprojecttypeobjectpropertynames-class) | [EnterpriseProjectTypePropertyNames Class](#enterpriseprojecttypepropertynames-class) | [EnterpriseProjectTypeSiteCreationOptions Enum](#enterpriseprojecttypesitecreationoptions-enum) |
+| [EnterpriseResource Class](#enterpriseresource-class) | [EnterpriseResourceCollection Class](#enterpriseresourcecollection-class) | [EnterpriseResourceCostRate Class](#enterpriseresourcecostrate-class) |
+| [EnterpriseResourceCostRateCollection Class](#enterpriseresourcecostratecollection-class) | [EnterpriseResourceCostRatePropertyNames Class](#enterpriseresourcecostratepropertynames-class) | [EnterpriseResourceCostRateTable Class](#enterpriseresourcecostratetable-class) |
+| [EnterpriseResourceCostRateTableCollection Class](#enterpriseresourcecostratetablecollection-class) | [EnterpriseResourceCostRateTableObjectPropertyNames Class](#enterpriseresourcecostratetableobjectpropertynames-class) | [EnterpriseResourceCostRateTablePropertyNames Class](#enterpriseresourcecostratetablepropertynames-class) |
+| [EnterpriseResourceCreationInformation Class](#enterpriseresourcecreationinformation-class) | [EnterpriseResourceObjectPropertyNames Class](#enterpriseresourceobjectpropertynames-class) | [EnterpriseResourcePropertyNames Class](#enterpriseresourcepropertynames-class) |
+| [EnterpriseResourceType Enum](#enterpriseresourcetype-enum) | [EntityType Class](#entitytype-class) | [EntityTypePropertyNames Class](#entitytypepropertynames-class) |
+| [EntityTypes Class](#entitytypes-class) | [EntityTypesObjectPropertyNames Class](#entitytypesobjectpropertynames-class) | [Event Class](#event-class) |
+| [EventCollection Class](#eventcollection-class) | [EventHandler Class](#eventhandler-class) | [EventHandlerCollection Class](#eventhandlercollection-class) |
+| [EventHandlerCreationInformation Class](#eventhandlercreationinformation-class) | [EventHandlerObjectPropertyNames Class](#eventhandlerobjectpropertynames-class) | [EventHandlerPropertyNames Class](#eventhandlerpropertynames-class) |
+| [EventPropertyNames Class](#eventpropertynames-class) | [FixedCostAccrual Enum](#fixedcostaccrual-enum) | [JobState Enum](#jobstate-enum) |
+| [LookupCost Class](#lookupcost-class) | [LookupCostPropertyNames Class](#lookupcostpropertynames-class) | [LookupDate Class](#lookupdate-class) |
+| [LookupDatePropertyNames Class](#lookupdatepropertynames-class) | [LookupDuration Class](#lookupduration-class) | [LookupDurationPropertyNames Class](#lookupdurationpropertynames-class) |
+| [LookupEntry Class](#lookupentry-class) | [LookupEntryCollection Class](#lookupentrycollection-class) | [LookupEntryCreationInformation Class](#lookupentrycreationinformation-class) |
+| [LookupEntryPropertyNames Class](#lookupentrypropertynames-class) | [LookupEntryValue Class](#lookupentryvalue-class) | [LookupMask Class](#lookupmask-class) |
+| [LookupNumber Class](#lookupnumber-class) | [LookupNumberPropertyNames Class](#lookupnumberpropertynames-class) | [LookupTable Class](#lookuptable-class) |
+| [LookupTableCollection Class](#lookuptablecollection-class) | [LookupTableConstants Enum](#lookuptableconstants-enum) | [LookupTableCreationInformation Class](#lookuptablecreationinformation-class) |
+| [LookupTableMaskSequence Enum](#lookuptablemasksequence-enum) | [LookupTableObjectPropertyNames Class](#lookuptableobjectpropertynames-class) | [LookupTablePropertyNames Class](#lookuptablepropertynames-class) |
+| [LookupTables Class](#lookuptables-class) | [LookupTableSortOrder Enum](#lookuptablesortorder-enum) | [LookupText Class](#lookuptext-class) |
+| [LookupTextObjectPropertyNames Class](#lookuptextobjectpropertynames-class) | [LookupTextPropertyNames Class](#lookuptextpropertynames-class) | [OvertimeRateFormat Enum](#overtimerateformat-enum) |
+| [PageSizes Class](#pagesizes-class) | [PageSizesPropertyNames Class](#pagesizespropertynames-class) | [Phase Class](#phase-class) |
+| [PhaseCollection Class](#phasecollection-class) | [PhaseCreationInformation Class](#phasecreationinformation-class) | [PhaseObjectPropertyNames Class](#phaseobjectpropertynames-class) |
+| [PhasePropertyNames Class](#phasepropertynames-class) | [PlanAssignment Class](#planassignment-class) | [PlanAssignmentCollection Class](#planassignmentcollection-class) |
+| [PlanAssignmentCreationInformation Class](#planassignmentcreationinformation-class) | [PlanAssignmentInterval Class](#planassignmentinterval-class) | [PlanAssignmentIntervalCollection Class](#planassignmentintervalcollection-class) |
+| [PlanAssignmentIntervalCreationInformation Class](#planassignmentintervalcreationinformation-class) | [PlanAssignmentIntervalPropertyNames Class](#planassignmentintervalpropertynames-class) | [PlanAssignmentObjectPropertyNames Class](#planassignmentobjectpropertynames-class) |
+| [PlanAssignmentPropertyNames Class](#planassignmentpropertynames-class) | [Project Class](#project-class) | [ProjectCollection Class](#projectcollection-class) |
+| [ProjectContext Class](#projectcontext-class) | [ProjectCreationInformation Class](#projectcreationinformation-class) | [ProjectDetailPage Class](#projectdetailpage-class) |
+| [ProjectDetailPageCollection Class](#projectdetailpagecollection-class) | [ProjectDetailPageCollectionObjectPropertyNames Class](#projectdetailpagecollectionobjectpropertynames-class) | [ProjectDetailPageCreationInformation Class](#projectdetailpagecreationinformation-class) |
+| [ProjectDetailPageObjectPropertyNames Class](#projectdetailpageobjectpropertynames-class) | [ProjectDetailPagePropertyNames Class](#projectdetailpagepropertynames-class) | [ProjectDetailPageType Enum](#projectdetailpagetype-enum) |
+| [ProjectEngagement Class](#projectengagement-class) | [ProjectEngagementCollection Class](#projectengagementcollection-class) | [ProjectEngagementComment Class](#projectengagementcomment-class) |
+| [ProjectEngagementCreationInformation Class](#projectengagementcreationinformation-class) | [ProjectEngagementPropertyNames Class](#projectengagementpropertynames-class) | [ProjectEngagementTimephasedCollection Class](#projectengagementtimephasedcollection-class) |
+| [ProjectEngagementTimephasedPeriod Class](#projectengagementtimephasedperiod-class) | [ProjectObjectPropertyNames Class](#projectobjectpropertynames-class) | [ProjectPropertyNames Class](#projectpropertynames-class) |
+| [ProjectResource Class](#projectresource-class) | [ProjectResourceCreationInformation Class](#projectresourcecreationinformation-class) | [ProjectResourceObjectPropertyNames Class](#projectresourceobjectpropertynames-class) |
+| [ProjectResourcePropertyNames Class](#projectresourcepropertynames-class) | [ProjectServer Class](#projectserver-class) | [ProjectServerData Class](#projectserverdata-class) |
+| [ProjectServerObjectPropertyNames Class](#projectserverobjectpropertynames-class) | [ProjectServerPropertyNames Class](#projectserverpropertynames-class) | [ProjectSummaryTask Class](#projectsummarytask-class) |
+| [ProjectSummaryTaskPropertyNames Class](#projectsummarytaskpropertynames-class) | [ProjectType Enum](#projecttype-enum) | [ProjectUtilizationType Enum](#projectutilizationtype-enum) |
+| [PublishedAssignment Class](#publishedassignment-class) | [PublishedAssignmentCollection Class](#publishedassignmentcollection-class) | [PublishedAssignmentObjectPropertyNames Class](#publishedassignmentobjectpropertynames-class) |
+| [PublishedAssignmentPropertyNames Class](#publishedassignmentpropertynames-class) | [PublishedProject Class](#publishedproject-class) | [PublishedProjectObjectPropertyNames Class](#publishedprojectobjectpropertynames-class) |
+| [PublishedProjectPropertyNames Class](#publishedprojectpropertynames-class) | [PublishedProjectResource Class](#publishedprojectresource-class) | [PublishedProjectResourceCollection Class](#publishedprojectresourcecollection-class) |
+| [PublishedProjectResourceObjectPropertyNames Class](#publishedprojectresourceobjectpropertynames-class) | [PublishedProjectResourcePropertyNames Class](#publishedprojectresourcepropertynames-class) | [PublishedTask Class](#publishedtask-class) |
+| [PublishedTaskCollection Class](#publishedtaskcollection-class) | [PublishedTaskLink Class](#publishedtasklink-class) | [PublishedTaskLinkCollection Class](#publishedtasklinkcollection-class) |
+| [PublishedTaskLinkObjectPropertyNames Class](#publishedtasklinkobjectpropertynames-class) | [PublishedTaskLinkPropertyNames Class](#publishedtasklinkpropertynames-class) | [PublishedTaskObjectPropertyNames Class](#publishedtaskobjectpropertynames-class) |
+| [PublishedTaskPropertyNames Class](#publishedtaskpropertynames-class) | [QueueJob Class](#queuejob-class) | [QueueJobCollection Class](#queuejobcollection-class) |
+| [QueueJobObjectPropertyNames Class](#queuejobobjectpropertynames-class) | [QueueJobPropertyNames Class](#queuejobpropertynames-class) | [QueueMsgType Enum](#queuemsgtype-enum) |
+| [ReadyToLeaveProjectStageValue Enum](#readytoleaveprojectstagevalue-enum) | [ResourceCalendarException Class](#resourcecalendarexception-class) | [ResourceEngagement Class](#resourceengagement-class) |
+| [ResourceEngagementCollection Class](#resourceengagementcollection-class) | [ResourceEngagementComment Class](#resourceengagementcomment-class) | [ResourceEngagementPropertyNames Class](#resourceengagementpropertynames-class) |
+| [ResourceEngagementTimephasedCollection Class](#resourceengagementtimephasedcollection-class) | [ResourceEngagementTimephasedPeriod Class](#resourceengagementtimephasedperiod-class) | [ResourcePlan Class](#resourceplan-class) |
+| [ResourcePlanObjectPropertyNames Class](#resourceplanobjectpropertynames-class) | [ResourcePlanPropertyNames Class](#resourceplanpropertynames-class) | [ResourceType Enum](#resourcetype-enum) |
+| [ScriptTypeFactory Class](#scripttypefactory-class) | [ServiceStatus Class](#servicestatus-class) | [ServiceStatusPropertyNames Class](#servicestatuspropertynames-class) |
+| [Stage Class](#stage-class) | [StageCollection Class](#stagecollection-class) | [StageCreationInformation Class](#stagecreationinformation-class) |
+| [StageCustomField Class](#stagecustomfield-class) | [StageCustomFieldCollection Class](#stagecustomfieldcollection-class) | [StageCustomFieldCreationInformation Class](#stagecustomfieldcreationinformation-class) |
+| [StageCustomFieldObjectPropertyNames Class](#stagecustomfieldobjectpropertynames-class) | [StageCustomFieldPropertyNames Class](#stagecustomfieldpropertynames-class) | [StageDetailPage Class](#stagedetailpage-class) |
+| [StageDetailPageCollection Class](#stagedetailpagecollection-class) | [StageDetailPageCreationInformation Class](#stagedetailpagecreationinformation-class) | [StageDetailPageObjectPropertyNames Class](#stagedetailpageobjectpropertynames-class) |
+| [StageDetailPagePropertyNames Class](#stagedetailpagepropertynames-class) | [StageObjectPropertyNames Class](#stageobjectpropertynames-class) | [StagePropertyNames Class](#stagepropertynames-class) |
+| [StandardRateFormat Enum](#standardrateformat-enum) | [StatusApprovalType Enum](#statusapprovaltype-enum) | [StatusAssignment Class](#statusassignment-class) |
+| [StatusAssignmentCollection Class](#statusassignmentcollection-class) | [StatusAssignmentCreationInformation Class](#statusassignmentcreationinformation-class) | [StatusAssignmentHistoryLine Class](#statusassignmenthistoryline-class) |
+| [StatusAssignmentHistoryLineCollection Class](#statusassignmenthistorylinecollection-class) | [StatusAssignmentHistoryLineObjectPropertyNames Class](#statusassignmenthistorylineobjectpropertynames-class) | [StatusAssignmentHistoryLinePropertyNames Class](#statusassignmenthistorylinepropertynames-class) |
+| [StatusAssignmentObjectPropertyNames Class](#statusassignmentobjectpropertynames-class) | [StatusAssignmentPropertyNames Class](#statusassignmentpropertynames-class) | [StatusTask Class](#statustask-class) |
+| [StatusTaskCreationInformation Class](#statustaskcreationinformation-class) | [StatusTaskObjectPropertyNames Class](#statustaskobjectpropertynames-class) | [StatusTaskPropertyNames Class](#statustaskpropertynames-class) |
+| [StatusTransactionState Enum](#statustransactionstate-enum) | [StatusUpdateType Enum](#statusupdatetype-enum) | [StrategicImpactBehavior Enum](#strategicimpactbehavior-enum) |
+| [Task Class](#task-class) | [TaskCreationInformation Class](#taskcreationinformation-class) | [TaskLink Class](#tasklink-class) |
+| [TaskLinkCreationInformation Class](#tasklinkcreationinformation-class) | [TaskLinkPropertyNames Class](#tasklinkpropertynames-class) | [TaskObjectPropertyNames Class](#taskobjectpropertynames-class) |
+| [TaskPropertyNames Class](#taskpropertynames-class) | [TaskType Enum](#tasktype-enum) | [TimePhase Class](#timephase-class) |
+| [TimePhaseObjectPropertyNames Class](#timephaseobjectpropertynames-class) | [TimePhasePropertyNames Class](#timephasepropertynames-class) | [TimeScale Enum](#timescale-enum) |
+| [TimeSheet Class](#timesheet-class) | [TimeSheetEntryMode Enum](#timesheetentrymode-enum) | [TimeSheetLine Class](#timesheetline-class) |
+| [TimeSheetLineClass Enum](#timesheetlineclass-enum) | [TimeSheetLineCollection Class](#timesheetlinecollection-class) | [TimeSheetLineCreationInformation Class](#timesheetlinecreationinformation-class) |
+| [TimeSheetLineObjectPropertyNames Class](#timesheetlineobjectpropertynames-class) | [TimeSheetLinePropertyNames Class](#timesheetlinepropertynames-class) | [TimeSheetLineStatus Enum](#timesheetlinestatus-enum) |
+| [TimeSheetObjectPropertyNames Class](#timesheetobjectpropertynames-class) | [TimeSheetPeriod Class](#timesheetperiod-class) | [TimeSheetPeriodCollection Class](#timesheetperiodcollection-class) |
+| [TimeSheetPeriodObjectPropertyNames Class](#timesheetperiodobjectpropertynames-class) | [TimeSheetPeriodPropertyNames Class](#timesheetperiodpropertynames-class) | [TimeSheetPropertyNames Class](#timesheetpropertynames-class) |
+| [TimeSheetStatus Enum](#timesheetstatus-enum) | [TimeSheetValidationType Enum](#timesheetvalidationtype-enum) | [TimeSheetWork Class](#timesheetwork-class) |
+| [TimeSheetWorkCollection Class](#timesheetworkcollection-class) | [TimeSheetWorkCreationInformation Class](#timesheetworkcreationinformation-class) | [TimeSheetWorkPropertyNames Class](#timesheetworkpropertynames-class) |
+| [TrackingMode Enum](#trackingmode-enum) | [UpdateProjectStageStatusFieldValue Enum](#updateprojectstagestatusfieldvalue-enum) | [UtilizationType Enum](#utilizationtype-enum) |
+| [WorkContourType Enum](#workcontourtype-enum) | [WorkflowActivities Class](#workflowactivities-class) | [WorkflowDesigner Class](#workflowdesigner-class) |
+| [WorkflowDesignerField Class](#workflowdesignerfield-class) | [WorkflowDesignerFieldCollection Class](#workflowdesignerfieldcollection-class) | [WorkflowDesignerFieldObjectPropertyNames Class](#workflowdesignerfieldobjectpropertynames-class) |
+| [WorkflowDesignerFieldPropertyNames Class](#workflowdesignerfieldpropertynames-class) | [WorkflowDesignerObjectPropertyNames Class](#workflowdesignerobjectpropertynames-class) | [WorkFormat Enum](#workformat-enum) |
+## AccrueAt Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -118,14 +118,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Start** |  |
 | **End** |  |
 | **Prorated** |  |
-# Assignment Class
+## Assignment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -179,19 +180,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Assignment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# AssignmentCreationInformation Class
+## AssignmentCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -202,27 +204,29 @@ Base class: ClientValueObject
 | **Start** | DateTime |  |
 | **TaskId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# AssignmentObjectPropertyNames Class
+## AssignmentObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CustomFields** | string |  |
-# AssignmentPropertyNames Class
+## AssignmentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -266,14 +270,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **WorkContourType** | string |  |
 | **WorkVariance** | string |  |
 | **WorkVarianceTimeSpan** | string |  |
-# BaseCalendarException Class
+## BaseCalendarException Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [CalendarException](#calendarexception-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -307,31 +312,33 @@ Base class: [CalendarException](#calendarexception-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **BaseCalendarException(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# BookingType Enum
+## BookingType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **NotSpecified** |  |
 | **Committed** |  |
 | **Proposed** |  |
-# Calendar Class
+## Calendar Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -350,25 +357,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Calendar(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CopyTo(string name)** | [Calendar](#calendar-class) |  |
 | **DeleteObject()** | void |  |
-# CalendarCollection Class
+## CalendarCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[Calendar](#calendar-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -378,7 +386,7 @@ Base class: ClientObjectCollection<[Calendar](#calendar-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -388,28 +396,29 @@ Base class: ClientObjectCollection<[Calendar](#calendar-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CalendarCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(CalendarCreationInformation parameters)** | [Calendar](#calendar-class) |  |
+| **Add([CalendarCreationInformation](#calendarcreationinformation-class) parameters)** | [Calendar](#calendar-class) |  |
 | **GetByGuid(Guid uid)** | [Calendar](#calendar-class) |  |
 | **GetById(string objectId)** | [Calendar](#calendar-class) |  |
-| **Remove(Calendar calendar)** | ClientResult\<bool\> |  |
+| **Remove([Calendar](#calendar-class) calendar)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# CalendarCreationInformation Class
+## CalendarCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -417,19 +426,20 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **OriginalId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CalendarException Class
+## CalendarException Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -463,24 +473,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CalendarException(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# CalendarExceptionCollection Class
+## CalendarExceptionCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[CalendarException](#calendarexception-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -490,7 +501,7 @@ Base class: ClientObjectCollection<[CalendarException](#calendarexception-class)
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -500,26 +511,27 @@ Base class: ClientObjectCollection<[CalendarException](#calendarexception-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CalendarExceptionCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(CalendarExceptionCreationInformation parameters)** | [CalendarException](#calendarexception-class) |  |
+| **Add([CalendarExceptionCreationInformation](#calendarexceptioncreationinformation-class) parameters)** | [CalendarException](#calendarexception-class) |  |
 | **GetById(int id)** | [CalendarException](#calendarexception-class) |  |
-| **Remove(CalendarException exception)** | ClientResult\<bool\> |  |
-# CalendarExceptionCreationInformation Class
+| **Remove([CalendarException](#calendarexception-class) exception)** | ClientResult<bool> |  |
+## CalendarExceptionCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -543,27 +555,29 @@ Base class: ClientValueObject
 | **Shift5Start** | int |  |
 | **Start** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CalendarExceptionObjectPropertyNames Class
+## CalendarExceptionObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Calendar** | string |  |
-# CalendarExceptionPropertyNames Class
+## CalendarExceptionPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -587,22 +601,24 @@ Namespace: Microsoft.ProjectServer.Client
 | **Shift5Finish** | string |  |
 | **Shift5Start** | string |  |
 | **Start** | string |  |
-# CalendarObjectPropertyNames Class
+## CalendarObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **BaseCalendarExceptions** | string |  |
-# CalendarPropertyNames Class
+## CalendarPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -611,12 +627,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **IsStandardCalendar** | string |  |
 | **Modified** | string |  |
 | **Name** | string |  |
-# CalendarRecurrenceDays Enum
+## CalendarRecurrenceDays Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -628,12 +645,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Thursday** |  |
 | **Friday** |  |
 | **Saturday** |  |
-# CalendarRecurrenceType Enum
+## CalendarRecurrenceType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -642,12 +660,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Weekly** |  |
 | **Monthly** |  |
 | **Yearly** |  |
-# CalendarRecurrenceWeek Enum
+## CalendarRecurrenceWeek Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -657,12 +676,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Third** |  |
 | **Fourth** |  |
 | **Last** |  |
-# CommittedDecisionResult Enum
+## CommittedDecisionResult Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -671,12 +691,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ForcedOut** |  |
 | **CommittedOut** |  |
 | **CommittedIn** |  |
-# ConstraintType Enum
+## ConstraintType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -689,14 +710,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **StartNoLaterThan** |  |
 | **FinishNoEarlierThan** |  |
 | **FinishNoLaterThan** |  |
-# CostRateCreationInformation Class
+## CostRateCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -705,17 +727,18 @@ Base class: ClientValueObject
 | **OvertimeRate** | double |  |
 | **StandardRate** | double |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CostRateTableName Enum
+## CostRateTableName Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -724,12 +747,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **C** |  |
 | **D** |  |
 | **E** |  |
-# CurrencySymbolPosition Enum
+## CurrencySymbolPosition Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -738,14 +762,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **After** |  |
 | **BeforeWithSpace** |  |
 | **AfterWithSpace** |  |
-# CustomField Class
+## CustomField Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -783,24 +808,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CustomField(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# CustomFieldCollection Class
+## CustomFieldCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[CustomField](#customfield-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -810,7 +836,7 @@ Base class: ClientObjectCollection<[CustomField](#customfield-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -820,29 +846,30 @@ Base class: ClientObjectCollection<[CustomField](#customfield-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CustomFieldCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(CustomFieldCreationInformation parameters)** | [CustomField](#customfield-class) |  |
+| **Add([CustomFieldCreationInformation](#customfieldcreationinformation-class) parameters)** | [CustomField](#customfield-class) |  |
 | **GetByAppAlternateId(string objectId)** | [CustomField](#customfield-class) |  |
 | **GetByGuid(Guid uid)** | [CustomField](#customfield-class) |  |
 | **GetById(string objectId)** | [CustomField](#customfield-class) |  |
-| **Remove(CustomField field)** | ClientResult\<bool\> |  |
+| **Remove([CustomField](#customfield-class) field)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# CustomFieldCreationInformation Class
+## CustomFieldCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -866,29 +893,31 @@ Base class: ClientValueObject
 | **ShowToolTip** | bool |  |
 | **UseFieldForMatching** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CustomFieldObjectPropertyNames Class
+## CustomFieldObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **EntityType** | string |  |
 | **LookupEntries** | string |  |
 | **LookupTable** | string |  |
-# CustomFieldPropertyNames Class
+## CustomFieldPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -914,12 +943,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **RollupType** | string |  |
 | **ShowToolTip** | string |  |
 | **UseFieldForMatching** | string |  |
-# CustomFieldRollupType Enum
+## CustomFieldRollupType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -935,12 +965,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **StdDev** |  |
 | **Formula** |  |
 | **None** |  |
-# CustomFieldType Enum
+## CustomFieldType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -951,14 +982,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **FLAG** |  |
 | **TEXT** |  |
 | **FINISHDATE** |  |
-# DeletedPublishedAssignment Class
+## DeletedPublishedAssignment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -974,19 +1006,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DeletedPublishedAssignment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# DeletedPublishedAssignmentCollection Class
+## DeletedPublishedAssignmentCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[DeletedPublishedAssignment](#deletedpublishedassignment-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -996,7 +1029,7 @@ Base class: ClientObjectCollection<[DeletedPublishedAssignment](#deletedpublishe
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1006,29 +1039,31 @@ Base class: ClientObjectCollection<[DeletedPublishedAssignment](#deletedpublishe
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DeletedPublishedAssignmentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# DeletedPublishedAssignmentPropertyNames Class
+## DeletedPublishedAssignmentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **DeletedDate** | string |  |
 | **Id** | string |  |
 | **ProjectId** | string |  |
-# DependencyType Enum
+## DependencyType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1036,18 +1071,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **FinishStart** |  |
 | **StartFinish** |  |
 | **StartStart** |  |
-# DraftAssignment Class
+## DraftAssignment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Assignment](#assignment-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualCost** | double |  |
 | **ActualFinish** | DateTime |  |
@@ -1132,25 +1168,26 @@ Base class: [Assignment](#assignment-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftAssignment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **RefreshLoad()** | void |  |
-# DraftAssignmentCollection Class
+## DraftAssignmentCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[DraftAssignment](#draftassignment-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1160,7 +1197,7 @@ Base class: ClientObjectCollection<[DraftAssignment](#draftassignment-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1170,25 +1207,26 @@ Base class: ClientObjectCollection<[DraftAssignment](#draftassignment-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftAssignmentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(AssignmentCreationInformation parameters)** | [DraftAssignment](#draftassignment-class) |  |
+| **Add([AssignmentCreationInformation](#assignmentcreationinformation-class) parameters)** | [DraftAssignment](#draftassignment-class) |  |
 | **GetByGuid(Guid uid)** | [DraftAssignment](#draftassignment-class) |  |
 | **GetById(string objectId)** | [DraftAssignment](#draftassignment-class) |  |
-| **Remove(DraftAssignment assignment)** | ClientResult\<bool\> |  |
-# DraftAssignmentObjectPropertyNames Class
+| **Remove([DraftAssignment](#draftassignment-class) assignment)** | ClientResult<bool> |  |
+## DraftAssignmentObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1196,12 +1234,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Parent** | string |  |
 | **Resource** | string |  |
 | **Task** | string |  |
-# DraftAssignmentPropertyNames Class
+## DraftAssignmentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1234,18 +1273,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **ResourceCapacity** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# DraftProject Class
+## DraftProject Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Project](#project-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **Assignments** | [DraftAssignmentCollection](#draftassignmentcollection-class) |  |
 | **Calendar** | [Calendar](#calendar-class) |  |
@@ -1337,12 +1377,12 @@ Base class: [Project](#project-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftProject(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1352,12 +1392,13 @@ Base class: [Project](#project-class)
 | **RefreshLoad()** | void |  |
 | **Update()** | [QueueJob](#queuejob-class) |  |
 | **Validate()** | void |  |
-# DraftProjectObjectPropertyNames Class
+## DraftProjectObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1368,12 +1409,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ProjectResources** | string |  |
 | **TaskLinks** | string |  |
 | **Tasks** | string |  |
-# DraftProjectPropertyNames Class
+## DraftProjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1409,18 +1451,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **UtilizationType** | string |  |
 | **WeekStartDay** | string |  |
 | **WinprojVersion** | string |  |
-# DraftProjectResource Class
+## DraftProjectResource Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [ProjectResource](#projectresource-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **Assignments** | [DraftAssignmentCollection](#draftassignmentcollection-class) |  |
 | **CanLevel** | bool |  |
@@ -1502,25 +1545,26 @@ Base class: [ProjectResource](#projectresource-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftProjectResource(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **RefreshLoad()** | void |  |
-# DraftProjectResourceCollection Class
+## DraftProjectResourceCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[DraftProjectResource](#draftprojectresource-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1530,7 +1574,7 @@ Base class: ClientObjectCollection<[DraftProjectResource](#draftprojectresource-
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1540,37 +1584,39 @@ Base class: ClientObjectCollection<[DraftProjectResource](#draftprojectresource-
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftProjectResourceCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(ProjectResourceCreationInformation parameters)** | [DraftProjectResource](#draftprojectresource-class) |  |
-| **AddEnterpriseResource(EnterpriseResource resource)** | [DraftProjectResource](#draftprojectresource-class) |  |
+| **Add([ProjectResourceCreationInformation](#projectresourcecreationinformation-class) parameters)** | [DraftProjectResource](#draftprojectresource-class) |  |
+| **AddEnterpriseResource([EnterpriseResource](#enterpriseresource-class) resource)** | [DraftProjectResource](#draftprojectresource-class) |  |
 | **GetByGuid(Guid uid)** | [DraftProjectResource](#draftprojectresource-class) |  |
 | **GetById(string objectId)** | [DraftProjectResource](#draftprojectresource-class) |  |
-| **Remove(DraftProjectResource resource)** | ClientResult\<bool\> |  |
-# DraftProjectResourceObjectPropertyNames Class
+| **Remove([DraftProjectResource](#draftprojectresource-class) resource)** | ClientResult<bool> |  |
+## DraftProjectResourceObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Assignments** | string |  |
 | **DefaultAssignmentOwner** | string |  |
-# DraftProjectResourcePropertyNames Class
+## DraftProjectResourcePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1591,18 +1637,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **Phonetics** | string |  |
 | **StandardRate** | string |  |
 | **StandardRateUnits** | string |  |
-# DraftTask Class
+## DraftTask Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Task](#task-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualCost** | double |  |
 | **ActualFinish** | DateTime |  |
@@ -1749,25 +1796,26 @@ Base class: [Task](#task-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftTask(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **RefreshLoad()** | void |  |
-# DraftTaskCollection Class
+## DraftTaskCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[DraftTask](#drafttask-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1777,7 +1825,7 @@ Base class: ClientObjectCollection<[DraftTask](#drafttask-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1787,27 +1835,28 @@ Base class: ClientObjectCollection<[DraftTask](#drafttask-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftTaskCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(TaskCreationInformation parameters)** | [DraftTask](#drafttask-class) |  |
+| **Add([TaskCreationInformation](#taskcreationinformation-class) parameters)** | [DraftTask](#drafttask-class) |  |
 | **GetByGuid(Guid uid)** | [DraftTask](#drafttask-class) |  |
 | **GetById(string objectId)** | [DraftTask](#drafttask-class) |  |
-| **Remove(DraftTask task)** | ClientResult\<bool\> |  |
-# DraftTaskLink Class
+| **Remove([DraftTask](#drafttask-class) task)** | ClientResult<bool> |  |
+## DraftTaskLink Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [TaskLink](#tasklink-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1827,24 +1876,25 @@ Base class: [TaskLink](#tasklink-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftTaskLink(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# DraftTaskLinkCollection Class
+## DraftTaskLinkCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[DraftTaskLink](#drafttasklink-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1854,7 +1904,7 @@ Base class: ClientObjectCollection<[DraftTaskLink](#drafttasklink-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1864,36 +1914,38 @@ Base class: ClientObjectCollection<[DraftTaskLink](#drafttasklink-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DraftTaskLinkCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(TaskLinkCreationInformation parameters)** | [DraftTaskLink](#drafttasklink-class) |  |
+| **Add([TaskLinkCreationInformation](#tasklinkcreationinformation-class) parameters)** | [DraftTaskLink](#drafttasklink-class) |  |
 | **GetByGuid(Guid uid)** | [DraftTaskLink](#drafttasklink-class) |  |
 | **GetById(string objectId)** | [DraftTaskLink](#drafttasklink-class) |  |
-| **Remove(DraftTaskLink TaskLink)** | ClientResult\<bool\> |  |
-# DraftTaskLinkObjectPropertyNames Class
+| **Remove([DraftTaskLink](#drafttasklink-class) TaskLink)** | ClientResult<bool> |  |
+## DraftTaskLinkObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **End** | string |  |
 | **Start** | string |  |
-# DraftTaskLinkPropertyNames Class
+## DraftTaskLinkPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1901,12 +1953,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **LinkLagDuration** | string |  |
 | **PredecessorTaskId** | string |  |
 | **SuccessorTaskId** | string |  |
-# DraftTaskObjectPropertyNames Class
+## DraftTaskObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1916,12 +1969,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Predecessors** | string |  |
 | **StatusManager** | string |  |
 | **Successors** | string |  |
-# DraftTaskPropertyNames Class
+## DraftTaskPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1964,14 +2018,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **UsePercentPhysicalWorkComplete** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# Engagement Class
+## Engagement Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1998,19 +2053,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Engagement(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EngagementComment Class
+## EngagementComment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2027,19 +2083,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EngagementComment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EngagementCommentCollection Class
+## EngagementCommentCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[EngagementComment](#engagementcomment-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2049,7 +2106,7 @@ Base class: ClientObjectCollection<[EngagementComment](#engagementcomment-class)
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2059,58 +2116,62 @@ Base class: ClientObjectCollection<[EngagementComment](#engagementcomment-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EngagementCommentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(string comment)** | [EngagementComment](#engagementcomment-class) |  |
-# EngagementCommentObjectPropertyNames Class
+## EngagementCommentObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Author** | string |  |
-# EngagementCommentPropertyNames Class
+## EngagementCommentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Created** | string |  |
 | **Id** | string |  |
 | **Message** | string |  |
-# EngagementContourType Enum
+## EngagementContourType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Approved** |  |
 | **Proposed** |  |
 | **Draft** |  |
-# EngagementCreationInformation Class
+## EngagementCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2119,21 +2180,22 @@ Base class: ClientValueObject
 | **Id** | Guid |  |
 | **MaxUnits** | double |  |
 | **Start** | DateTime |  |
-| **TimephasedPeriodData** | IEnumerable\<[EngagementTimephasedPeriodCreationInformation](#engagementtimephasedperiodcreationinformation-class)\> |  |
+| **TimephasedPeriodData** | IEnumerable<[EngagementTimephasedPeriodCreationInformation](#engagementtimephasedperiodcreationinformation-class)> |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | TimeSpan |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EngagementObjectPropertyNames Class
+## EngagementObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2143,12 +2205,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Resource** | string |  |
 | **ReviewedBy** | string |  |
 | **SubmittedBy** | string |  |
-# EngagementPropertyNames Class
+## EngagementPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2160,29 +2223,31 @@ Namespace: Microsoft.ProjectServer.Client
 | **Status** | string |  |
 | **SubmittedDate** | string |  |
 | **TimephasedEditsOnly** | string |  |
-# EngagementSaveConflictException Class
+## EngagementSaveConflictException Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EngagementStatus Enum
+## EngagementStatus Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2191,14 +2256,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Draft** |  |
 | **Rejected** |  |
 | **Reproposed** |  |
-# EngagementTimephasedPeriod Class
+## EngagementTimephasedPeriod Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2216,19 +2282,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EngagementTimephasedPeriod(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EngagementTimephasedPeriodCreationInformation Class
+## EngagementTimephasedPeriodCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2238,17 +2305,18 @@ Base class: ClientValueObject
 | **Work** | string |  |
 | **WorkTimeSpan** | TimeSpan |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EngagementTimephasedPeriodPropertyNames Class
+## EngagementTimephasedPeriodPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2257,18 +2325,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **Start** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# EnterpriseProjectType Class
+## EnterpriseProjectType Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Departments** | IEnumerable\<Guid\> |  |
+| **Departments** | IEnumerable<Guid> |  |
 | **Description** | string |  |
 | **Id** | Guid |  |
 | **ImageUrl** | string |  |
@@ -2295,27 +2364,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseProjectType(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddDepartment(Guid departmentValueGuid)** | void |  |
 | **DeleteObject()** | void |  |
 | **RemoveDepartment(Guid departmentValueGuid)** | void |  |
-| **UpdateCreatePDP(ProjectDetailPageCreationInformation pdp)** | void |  |
-# EnterpriseProjectTypeCollection Class
+| **UpdateCreatePDP([ProjectDetailPageCreationInformation](#projectdetailpagecreationinformation-class) pdp)** | void |  |
+## EnterpriseProjectTypeCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[EnterpriseProjectType](#enterpriseprojecttype-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2325,7 +2395,7 @@ Base class: ClientObjectCollection<[EnterpriseProjectType](#enterpriseprojecttyp
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2335,32 +2405,33 @@ Base class: ClientObjectCollection<[EnterpriseProjectType](#enterpriseprojecttyp
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseProjectTypeCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(EnterpriseProjectTypeCreationInformation parameters)** | [EnterpriseProjectType](#enterpriseprojecttype-class) |  |
+| **Add([EnterpriseProjectTypeCreationInformation](#enterpriseprojecttypecreationinformation-class) parameters)** | [EnterpriseProjectType](#enterpriseprojecttype-class) |  |
 | **GetByGuid(Guid uid)** | [EnterpriseProjectType](#enterpriseprojecttype-class) |  |
 | **GetById(string objectId)** | [EnterpriseProjectType](#enterpriseprojecttype-class) |  |
-| **Remove(EnterpriseProjectType ept)** | ClientResult\<bool\> |  |
+| **Remove([EnterpriseProjectType](#enterpriseprojecttype-class) ept)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# EnterpriseProjectTypeCreationInformation Class
+## EnterpriseProjectTypeCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **DepartmentIds** | IEnumerable\<Guid\> |  |
+| **DepartmentIds** | IEnumerable<Guid> |  |
 | **Description** | string |  |
 | **Id** | Guid |  |
 | **ImageUrl** | string |  |
@@ -2369,7 +2440,7 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **Order** | int |  |
 | **PermissionSyncEnable** | bool |  |
-| **ProjectDetailPages** | IEnumerable\<[ProjectDetailPageCreationInformation](#projectdetailpagecreationinformation-class)\> |  |
+| **ProjectDetailPages** | IEnumerable<[ProjectDetailPageCreationInformation](#projectdetailpagecreationinformation-class)> |  |
 | **ProjectPlanTemplateId** | Guid |  |
 | **SiteCreationOption** | [EnterpriseProjectTypeSiteCreationOptions](#enterpriseprojecttypesitecreationoptions-enum) |  |
 | **SiteCreationURL** | string |  |
@@ -2379,27 +2450,29 @@ Base class: ClientValueObject
 | **WorkspaceTemplateLCID** | uint |  |
 | **WorkspaceTemplateName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EnterpriseProjectTypeObjectPropertyNames Class
+## EnterpriseProjectTypeObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ProjectDetailPages** | string |  |
-# EnterpriseProjectTypePropertyNames Class
+## EnterpriseProjectTypePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2420,12 +2493,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **WorkflowAssociationName** | string |  |
 | **WorkspaceTemplateLCID** | string |  |
 | **WorkspaceTemplateName** | string |  |
-# EnterpriseProjectTypeSiteCreationOptions Enum
+## EnterpriseProjectTypeSiteCreationOptions Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2433,18 +2507,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **AskOnPublish** |  |
 | **CreateOnFirstPublish** |  |
 | **None** |  |
-# EnterpriseResource Class
+## EnterpriseResource Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **Assignments** | [StatusAssignmentCollection](#statusassignmentcollection-class) |  |
 | **BaseCalendar** | [Calendar](#calendar-class) |  |
@@ -2491,12 +2566,12 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseResource(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2505,14 +2580,15 @@ Base class: ClientObject
 | **GetSelf(ClientRuntimeContext Context)** | [EnterpriseResource](#enterpriseresource-class) |  |
 | **RefreshLoad()** | void |  |
 | **UpdateClaimsAccount(string newClaimsAccount)** | void |  |
-# EnterpriseResourceCollection Class
+## EnterpriseResourceCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[EnterpriseResource](#enterpriseresource-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2522,7 +2598,7 @@ Base class: ClientObjectCollection<[EnterpriseResource](#enterpriseresource-clas
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2532,29 +2608,30 @@ Base class: ClientObjectCollection<[EnterpriseResource](#enterpriseresource-clas
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseResourceCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(EnterpriseResourceCreationInformation parameters)** | [EnterpriseResource](#enterpriseresource-class) |  |
+| **Add([EnterpriseResourceCreationInformation](#enterpriseresourcecreationinformation-class) parameters)** | [EnterpriseResource](#enterpriseresource-class) |  |
 | **GetByGuid(Guid uid)** | [EnterpriseResource](#enterpriseresource-class) |  |
 | **GetById(string objectId)** | [EnterpriseResource](#enterpriseresource-class) |  |
 | **GetByUser(User user)** | [EnterpriseResource](#enterpriseresource-class) |  |
-| **Remove(EnterpriseResource resource)** | ClientResult\<bool\> |  |
+| **Remove([EnterpriseResource](#enterpriseresource-class) resource)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# EnterpriseResourceCostRate Class
+## EnterpriseResourceCostRate Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2572,24 +2649,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseResourceCostRate(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DeleteObject()** | ClientResult\<bool\> |  |
-# EnterpriseResourceCostRateCollection Class
+| **DeleteObject()** | ClientResult<bool> |  |
+## EnterpriseResourceCostRateCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[EnterpriseResourceCostRate](#enterpriseresourcecostrate-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2599,7 +2677,7 @@ Base class: ClientObjectCollection<[EnterpriseResourceCostRate](#enterpriseresou
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2609,23 +2687,24 @@ Base class: ClientObjectCollection<[EnterpriseResourceCostRate](#enterpriseresou
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseResourceCostRateCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(CostRateCreationInformation parameters)** | [EnterpriseResourceCostRate](#enterpriseresourcecostrate-class) |  |
-| **Remove(EnterpriseResourceCostRate costRate)** | ClientResult\<bool\> |  |
-# EnterpriseResourceCostRatePropertyNames Class
+| **Add([CostRateCreationInformation](#costratecreationinformation-class) parameters)** | [EnterpriseResourceCostRate](#enterpriseresourcecostrate-class) |  |
+| **Remove([EnterpriseResourceCostRate](#enterpriseresourcecostrate-class) costRate)** | ClientResult<bool> |  |
+## EnterpriseResourceCostRatePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2634,14 +2713,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **EffectiveUntil** | string |  |
 | **OvertimeRate** | string |  |
 | **StandardRate** | string |  |
-# EnterpriseResourceCostRateTable Class
+## EnterpriseResourceCostRateTable Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2656,19 +2736,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseResourceCostRateTable(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EnterpriseResourceCostRateTableCollection Class
+## EnterpriseResourceCostRateTableCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[EnterpriseResourceCostRateTable](#enterpriseresourcecostratetable-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2678,7 +2759,7 @@ Base class: ClientObjectCollection<[EnterpriseResourceCostRateTable](#enterprise
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2688,44 +2769,47 @@ Base class: ClientObjectCollection<[EnterpriseResourceCostRateTable](#enterprise
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EnterpriseResourceCostRateTableCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetByName(CostRateTableName name)** | [EnterpriseResourceCostRateTable](#enterpriseresourcecostratetable-class) |  |
-# EnterpriseResourceCostRateTableObjectPropertyNames Class
+| **GetByName([CostRateTableName](#costratetablename-enum) name)** | [EnterpriseResourceCostRateTable](#enterpriseresourcecostratetable-class) |  |
+## EnterpriseResourceCostRateTableObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CostRates** | string |  |
-# EnterpriseResourceCostRateTablePropertyNames Class
+## EnterpriseResourceCostRateTablePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
-# EnterpriseResourceCreationInformation Class
+## EnterpriseResourceCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2738,17 +2822,18 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **ResourceType** | [EnterpriseResourceType](#enterpriseresourcetype-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EnterpriseResourceObjectPropertyNames Class
+## EnterpriseResourceObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2761,12 +2846,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ResourceCalendarExceptions** | string |  |
 | **TimesheetManager** | string |  |
 | **User** | string |  |
-# EnterpriseResourcePropertyNames Class
+## EnterpriseResourcePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2797,12 +2883,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ResourceIdentifier** | string |  |
 | **ResourceType** | string |  |
 | **TerminationDate** | string |  |
-# EnterpriseResourceType Enum
+## EnterpriseResourceType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2810,14 +2897,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Work** |  |
 | **Material** |  |
 | **Cost** |  |
-# EntityType Class
+## EntityType Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2832,30 +2920,32 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EntityType(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EntityTypePropertyNames Class
+## EntityTypePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **ID** | string |  |
-# EntityTypes Class
+## EntityTypes Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2872,17 +2962,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EntityTypes(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EntityTypesObjectPropertyNames Class
+## EntityTypesObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2890,14 +2981,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **ProjectEntity** | string |  |
 | **ResourceEntity** | string |  |
 | **TaskEntity** | string |  |
-# Event Class
+## Event Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2913,19 +3005,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Event(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# EventCollection Class
+## EventCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[Event](#event-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2935,7 +3028,7 @@ Base class: ClientObjectCollection<[Event](#event-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2945,25 +3038,26 @@ Base class: ClientObjectCollection<[Event](#event-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EventCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(string objectId)** | [Event](#event-class) |  |
 | **GetByInt(int id)** | [Event](#event-class) |  |
-# EventHandler Class
+## EventHandler Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2984,24 +3078,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EventHandler(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# EventHandlerCollection Class
+## EventHandlerCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[EventHandler](#eventhandler-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3011,7 +3106,7 @@ Base class: ClientObjectCollection<[EventHandler](#eventhandler-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3021,28 +3116,29 @@ Base class: ClientObjectCollection<[EventHandler](#eventhandler-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EventHandlerCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(EventHandlerCreationInformation parameters)** | [EventHandler](#eventhandler-class) |  |
+| **Add([EventHandlerCreationInformation](#eventhandlercreationinformation-class) parameters)** | [EventHandler](#eventhandler-class) |  |
 | **GetByGuid(Guid uid)** | [EventHandler](#eventhandler-class) |  |
 | **GetById(string objectId)** | [EventHandler](#eventhandler-class) |  |
-| **Remove(EventHandler handler)** | ClientResult\<bool\> |  |
+| **Remove([EventHandler](#eventhandler-class) handler)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# EventHandlerCreationInformation Class
+## EventHandlerCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3055,27 +3151,29 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **Order** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EventHandlerObjectPropertyNames Class
+## EventHandlerObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Event** | string |  |
-# EventHandlerPropertyNames Class
+## EventHandlerPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3086,24 +3184,26 @@ Namespace: Microsoft.ProjectServer.Client
 | **Id** | string |  |
 | **Name** | string |  |
 | **Order** | string |  |
-# EventPropertyNames Class
+## EventPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **EventName** | string |  |
 | **Id** | string |  |
 | **SourceName** | string |  |
-# FixedCostAccrual Enum
+## FixedCostAccrual Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -3111,12 +3211,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Start** |  |
 | **End** |  |
 | **Prorated** |  |
-# JobState Enum
+## JobState Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -3134,14 +3235,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Sleeping** |  |
 | **ReadyForLaunch** |  |
 | **LastState** |  |
-# LookupCost Class
+## LookupCost Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [LookupEntry](#lookupentry-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3161,29 +3263,31 @@ Base class: [LookupEntry](#lookupentry-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupCost(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LookupCostPropertyNames Class
+## LookupCostPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | string |  |
-# LookupDate Class
+## LookupDate Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [LookupEntry](#lookupentry-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3203,29 +3307,31 @@ Base class: [LookupEntry](#lookupentry-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupDate(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LookupDatePropertyNames Class
+## LookupDatePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | string |  |
-# LookupDuration Class
+## LookupDuration Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [LookupEntry](#lookupentry-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3246,30 +3352,32 @@ Base class: [LookupEntry](#lookupentry-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupDuration(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LookupDurationPropertyNames Class
+## LookupDurationPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | string |  |
 | **ValueTimeSpan** | string |  |
-# LookupEntry Class
+## LookupEntry Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3288,24 +3396,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupEntry(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# LookupEntryCollection Class
+## LookupEntryCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[LookupEntry](#lookupentry-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3315,7 +3424,7 @@ Base class: ClientObjectCollection<[LookupEntry](#lookupentry-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3325,28 +3434,29 @@ Base class: ClientObjectCollection<[LookupEntry](#lookupentry-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupEntryCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(LookupEntryCreationInformation parameters)** | [LookupEntry](#lookupentry-class) |  |
+| **Add([LookupEntryCreationInformation](#lookupentrycreationinformation-class) parameters)** | [LookupEntry](#lookupentry-class) |  |
 | **GetByAppAlternateId(string objectId)** | [LookupEntry](#lookupentry-class) |  |
 | **GetByGuid(Guid uid)** | [LookupEntry](#lookupentry-class) |  |
 | **GetById(string objectId)** | [LookupEntry](#lookupentry-class) |  |
-| **Remove(LookupEntry entry)** | ClientResult\<bool\> |  |
-# LookupEntryCreationInformation Class
+| **Remove([LookupEntry](#lookupentry-class) entry)** | ClientResult<bool> |  |
+## LookupEntryCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3356,17 +3466,18 @@ Base class: ClientValueObject
 | **SortIndex** | decimal |  |
 | **Value** | [LookupEntryValue](#lookupentryvalue-class) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# LookupEntryPropertyNames Class
+## LookupEntryPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3376,14 +3487,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Id** | string |  |
 | **InternalName** | string |  |
 | **SortIndex** | string |  |
-# LookupEntryValue Class
+## LookupEntryValue Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3392,19 +3504,20 @@ Base class: ClientValueObject
 | **NumberValue** | decimal |  |
 | **TextValue** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# LookupMask Class
+## LookupMask Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3412,19 +3525,20 @@ Base class: ClientValueObject
 | **MaskType** | [LookupTableMaskSequence](#lookuptablemasksequence-enum) |  |
 | **Separator** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# LookupNumber Class
+## LookupNumber Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [LookupEntry](#lookupentry-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3444,29 +3558,31 @@ Base class: [LookupEntry](#lookupentry-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupNumber(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LookupNumberPropertyNames Class
+## LookupNumberPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | string |  |
-# LookupTable Class
+## LookupTable Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3474,7 +3590,7 @@ Base class: ClientObject
 | **Entries** | [LookupEntryCollection](#lookupentrycollection-class) |  |
 | **FieldType** | [CustomFieldType](#customfieldtype-enum) |  |
 | **Id** | Guid |  |
-| **Masks** | IEnumerable\<[LookupMask](#lookupmask-class)\> |  |
+| **Masks** | IEnumerable<[LookupMask](#lookupmask-class)> |  |
 | **Name** | string |  |
 | **SortOrder** | [LookupTableSortOrder](#lookuptablesortorder-enum) |  |
 | **Context** | ClientRuntimeContext |  |
@@ -3486,26 +3602,27 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupTable(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **AddMask(LookupMask mask)** | void |  |
+| **AddMask([LookupMask](#lookupmask-class) mask)** | void |  |
 | **DeleteObject()** | void |  |
-| **UpdateMask(LookupMask mask, int level)** | void |  |
-# LookupTableCollection Class
+| **UpdateMask([LookupMask](#lookupmask-class) mask, int level)** | void |  |
+## LookupTableCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[LookupTable](#lookuptable-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3515,7 +3632,7 @@ Base class: ClientObjectCollection<[LookupTable](#lookuptable-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3525,66 +3642,69 @@ Base class: ClientObjectCollection<[LookupTable](#lookuptable-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupTableCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(LookupTableCreationInformation parameters)** | [LookupTable](#lookuptable-class) |  |
+| **Add([LookupTableCreationInformation](#lookuptablecreationinformation-class) parameters)** | [LookupTable](#lookuptable-class) |  |
 | **GetByAppAlternateId(string objectId)** | [LookupTable](#lookuptable-class) |  |
 | **GetByGuid(Guid uid)** | [LookupTable](#lookuptable-class) |  |
 | **GetById(string objectId)** | [LookupTable](#lookuptable-class) |  |
-| **Remove(LookupTable table)** | ClientResult\<bool\> |  |
+| **Remove([LookupTable](#lookuptable-class) table)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# LookupTableConstants Enum
+## LookupTableConstants Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
-| **NoSortOrder** |  |
 | **AnyLengthSequence** |  |
+| **NoSortOrder** |  |
 | **MinValueLength** |  |
 | **MinLevel** |  |
 | **MaxSeparatorLength** |  |
 | **MaxValueLength** |  |
-| **MaxLevel** |  |
 | **MaxDescriptionLength** |  |
-# LookupTableCreationInformation Class
+| **MaxLevel** |  |
+## LookupTableCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Entries** | IEnumerable\<[LookupEntryCreationInformation](#lookupentrycreationinformation-class)\> |  |
+| **Entries** | IEnumerable<[LookupEntryCreationInformation](#lookupentrycreationinformation-class)> |  |
 | **Id** | Guid |  |
-| **Masks** | IEnumerable\<[LookupMask](#lookupmask-class)\> |  |
+| **Masks** | IEnumerable<[LookupMask](#lookupmask-class)> |  |
 | **Name** | string |  |
 | **SortOrder** | [LookupTableSortOrder](#lookuptablesortorder-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# LookupTableMaskSequence Enum
+## LookupTableMaskSequence Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -3597,22 +3717,24 @@ Namespace: Microsoft.ProjectServer.Client
 | **DURATION** |  |
 | **NUMBER_DECIMAL** |  |
 | **FLAG** |  |
-# LookupTableObjectPropertyNames Class
+## LookupTableObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Entries** | string |  |
-# LookupTablePropertyNames Class
+## LookupTablePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3622,14 +3744,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Masks** | string |  |
 | **Name** | string |  |
 | **SortOrder** | string |  |
-# LookupTables Class
+## LookupTables Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3642,36 +3765,38 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupTables(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **InvalidNameCharacters(ClientRuntimeContext context)** | ClientArrayResult\<char\> |  |
-# LookupTableSortOrder Enum
+| **InvalidNameCharacters(ClientRuntimeContext context)** | ClientArrayResult<char> |  |
+## LookupTableSortOrder Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **UserDefined** |  |
 | **Ascending** |  |
 | **Descending** |  |
-# LookupText Class
+## LookupText Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [LookupEntry](#lookupentry-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3694,39 +3819,42 @@ Base class: [LookupEntry](#lookupentry-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LookupText(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LookupTextObjectPropertyNames Class
+## LookupTextObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Parent** | string |  |
-# LookupTextPropertyNames Class
+## LookupTextPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **HasChildren** | string |  |
 | **Mask** | string |  |
 | **Value** | string |  |
-# OvertimeRateFormat Enum
+## OvertimeRateFormat Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -3737,14 +3865,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Month** |  |
 | **Year** |  |
 | **Material** |  |
-# PageSizes Class
+## PageSizes Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3760,32 +3889,34 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **PageSizes(ClientRuntimeContext context, ProjectServer server)** |  |
+| **PageSizes(ClientRuntimeContext context, [ProjectServer](#projectserver-class) server)** |  |
 | **PageSizes(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# PageSizesPropertyNames Class
+## PageSizesPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **EngagementsTimephased** | string |  |
 | **EnterpriseResources** | string |  |
 | **Projects** | string |  |
-# Phase Class
+## Phase Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3802,24 +3933,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Phase(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# PhaseCollection Class
+## PhaseCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[Phase](#phase-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3829,7 +3961,7 @@ Base class: ClientObjectCollection<[Phase](#phase-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3839,28 +3971,29 @@ Base class: ClientObjectCollection<[Phase](#phase-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PhaseCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(PhaseCreationInformation parameters)** | [Phase](#phase-class) |  |
+| **Add([PhaseCreationInformation](#phasecreationinformation-class) parameters)** | [Phase](#phase-class) |  |
 | **GetByGuid(Guid uid)** | [Phase](#phase-class) |  |
 | **GetById(string objectId)** | [Phase](#phase-class) |  |
-| **Remove(Phase phase)** | ClientResult\<bool\> |  |
+| **Remove([Phase](#phase-class) phase)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# PhaseCreationInformation Class
+## PhaseCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3868,45 +4001,48 @@ Base class: ClientValueObject
 | **Id** | Guid |  |
 | **Name** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PhaseObjectPropertyNames Class
+## PhaseObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Stages** | string |  |
-# PhasePropertyNames Class
+## PhasePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Description** | string |  |
 | **Id** | string |  |
 | **Name** | string |  |
-# PlanAssignment Class
+## PlanAssignment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **BookingType** | [BookingType](#bookingtype-enum) |  |
 | **CanLevel** | bool |  |
@@ -3933,25 +4069,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PlanAssignment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **RefreshLoad()** | void |  |
-# PlanAssignmentCollection Class
+## PlanAssignmentCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PlanAssignment](#planassignment-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3961,7 +4098,7 @@ Base class: ClientObjectCollection<[PlanAssignment](#planassignment-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3971,48 +4108,50 @@ Base class: ClientObjectCollection<[PlanAssignment](#planassignment-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PlanAssignmentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(PlanAssignmentCreationInformation parameters)** | [PlanAssignment](#planassignment-class) |  |
+| **Add([PlanAssignmentCreationInformation](#planassignmentcreationinformation-class) parameters)** | [PlanAssignment](#planassignment-class) |  |
 | **GetByGuid(Guid uid)** | [PlanAssignment](#planassignment-class) |  |
 | **GetById(string objectId)** | [PlanAssignment](#planassignment-class) |  |
-| **Remove(PlanAssignment assignment)** | ClientResult\<bool\> |  |
-# PlanAssignmentCreationInformation Class
+| **Remove([PlanAssignment](#planassignment-class) assignment)** | ClientResult<bool> |  |
+## PlanAssignmentCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **BookingType** | [BookingType](#bookingtype-enum) |  |
 | **Id** | Guid |  |
-| **Intervals** | IEnumerable\<[PlanAssignmentIntervalCreationInformation](#planassignmentintervalcreationinformation-class)\> |  |
+| **Intervals** | IEnumerable<[PlanAssignmentIntervalCreationInformation](#planassignmentintervalcreationinformation-class)> |  |
 | **ResourceId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PlanAssignmentInterval Class
+## PlanAssignmentInterval Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4030,19 +4169,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PlanAssignmentInterval(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# PlanAssignmentIntervalCollection Class
+## PlanAssignmentIntervalCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PlanAssignmentInterval](#planassignmentinterval-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4052,7 +4192,7 @@ Base class: ClientObjectCollection<[PlanAssignmentInterval](#planassignmentinter
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -4062,42 +4202,44 @@ Base class: ClientObjectCollection<[PlanAssignmentInterval](#planassignmentinter
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PlanAssignmentIntervalCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(string id)** | [PlanAssignmentInterval](#planassignmentinterval-class) |  |
 | **GetByStart(DateTime start)** | [PlanAssignmentInterval](#planassignmentinterval-class) |  |
-# PlanAssignmentIntervalCreationInformation Class
+## PlanAssignmentIntervalCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Duration** | string |  |
 | **Interval** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PlanAssignmentIntervalPropertyNames Class
+## PlanAssignmentIntervalPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4106,24 +4248,26 @@ Namespace: Microsoft.ProjectServer.Client
 | **End** | string |  |
 | **Name** | string |  |
 | **Start** | string |  |
-# PlanAssignmentObjectPropertyNames Class
+## PlanAssignmentObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CustomFields** | string |  |
 | **Intervals** | string |  |
 | **Resource** | string |  |
-# PlanAssignmentPropertyNames Class
+## PlanAssignmentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4140,14 +4284,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Phonetics** | string |  |
 | **ResourceType** | string |  |
 | **TerminationDate** | string |  |
-# Project Class
+## Project Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4202,30 +4347,31 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Project(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **EnterProjectStage(Stage stage)** | void |  |
-| **GetResourcePlan(DateTime start, DateTime end, TimeScale timeScale)** | [ResourcePlan](#resourceplan-class) |  |
+| **EnterProjectStage([Stage](#stage-class) stage)** | void |  |
+| **GetResourcePlan(DateTime start, DateTime end, [TimeScale](#timescale-enum) timeScale)** | [ResourcePlan](#resourceplan-class) |  |
 | **LeaveProjectStage()** | void |  |
-| **ReadyToLeaveProjectStage()** | ClientResult\<[ReadyToLeaveProjectStageValue](#readytoleaveprojectstagevalue-enum)\> |  |
+| **ReadyToLeaveProjectStage()** | ClientResult<[ReadyToLeaveProjectStageValue](#readytoleaveprojectstagevalue-enum)> |  |
 | **SetCustomFieldValue(string fieldName, Object value)** | void |  |
 | **UpdateIdeaListItemStatus(string status)** | void |  |
-| **UpdateProjectStageStatus(Stage stage, string statusInformation, UpdateProjectStageStatusFieldValue stageStatusValue, bool append)** | void |  |
-# ProjectCollection Class
+| **UpdateProjectStageStatus([Stage](#stage-class) stage, string statusInformation, [UpdateProjectStageStatusFieldValue](#updateprojectstagestatusfieldvalue-enum) stageStatusValue, bool append)** | void |  |
+## ProjectCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PublishedProject](#publishedproject-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4235,7 +4381,7 @@ Base class: ClientObjectCollection<[PublishedProject](#publishedproject-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -4245,29 +4391,30 @@ Base class: ClientObjectCollection<[PublishedProject](#publishedproject-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(ProjectCreationInformation parameters)** | [PublishedProject](#publishedproject-class) |  |
+| **Add([ProjectCreationInformation](#projectcreationinformation-class) parameters)** | [PublishedProject](#publishedproject-class) |  |
 | **GetByGuid(Guid uid)** | [PublishedProject](#publishedproject-class) |  |
 | **GetById(string objectId)** | [PublishedProject](#publishedproject-class) |  |
-| **Remove(PublishedProject project)** | ClientResult\<bool\> |  |
+| **Remove([PublishedProject](#publishedproject-class) project)** | ClientResult<bool> |  |
 | **Update()** | [QueueJob](#queuejob-class) |  |
 | **Validate()** | void |  |
-# ProjectContext Class
+## ProjectContext Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientContext
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4306,32 +4453,33 @@ Base class: ClientContext
 | **ProcessingResponse** | bool |  |
 | **Tag** | Object |  |
 | **RequestTimeout** | int |  |
-| **StaticObjects** | Dictionary\<string, Object\> |  |
-| **ObjectPaths** | Dictionary\<long, ObjectPath\> |  |
+| **StaticObjects** | Dictionary<string, Object> |  |
+| **ObjectPaths** | Dictionary<long, ObjectPath> |  |
 | **QueryProvider** | ClientQueryProvider |  |
 | **ServerSchemaVersion** | Version |  |
 | **ServerLibraryVersion** | Version |  |
 | **RequestSchemaVersion** | Version |  |
 | **TraceCorrelationId** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectContext(string url)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetDeletedPublishedAssignments(DateTime deletedDate)** | [DeletedPublishedAssignmentCollection](#deletedpublishedassignmentcollection-class) |  |
-| **WaitForQueue(QueueJob job, int timeoutSeconds)** | [JobState](#jobstate-enum) |  |
-# ProjectCreationInformation Class
+| **WaitForQueue([QueueJob](#queuejob-class) job, int timeoutSeconds)** | [JobState](#jobstate-enum) |  |
+## ProjectCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4342,19 +4490,20 @@ Base class: ClientValueObject
 | **Start** | DateTime |  |
 | **TaskList** | List |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ProjectDetailPage Class
+## ProjectDetailPage Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4371,19 +4520,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectDetailPage(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ProjectDetailPageCollection Class
+## ProjectDetailPageCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[ProjectDetailPage](#projectdetailpage-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4394,7 +4544,7 @@ Base class: ClientObjectCollection<[ProjectDetailPage](#projectdetailpage-class)
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -4404,35 +4554,37 @@ Base class: ClientObjectCollection<[ProjectDetailPage](#projectdetailpage-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectDetailPageCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [ProjectDetailPage](#projectdetailpage-class) |  |
 | **GetById(string objectId)** | [ProjectDetailPage](#projectdetailpage-class) |  |
-# ProjectDetailPageCollectionObjectPropertyNames Class
+## ProjectDetailPageCollectionObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **List** | string |  |
-# ProjectDetailPageCreationInformation Class
+## ProjectDetailPageCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4440,39 +4592,42 @@ Base class: ClientValueObject
 | **IsCreate** | bool |  |
 | **Position** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ProjectDetailPageObjectPropertyNames Class
+## ProjectDetailPageObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Item** | string |  |
-# ProjectDetailPagePropertyNames Class
+## ProjectDetailPagePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | string |  |
 | **Name** | string |  |
 | **PageType** | string |  |
-# ProjectDetailPageType Enum
+## ProjectDetailPageType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -4480,14 +4635,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **ProjectDefault** |  |
 | **NewProject** |  |
 | **WorkflowStatus** |  |
-# ProjectEngagement Class
+## ProjectEngagement Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Engagement](#engagement-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4525,25 +4681,26 @@ Base class: [Engagement](#engagement-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectEngagement(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-| **GetTimephased(DateTime start, DateTime end, TimeScale timescale, EngagementContourType contourType)** | [ProjectEngagementTimephasedCollection](#projectengagementtimephasedcollection-class) |  |
-# ProjectEngagementCollection Class
+| **GetTimephased(DateTime start, DateTime end, [TimeScale](#timescale-enum) timescale, [EngagementContourType](#engagementcontourtype-enum) contourType)** | [ProjectEngagementTimephasedCollection](#projectengagementtimephasedcollection-class) |  |
+## ProjectEngagementCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[ProjectEngagement](#projectengagement-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4553,7 +4710,7 @@ Base class: ClientObjectCollection<[ProjectEngagement](#projectengagement-class)
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -4563,28 +4720,29 @@ Base class: ClientObjectCollection<[ProjectEngagement](#projectengagement-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectEngagementCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(ProjectEngagementCreationInformation parameters)** | [ProjectEngagement](#projectengagement-class) |  |
+| **Add([ProjectEngagementCreationInformation](#projectengagementcreationinformation-class) parameters)** | [ProjectEngagement](#projectengagement-class) |  |
 | **GetByGuid(Guid uid)** | [ProjectEngagement](#projectengagement-class) |  |
 | **GetById(string objectId)** | [ProjectEngagement](#projectengagement-class) |  |
-| **Remove(Engagement engagement)** | ClientResult\<bool\> |  |
+| **Remove([Engagement](#engagement-class) engagement)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# ProjectEngagementComment Class
+## ProjectEngagementComment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [EngagementComment](#engagementcomment-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4601,19 +4759,20 @@ Base class: [EngagementComment](#engagementcomment-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectEngagementComment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ProjectEngagementCreationInformation Class
+## ProjectEngagementCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [EngagementCreationInformation](#engagementcreationinformation-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4624,20 +4783,21 @@ Base class: [EngagementCreationInformation](#engagementcreationinformation-class
 | **Id** | Guid |  |
 | **MaxUnits** | double |  |
 | **Start** | DateTime |  |
-| **TimephasedPeriodData** | IEnumerable\<[EngagementTimephasedPeriodCreationInformation](#engagementtimephasedperiodcreationinformation-class)\> |  |
+| **TimephasedPeriodData** | IEnumerable<[EngagementTimephasedPeriodCreationInformation](#engagementtimephasedperiodcreationinformation-class)> |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | TimeSpan |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ProjectEngagementPropertyNames Class
+## ProjectEngagementPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4652,14 +4812,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **RequestedStart** | string |  |
 | **RequestedWork** | string |  |
 | **RequestedWorkTimeSpan** | string |  |
-# ProjectEngagementTimephasedCollection Class
+## ProjectEngagementTimephasedCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[ProjectEngagementTimephasedPeriod](#projectengagementtimephasedperiod-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4669,7 +4830,7 @@ Base class: ClientObjectCollection<[ProjectEngagementTimephasedPeriod](#projecte
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -4679,24 +4840,25 @@ Base class: ClientObjectCollection<[ProjectEngagementTimephasedPeriod](#projecte
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectEngagementTimephasedCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByStart(DateTime date)** | [ProjectEngagementTimephasedPeriod](#projectengagementtimephasedperiod-class) |  |
-# ProjectEngagementTimephasedPeriod Class
+## ProjectEngagementTimephasedPeriod Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [EngagementTimephasedPeriod](#engagementtimephasedperiod-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4714,17 +4876,18 @@ Base class: [EngagementTimephasedPeriod](#engagementtimephasedperiod-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectEngagementTimephasedPeriod(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ProjectObjectPropertyNames Class
+## ProjectObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4736,12 +4899,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ProjectSummaryTask** | string |  |
 | **QueueJobs** | string |  |
 | **Stage** | string |  |
-# ProjectPropertyNames Class
+## ProjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4779,14 +4943,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **SpreadPercentCompleteToStatus** | string |  |
 | **SummaryTaskId** | string |  |
 | **TaskListId** | string |  |
-# ProjectResource Class
+## ProjectResource Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4851,19 +5016,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectResource(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ProjectResourceCreationInformation Class
+## ProjectResourceCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4873,28 +5039,30 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **Notes** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ProjectResourceObjectPropertyNames Class
+## ProjectResourceObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CustomFields** | string |  |
 | **EnterpriseResource** | string |  |
-# ProjectResourcePropertyNames Class
+## ProjectResourcePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4948,14 +5116,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **WorkTimeSpan** | string |  |
 | **WorkVariance** | string |  |
 | **WorkVarianceTimeSpan** | string |  |
-# ProjectServer Class
+## ProjectServer Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4988,26 +5157,27 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectServer(ClientRuntimeContext context)** |  |
 | **ProjectServer(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetDeletedPublishedAssignments(DateTime deletedDate)** | [DeletedPublishedAssignmentCollection](#deletedpublishedassignmentcollection-class) |  |
 | **StopDelegation()** | void |  |
-# ProjectServerData Class
+## ProjectServerData Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5020,18 +5190,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectServerData(ClientRuntimeContext context)** |  |
 | **ProjectServerData(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ProjectServerObjectPropertyNames Class
+## ProjectServerObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5050,12 +5221,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **TimeSheetPeriods** | string |  |
 | **WorkflowActivities** | string |  |
 | **WorkflowDesigner** | string |  |
-# ProjectServerPropertyNames Class
+## ProjectServerPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5064,18 +5236,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **IsDelegate** | string |  |
 | **IsReadOnly** | string |  |
 | **ProjectsPageSize** | string |  |
-# ProjectSummaryTask Class
+## ProjectSummaryTask Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Task](#task-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualCost** | double |  |
 | **ActualWork** | string |  |
@@ -5195,22 +5368,23 @@ Base class: [Task](#task-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProjectSummaryTask(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **RefreshLoad()** | void |  |
-# ProjectSummaryTaskPropertyNames Class
+## ProjectSummaryTaskPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5232,17 +5406,18 @@ Namespace: Microsoft.ProjectServer.Client
 | **StartText** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# ProjectType Enum
+## ProjectType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
-| **Project** |  |
 | **MinRequestValue** |  |
+| **Project** |  |
 | **Template** |  |
 | **Global** |  |
 | **ResGlobal** |  |
@@ -5250,41 +5425,43 @@ Namespace: Microsoft.ProjectServer.Client
 | **InsertedProject** |  |
 | **MasterProject** |  |
 | **TimesheetAdminProject** |  |
-| **NewOffset** |  |
 | **NewProject** |  |
+| **NewOffset** |  |
 | **NewTemplate** |  |
 | **MaxRequestValue** |  |
 | **NewGlobal** |  |
 | **NewResGlobal** |  |
-| **InactiveProject** |  |
 | **InactiveOffset** |  |
+| **InactiveProject** |  |
 | **InactiveTemplate** |  |
 | **InactiveGlobal** |  |
 | **NotSpecified** |  |
-# ProjectUtilizationType Enum
+## ProjectUtilizationType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **ProjectPlan** |  |
 | **ResourceEngagements** |  |
 | **ProjectPlanUntil** |  |
-# PublishedAssignment Class
+## PublishedAssignment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Assignment](#assignment-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualCost** | double |  |
 | **ActualFinish** | DateTime |  |
@@ -5369,24 +5546,25 @@ Base class: [Assignment](#assignment-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedAssignment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **RefreshLoad()** | void |  |
-# PublishedAssignmentCollection Class
+## PublishedAssignmentCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PublishedAssignment](#publishedassignment-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5396,7 +5574,7 @@ Base class: ClientObjectCollection<[PublishedAssignment](#publishedassignment-cl
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -5406,23 +5584,24 @@ Base class: ClientObjectCollection<[PublishedAssignment](#publishedassignment-cl
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedAssignmentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [PublishedAssignment](#publishedassignment-class) |  |
 | **GetById(string objectId)** | [PublishedAssignment](#publishedassignment-class) |  |
-# PublishedAssignmentObjectPropertyNames Class
+## PublishedAssignmentObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5430,12 +5609,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Parent** | string |  |
 | **Resource** | string |  |
 | **Task** | string |  |
-# PublishedAssignmentPropertyNames Class
+## PublishedAssignmentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5468,18 +5648,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **ResourceCapacity** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# PublishedProject Class
+## PublishedProject Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Project](#project-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **Assignments** | [PublishedAssignmentCollection](#publishedassignmentcollection-class) |  |
 | **Calendar** | [Calendar](#calendar-class) |  |
@@ -5573,12 +5754,12 @@ Base class: [Project](#project-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedProject(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -5589,12 +5770,13 @@ Base class: [Project](#project-class)
 | **SubmitToWorkflow()** | void |  |
 | **UnlinkProjectSite()** | void |  |
 | **UpdateVisibilityCustomFields()** | [QueueJob](#queuejob-class) |  |
-# PublishedProjectObjectPropertyNames Class
+## PublishedProjectObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5606,12 +5788,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ProjectResources** | string |  |
 | **TaskLinks** | string |  |
 | **Tasks** | string |  |
-# PublishedProjectPropertyNames Class
+## PublishedProjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5648,18 +5831,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **UtilizationType** | string |  |
 | **WeekStartDay** | string |  |
 | **WinprojVersion** | string |  |
-# PublishedProjectResource Class
+## PublishedProjectResource Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [ProjectResource](#projectresource-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **Assignments** | [PublishedAssignmentCollection](#publishedassignmentcollection-class) |  |
 | **CanLevel** | bool |  |
@@ -5741,24 +5925,25 @@ Base class: [ProjectResource](#projectresource-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedProjectResource(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **RefreshLoad()** | void |  |
-# PublishedProjectResourceCollection Class
+## PublishedProjectResourceCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PublishedProjectResource](#publishedprojectresource-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5768,7 +5953,7 @@ Base class: ClientObjectCollection<[PublishedProjectResource](#publishedprojectr
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -5778,34 +5963,36 @@ Base class: ClientObjectCollection<[PublishedProjectResource](#publishedprojectr
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedProjectResourceCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [PublishedProjectResource](#publishedprojectresource-class) |  |
 | **GetById(string objectId)** | [PublishedProjectResource](#publishedprojectresource-class) |  |
-# PublishedProjectResourceObjectPropertyNames Class
+## PublishedProjectResourceObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Assignments** | string |  |
 | **DefaultAssignmentOwner** | string |  |
-# PublishedProjectResourcePropertyNames Class
+## PublishedProjectResourcePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5826,18 +6013,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **Phonetics** | string |  |
 | **StandardRate** | string |  |
 | **StandardRateUnits** | string |  |
-# PublishedTask Class
+## PublishedTask Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Task](#task-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualCost** | double |  |
 | **ActualFinish** | DateTime |  |
@@ -5984,24 +6172,25 @@ Base class: [Task](#task-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedTask(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **RefreshLoad()** | void |  |
-# PublishedTaskCollection Class
+## PublishedTaskCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PublishedTask](#publishedtask-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6011,7 +6200,7 @@ Base class: ClientObjectCollection<[PublishedTask](#publishedtask-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6021,25 +6210,26 @@ Base class: ClientObjectCollection<[PublishedTask](#publishedtask-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedTaskCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [PublishedTask](#publishedtask-class) |  |
 | **GetById(string objectId)** | [PublishedTask](#publishedtask-class) |  |
-# PublishedTaskLink Class
+## PublishedTaskLink Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [TaskLink](#tasklink-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6062,19 +6252,20 @@ Base class: [TaskLink](#tasklink-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedTaskLink(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# PublishedTaskLinkCollection Class
+## PublishedTaskLinkCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[PublishedTaskLink](#publishedtasklink-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6084,7 +6275,7 @@ Base class: ClientObjectCollection<[PublishedTaskLink](#publishedtasklink-class)
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6094,34 +6285,36 @@ Base class: ClientObjectCollection<[PublishedTaskLink](#publishedtasklink-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PublishedTaskLinkCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [PublishedTaskLink](#publishedtasklink-class) |  |
 | **GetById(string objectId)** | [PublishedTaskLink](#publishedtasklink-class) |  |
-# PublishedTaskLinkObjectPropertyNames Class
+## PublishedTaskLinkObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **End** | string |  |
 | **Start** | string |  |
-# PublishedTaskLinkPropertyNames Class
+## PublishedTaskLinkPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6132,12 +6325,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **PredecessorTaskId** | string |  |
 | **ProjUid** | string |  |
 | **SuccessorTaskId** | string |  |
-# PublishedTaskObjectPropertyNames Class
+## PublishedTaskObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6147,12 +6341,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Predecessors** | string |  |
 | **StatusManager** | string |  |
 | **Successors** | string |  |
-# PublishedTaskPropertyNames Class
+## PublishedTaskPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6195,14 +6390,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **UsePercentPhysicalWorkComplete** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# QueueJob Class
+## QueueJob Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6222,24 +6418,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **QueueJob(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Cancel()** | void |  |
-# QueueJobCollection Class
+## QueueJobCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[QueueJob](#queuejob-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6249,7 +6446,7 @@ Base class: ClientObjectCollection<[QueueJob](#queuejob-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6259,35 +6456,37 @@ Base class: ClientObjectCollection<[QueueJob](#queuejob-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **QueueJobCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **getAll()** | ClientObjectList\<[QueueJob](#queuejob-class)\> |  |
+| **getAll()** | ClientObjectList<[QueueJob](#queuejob-class)> |  |
 | **GetByGuid(Guid uid)** | [QueueJob](#queuejob-class) |  |
 | **GetById(string objectId)** | [QueueJob](#queuejob-class) |  |
-# QueueJobObjectPropertyNames Class
+## QueueJobObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Project** | string |  |
 | **Submitter** | string |  |
-# QueueJobPropertyNames Class
+## QueueJobPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6296,12 +6495,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **MessageType** | string |  |
 | **PercentComplete** | string |  |
 | **WaitTime** | string |  |
-# QueueMsgType Enum
+## QueueMsgType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -6443,12 +6643,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **ReportingWSSDocSync** |  |
 | **ReportingWSSDeliverableSync** |  |
 | **UpdateSRA** |  |
-# ReadyToLeaveProjectStageValue Enum
+## ReadyToLeaveProjectStageValue Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -6456,14 +6657,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **RequiresFieldsAndDrivers** |  |
 | **RequiresDrivers** |  |
 | **RequiresFields** |  |
-# ResourceCalendarException Class
+## ResourceCalendarException Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [CalendarException](#calendarexception-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6497,19 +6699,20 @@ Base class: [CalendarException](#calendarexception-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourceCalendarException(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ResourceEngagement Class
+## ResourceEngagement Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [Engagement](#engagement-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6546,25 +6749,26 @@ Base class: [Engagement](#engagement-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourceEngagement(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-| **GetTimephased(DateTime start, DateTime end, TimeScale timescale, EngagementContourType contourType)** | [ResourceEngagementTimephasedCollection](#resourceengagementtimephasedcollection-class) |  |
-# ResourceEngagementCollection Class
+| **GetTimephased(DateTime start, DateTime end, [TimeScale](#timescale-enum) timescale, [EngagementContourType](#engagementcontourtype-enum) contourType)** | [ResourceEngagementTimephasedCollection](#resourceengagementtimephasedcollection-class) |  |
+## ResourceEngagementCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[ResourceEngagement](#resourceengagement-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6574,7 +6778,7 @@ Base class: ClientObjectCollection<[ResourceEngagement](#resourceengagement-clas
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6584,27 +6788,28 @@ Base class: ClientObjectCollection<[ResourceEngagement](#resourceengagement-clas
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourceEngagementCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [ResourceEngagement](#resourceengagement-class) |  |
 | **GetById(string objectId)** | [ResourceEngagement](#resourceengagement-class) |  |
-| **Remove(Engagement engagement)** | ClientResult\<bool\> |  |
+| **Remove([Engagement](#engagement-class) engagement)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# ResourceEngagementComment Class
+## ResourceEngagementComment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [EngagementComment](#engagementcomment-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6621,17 +6826,18 @@ Base class: [EngagementComment](#engagementcomment-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourceEngagementComment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ResourceEngagementPropertyNames Class
+## ResourceEngagementPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6645,14 +6851,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **RequestedStart** | string |  |
 | **RequestedWork** | string |  |
 | **RequestedWorkTimeSpan** | string |  |
-# ResourceEngagementTimephasedCollection Class
+## ResourceEngagementTimephasedCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[ResourceEngagementTimephasedPeriod](#resourceengagementtimephasedperiod-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6662,7 +6869,7 @@ Base class: ClientObjectCollection<[ResourceEngagementTimephasedPeriod](#resourc
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6672,24 +6879,25 @@ Base class: ClientObjectCollection<[ResourceEngagementTimephasedPeriod](#resourc
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourceEngagementTimephasedCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByStart(DateTime date)** | [ResourceEngagementTimephasedPeriod](#resourceengagementtimephasedperiod-class) |  |
-# ResourceEngagementTimephasedPeriod Class
+## ResourceEngagementTimephasedPeriod Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: [EngagementTimephasedPeriod](#engagementtimephasedperiod-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6707,19 +6915,20 @@ Base class: [EngagementTimephasedPeriod](#engagementtimephasedperiod-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourceEngagementTimephasedPeriod(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ResourcePlan Class
+## ResourcePlan Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6738,12 +6947,12 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ResourcePlan(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -6751,22 +6960,24 @@ Base class: ClientObject
 | **ForceCheckIn()** | [QueueJob](#queuejob-class) |  |
 | **Publish()** | [QueueJob](#queuejob-class) |  |
 | **Update()** | [QueueJob](#queuejob-class) |  |
-# ResourcePlanObjectPropertyNames Class
+## ResourcePlanObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Assignments** | string |  |
-# ResourcePlanPropertyNames Class
+## ResourcePlanPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6775,12 +6986,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Start** | string |  |
 | **UtilizationDate** | string |  |
 | **UtilizationType** | string |  |
-# ResourceType Enum
+## ResourceType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -6804,24 +7016,26 @@ Namespace: Microsoft.ProjectServer.Client
 | **WinProjUnassignedResource** |  |
 | **WinProjUnknownResource** |  |
 | **WinProjScratchpadResource** |  |
-# ScriptTypeFactory Class
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | IFromJson |  |
-# ServiceStatus Class
+## ServiceStatus Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6836,36 +7050,38 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ServiceStatus(ClientRuntimeContext context, ProjectServer server)** |  |
+| **ServiceStatus(ClientRuntimeContext context, [ProjectServer](#projectserver-class) server)** |  |
 | **ServiceStatus(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **StopDelegation()** | void |  |
-# ServiceStatusPropertyNames Class
+## ServiceStatusPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsDelegate** | string |  |
 | **IsReadOnly** | string |  |
-# Stage Class
+## Stage Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6888,24 +7104,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Stage(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# StageCollection Class
+## StageCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[Stage](#stage-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6915,7 +7132,7 @@ Base class: ClientObjectCollection<[Stage](#stage-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6925,55 +7142,57 @@ Base class: ClientObjectCollection<[Stage](#stage-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StageCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(StageCreationInformation parameters)** | [Stage](#stage-class) |  |
+| **Add([StageCreationInformation](#stagecreationinformation-class) parameters)** | [Stage](#stage-class) |  |
 | **GetByGuid(Guid uid)** | [Stage](#stage-class) |  |
 | **GetById(string objectId)** | [Stage](#stage-class) |  |
-| **Remove(Stage stage)** | ClientResult\<bool\> |  |
+| **Remove([Stage](#stage-class) stage)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# StageCreationInformation Class
+## StageCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Behavior** | [StrategicImpactBehavior](#strategicimpactbehavior-enum) |  |
 | **CheckInRequired** | bool |  |
-| **CustomFields** | IEnumerable\<[StageCustomFieldCreationInformation](#stagecustomfieldcreationinformation-class)\> |  |
+| **CustomFields** | IEnumerable<[StageCustomFieldCreationInformation](#stagecustomfieldcreationinformation-class)> |  |
 | **Description** | string |  |
 | **Id** | Guid |  |
 | **Name** | string |  |
 | **PhaseId** | Guid |  |
-| **ProjectDetailPages** | IEnumerable\<[StageDetailPageCreationInformation](#stagedetailpagecreationinformation-class)\> |  |
+| **ProjectDetailPages** | IEnumerable<[StageDetailPageCreationInformation](#stagedetailpagecreationinformation-class)> |  |
 | **SubmitDescription** | string |  |
 | **WorkflowStatusPageId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# StageCustomField Class
+## StageCustomField Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6991,24 +7210,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StageCustomField(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# StageCustomFieldCollection Class
+## StageCustomFieldCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[StageCustomField](#stagecustomfield-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7018,7 +7238,7 @@ Base class: ClientObjectCollection<[StageCustomField](#stagecustomfield-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7028,27 +7248,28 @@ Base class: ClientObjectCollection<[StageCustomField](#stagecustomfield-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StageCustomFieldCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(StageCustomFieldCreationInformation creationInfo)** | [StageCustomField](#stagecustomfield-class) |  |
+| **Add([StageCustomFieldCreationInformation](#stagecustomfieldcreationinformation-class) creationInfo)** | [StageCustomField](#stagecustomfield-class) |  |
 | **GetByGuid(Guid uid)** | [StageCustomField](#stagecustomfield-class) |  |
 | **GetById(string objectId)** | [StageCustomField](#stagecustomfield-class) |  |
-| **Remove(StageCustomField field)** | ClientResult\<bool\> |  |
-# StageCustomFieldCreationInformation Class
+| **Remove([StageCustomField](#stagecustomfield-class) field)** | ClientResult<bool> |  |
+## StageCustomFieldCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7056,27 +7277,29 @@ Base class: ClientValueObject
 | **ReadOnly** | bool |  |
 | **Required** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# StageCustomFieldObjectPropertyNames Class
+## StageCustomFieldObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Stage** | string |  |
-# StageCustomFieldPropertyNames Class
+## StageCustomFieldPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7084,14 +7307,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Name** | string |  |
 | **ReadOnly** | string |  |
 | **Required** | string |  |
-# StageDetailPage Class
+## StageDetailPage Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7110,24 +7334,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StageDetailPage(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# StageDetailPageCollection Class
+## StageDetailPageCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[StageDetailPage](#stagedetailpage-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7137,7 +7362,7 @@ Base class: ClientObjectCollection<[StageDetailPage](#stagedetailpage-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7147,27 +7372,28 @@ Base class: ClientObjectCollection<[StageDetailPage](#stagedetailpage-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StageDetailPageCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(StageDetailPageCreationInformation parameters)** | [StageDetailPage](#stagedetailpage-class) |  |
+| **Add([StageDetailPageCreationInformation](#stagedetailpagecreationinformation-class) parameters)** | [StageDetailPage](#stagedetailpage-class) |  |
 | **GetByGuid(Guid uid)** | [StageDetailPage](#stagedetailpage-class) |  |
 | **GetById(string objectId)** | [StageDetailPage](#stagedetailpage-class) |  |
-| **Remove(StageDetailPage pdp)** | ClientResult\<bool\> |  |
-# StageDetailPageCreationInformation Class
+| **Remove([StageDetailPage](#stagedetailpage-class) pdp)** | ClientResult<bool> |  |
+## StageDetailPageCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7176,28 +7402,30 @@ Base class: ClientValueObject
 | **Position** | int |  |
 | **RequiresAttention** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# StageDetailPageObjectPropertyNames Class
+## StageDetailPageObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Page** | string |  |
 | **Stage** | string |  |
-# StageDetailPagePropertyNames Class
+## StageDetailPagePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7205,12 +7433,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Id** | string |  |
 | **Position** | string |  |
 | **RequiresAttention** | string |  |
-# StageObjectPropertyNames Class
+## StageObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7218,12 +7447,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Phase** | string |  |
 | **ProjectDetailPages** | string |  |
 | **WorkflowStatusPage** | string |  |
-# StagePropertyNames Class
+## StagePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7233,12 +7463,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Id** | string |  |
 | **Name** | string |  |
 | **SubmitDescription** | string |  |
-# StandardRateFormat Enum
+## StandardRateFormat Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -7249,30 +7480,32 @@ Namespace: Microsoft.ProjectServer.Client
 | **Month** |  |
 | **Year** |  |
 | **Material** |  |
-# StatusApprovalType Enum
+## StatusApprovalType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **Accepted** |  |
 | **Rejected** |  |
-# StatusAssignment Class
+## StatusAssignment Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualFinish** | DateTime |  |
 | **ActualOvertime** | string |  |
@@ -7313,26 +7546,27 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StatusAssignment(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **RefreshLoad()** | void |  |
 | **SubmitStatusUpdates(string comment)** | void |  |
-# StatusAssignmentCollection Class
+## StatusAssignmentCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[StatusAssignment](#statusassignment-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7342,7 +7576,7 @@ Base class: ClientObjectCollection<[StatusAssignment](#statusassignment-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7352,30 +7586,31 @@ Base class: ClientObjectCollection<[StatusAssignment](#statusassignment-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StatusAssignmentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(StatusAssignmentCreationInformation parameters)** | [StatusAssignment](#statusassignment-class) |  |
+| **Add([StatusAssignmentCreationInformation](#statusassignmentcreationinformation-class) parameters)** | [StatusAssignment](#statusassignment-class) |  |
 | **GetByGuid(Guid uid)** | [StatusAssignment](#statusassignment-class) |  |
 | **GetById(string objectId)** | [StatusAssignment](#statusassignment-class) |  |
 | **GetTimePhase(DateTime start, DateTime end)** | [TimePhase](#timephase-class) |  |
-| **Remove(StatusAssignment assignment)** | ClientResult\<bool\> |  |
+| **Remove([StatusAssignment](#statusassignment-class) assignment)** | ClientResult<bool> |  |
 | **SubmitAllStatusUpdates(string comment)** | void |  |
 | **Update()** | void |  |
-# StatusAssignmentCreationInformation Class
+## StatusAssignmentCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7384,19 +7619,20 @@ Base class: ClientValueObject
 | **ProjectId** | Guid |  |
 | **Task** | [StatusTaskCreationInformation](#statustaskcreationinformation-class) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# StatusAssignmentHistoryLine Class
+## StatusAssignmentHistoryLine Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7421,19 +7657,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StatusAssignmentHistoryLine(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# StatusAssignmentHistoryLineCollection Class
+## StatusAssignmentHistoryLineCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[StatusAssignmentHistoryLine](#statusassignmenthistoryline-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7443,7 +7680,7 @@ Base class: ClientObjectCollection<[StatusAssignmentHistoryLine](#statusassignme
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7453,32 +7690,34 @@ Base class: ClientObjectCollection<[StatusAssignmentHistoryLine](#statusassignme
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StatusAssignmentHistoryLineCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(string objectId)** | [StatusAssignmentHistoryLine](#statusassignmenthistoryline-class) |  |
-# StatusAssignmentHistoryLineObjectPropertyNames Class
+## StatusAssignmentHistoryLineObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Author** | string |  |
-# StatusAssignmentHistoryLinePropertyNames Class
+## StatusAssignmentHistoryLinePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7493,12 +7732,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Submitted** | string |  |
 | **SubmitterId** | string |  |
 | **UpdateType** | string |  |
-# StatusAssignmentObjectPropertyNames Class
+## StatusAssignmentObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7507,12 +7747,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Project** | string |  |
 | **Resource** | string |  |
 | **Task** | string |  |
-# StatusAssignmentPropertyNames Class
+## StatusAssignmentPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7541,18 +7782,19 @@ Namespace: Microsoft.ProjectServer.Client
 | **Start** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# StatusTask Class
+## StatusTask Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FieldValues** | Dictionary\<string, Object\> |  |
+| **FieldValues** | Dictionary<string, Object> |  |
 | **Item** | Object |  |
 | **ActualWork** | string |  |
 | **ActualWorkTimeSpan** | TimeSpan |  |
@@ -7591,24 +7833,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StatusTask(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **RefreshLoad()** | void |  |
-# StatusTaskCreationInformation Class
+## StatusTaskCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7619,28 +7862,30 @@ Base class: ClientValueObject
 | **Start** | DateTime |  |
 | **Work** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# StatusTaskObjectPropertyNames Class
+## StatusTaskObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CustomFields** | string |  |
 | **StatusManager** | string |  |
-# StatusTaskPropertyNames Class
+## StatusTaskPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7670,12 +7915,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Start** | string |  |
 | **Work** | string |  |
 | **WorkTimeSpan** | string |  |
-# StatusTransactionState Enum
+## StatusTransactionState Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -7684,12 +7930,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **InProcess** |  |
 | **ApplySuccessful** |  |
 | **ApplyFailed** |  |
-# StatusUpdateType Enum
+## StatusUpdateType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -7701,12 +7948,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **TeamDelegate** |  |
 | **DeleteTask** |  |
 | **DeleteAssignment** |  |
-# StrategicImpactBehavior Enum
+## StrategicImpactBehavior Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -7714,14 +7962,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **ReadOnly** |  |
 | **ReadWrite** |  |
 | **Required** |  |
-# Task Class
+## Task Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7825,19 +8074,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Task(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TaskCreationInformation Class
+## TaskCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7852,19 +8102,20 @@ Base class: ClientValueObject
 | **Start** | DateTime |  |
 | **StatusManager** | User |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TaskLink Class
+## TaskLink Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7878,19 +8129,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TaskLink(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TaskLinkCreationInformation Class
+## TaskLinkCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7900,38 +8152,41 @@ Base class: ClientValueObject
 | **LinkLagDuration** | string |  |
 | **StartId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TaskLinkPropertyNames Class
+## TaskLinkPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | string |  |
-# TaskObjectPropertyNames Class
+## TaskObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CustomFields** | string |  |
 | **SubProject** | string |  |
-# TaskPropertyNames Class
+## TaskPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8024,12 +8279,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **WorkBreakdownStructure** | string |  |
 | **WorkVariance** | string |  |
 | **WorkVarianceTimeSpan** | string |  |
-# TaskType Enum
+## TaskType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8037,14 +8293,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **FixedDuration** |  |
 | **FixedWork** |  |
 | **Dummy** |  |
-# TimePhase Class
+## TimePhase Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8060,38 +8317,41 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimePhase(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TimePhaseObjectPropertyNames Class
+## TimePhaseObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Assignments** | string |  |
-# TimePhasePropertyNames Class
+## TimePhasePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **End** | string |  |
 | **Start** | string |  |
-# TimeScale Enum
+## TimeScale Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8100,14 +8360,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Months** |  |
 | **Quarters** |  |
 | **Years** |  |
-# TimeSheet Class
+## TimeSheet Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8142,12 +8403,12 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheet(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -8155,26 +8416,28 @@ Base class: ClientObject
 | **Recall()** | void |  |
 | **Submit(string comment)** | void |  |
 | **Update()** | void |  |
-# TimeSheetEntryMode Enum
+## TimeSheetEntryMode Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **NotSpecified** |  |
 | **Daily** |  |
 | **Weekly** |  |
-# TimeSheetLine Class
+## TimeSheetLine Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8199,23 +8462,24 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheetLine(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **Submit(string comment)** | void |  |
-# TimeSheetLineClass Enum
+## TimeSheetLineClass Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8223,14 +8487,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **SickTimeLine** |  |
 | **VacationLine** |  |
 | **AdministrativeLine** |  |
-# TimeSheetLineCollection Class
+## TimeSheetLineCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[TimeSheetLine](#timesheetline-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8240,7 +8505,7 @@ Base class: ClientObjectCollection<[TimeSheetLine](#timesheetline-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -8250,27 +8515,28 @@ Base class: ClientObjectCollection<[TimeSheetLine](#timesheetline-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheetLineCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(TimeSheetLineCreationInformation parameters)** | [TimeSheetLine](#timesheetline-class) |  |
+| **Add([TimeSheetLineCreationInformation](#timesheetlinecreationinformation-class) parameters)** | [TimeSheetLine](#timesheetline-class) |  |
 | **GetByGuid(Guid uid)** | [TimeSheetLine](#timesheetline-class) |  |
 | **GetById(string objectId)** | [TimeSheetLine](#timesheetline-class) |  |
-| **Remove(TimeSheetLine line)** | ClientResult\<bool\> |  |
-# TimeSheetLineCreationInformation Class
+| **Remove([TimeSheetLine](#timesheetline-class) line)** | ClientResult<bool> |  |
+## TimeSheetLineCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8281,29 +8547,31 @@ Base class: ClientValueObject
 | **ProjectId** | Guid |  |
 | **TaskName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TimeSheetLineObjectPropertyNames Class
+## TimeSheetLineObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Assignment** | string |  |
 | **TimeSheet** | string |  |
 | **Work** | string |  |
-# TimeSheetLinePropertyNames Class
+## TimeSheetLinePropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8316,12 +8584,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **TotalWork** | string |  |
 | **TotalWorkTimeSpan** | string |  |
 | **ValidationType** | string |  |
-# TimeSheetLineStatus Enum
+## TimeSheetLineStatus Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8331,12 +8600,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Rejected** |  |
 | **NotApplicable** |  |
 | **PendingApproval** |  |
-# TimeSheetObjectPropertyNames Class
+## TimeSheetObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8344,14 +8614,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Lines** | string |  |
 | **Manager** | string |  |
 | **Period** | string |  |
-# TimeSheetPeriod Class
+## TimeSheetPeriod Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8369,24 +8640,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheetPeriod(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateTimeSheet()** | [TimeSheet](#timesheet-class) |  |
-# TimeSheetPeriodCollection Class
+## TimeSheetPeriodCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[TimeSheetPeriod](#timesheetperiod-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8396,7 +8668,7 @@ Base class: ClientObjectCollection<[TimeSheetPeriod](#timesheetperiod-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -8406,33 +8678,35 @@ Base class: ClientObjectCollection<[TimeSheetPeriod](#timesheetperiod-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheetPeriodCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByGuid(Guid uid)** | [TimeSheetPeriod](#timesheetperiod-class) |  |
 | **GetById(string objectId)** | [TimeSheetPeriod](#timesheetperiod-class) |  |
-# TimeSheetPeriodObjectPropertyNames Class
+## TimeSheetPeriodObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **TimeSheet** | string |  |
-# TimeSheetPeriodPropertyNames Class
+## TimeSheetPeriodPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8440,12 +8714,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **Id** | string |  |
 | **Name** | string |  |
 | **Start** | string |  |
-# TimeSheetPropertyNames Class
+## TimeSheetPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8467,12 +8742,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **TotalWork** | string |  |
 | **TotalWorkTimeSpan** | string |  |
 | **WeekStartsOn** | string |  |
-# TimeSheetStatus Enum
+## TimeSheetStatus Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8483,26 +8759,28 @@ Namespace: Microsoft.ProjectServer.Client
 | **Approved** |  |
 | **Rejected** |  |
 | **PendingSubmit** |  |
-# TimeSheetValidationType Enum
+## TimeSheetValidationType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unverified** |  |
 | **Verified** |  |
 | **ProjectLevel** |  |
-# TimeSheetWork Class
+## TimeSheetWork Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8529,24 +8807,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheetWork(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# TimeSheetWorkCollection Class
+## TimeSheetWorkCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[TimeSheetWork](#timesheetwork-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8556,7 +8835,7 @@ Base class: ClientObjectCollection<[TimeSheetWork](#timesheetwork-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -8566,27 +8845,28 @@ Base class: ClientObjectCollection<[TimeSheetWork](#timesheetwork-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TimeSheetWorkCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(TimeSheetWorkCreationInformation parameters)** | [TimeSheetWork](#timesheetwork-class) |  |
+| **Add([TimeSheetWorkCreationInformation](#timesheetworkcreationinformation-class) parameters)** | [TimeSheetWork](#timesheetwork-class) |  |
 | **GetById(string objectId)** | [TimeSheetWork](#timesheetwork-class) |  |
 | **GetByStartDate(DateTime start)** | [TimeSheetWork](#timesheetwork-class) |  |
-| **Remove(TimeSheetWork work)** | ClientResult\<bool\> |  |
-# TimeSheetWorkCreationInformation Class
+| **Remove([TimeSheetWork](#timesheetwork-class) work)** | ClientResult<bool> |  |
+## TimeSheetWorkCreationInformation Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8599,17 +8879,18 @@ Base class: ClientValueObject
 | **PlannedWork** | string |  |
 | **Start** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TimeSheetWorkPropertyNames Class
+## TimeSheetWorkPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8627,12 +8908,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **PlannedWork** | string |  |
 | **PlannedWorkTimeSpan** | string |  |
 | **Start** | string |  |
-# TrackingMode Enum
+## TrackingMode Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8640,12 +8922,13 @@ Namespace: Microsoft.ProjectServer.Client
 | **TimePhased** |  |
 | **PercentComplete** |  |
 | **ActualHours** |  |
-# UpdateProjectStageStatusFieldValue Enum
+## UpdateProjectStageStatusFieldValue Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8653,24 +8936,26 @@ Namespace: Microsoft.ProjectServer.Client
 | **WaitingForInput** |  |
 | **WaitingForApproval** |  |
 | **WorkflowProcessing** |  |
-# UtilizationType Enum
+## UtilizationType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **FromProjectPlan** |  |
 | **FromResourcePlan** |  |
 | **FromProjectPlanThenResourcePlan** |  |
-# WorkContourType Enum
+## WorkContourType Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8683,14 +8968,15 @@ Namespace: Microsoft.ProjectServer.Client
 | **Bell** |  |
 | **Turtle** |  |
 | **UserDefined** |  |
-# WorkflowActivities Class
+## WorkflowActivities Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8703,27 +8989,27 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **WorkflowActivities(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateProjectFromListItem(Guid webId, Guid listId, int itemId, Guid eptId)** | ClientResult\<Guid\> |  |
+| **CreateProjectFromListItem(Guid webId, Guid listId, int itemId, Guid eptId)** | ClientResult<Guid> |  |
 | **EnterProjectStage(Guid projectId, Guid stageId)** | void |  |
 | **LeaveProjectStage(Guid projectId)** | void |  |
-| **ReadBooleanProperty(Guid projectId, string propertyId)** | ClientResult\<bool\> |  |
-| **ReadCurrencyProperty(Guid projectId, string propertyId)** | ClientResult\<double\> |  |
-| **ReadDateTimeProperty(Guid projectId, string propertyId)** | ClientResult\<DateTime\> |  |
-| **ReadGuidProperty(Guid projectId, string propertyId)** | ClientResult\<Guid\> |  |
-| **ReadIntegerProperty(Guid projectId, string propertyId)** | ClientResult\<int\> |  |
-| **ReadNumberProperty(Guid projectId, string propertyId)** | ClientResult\<double\> |  |
-| **ReadProjectProperty(Guid projectId, string propertyId)** | ClientResult\<string\> |  |
-| **ReadTextProperty(Guid projectId, string propertyId)** | ClientResult\<string\> |  |
-| **ReadyToLeaveProjectStage(Guid projectId)** | ClientResult\<[ReadyToLeaveProjectStageValue](#readytoleaveprojectstagevalue-enum)\> |  |
+| **ReadBooleanProperty(Guid projectId, string propertyId)** | ClientResult<bool> |  |
+| **ReadCurrencyProperty(Guid projectId, string propertyId)** | ClientResult<double> |  |
+| **ReadDateTimeProperty(Guid projectId, string propertyId)** | ClientResult<DateTime> |  |
+| **ReadGuidProperty(Guid projectId, string propertyId)** | ClientResult<Guid> |  |
+| **ReadIntegerProperty(Guid projectId, string propertyId)** | ClientResult<int> |  |
+| **ReadNumberProperty(Guid projectId, string propertyId)** | ClientResult<double> |  |
+| **ReadProjectProperty(Guid projectId, string propertyId)** | ClientResult<string> |  |
+| **ReadTextProperty(Guid projectId, string propertyId)** | ClientResult<string> |  |
+| **ReadyToLeaveProjectStage(Guid projectId)** | ClientResult<[ReadyToLeaveProjectStageValue](#readytoleaveprojectstagevalue-enum)> |  |
 | **UpdateBooleanProperty(Guid projectId, string propertyId, bool value)** | void |  |
 | **UpdateCurrencyProperty(Guid projectId, string propertyId, double value)** | void |  |
 | **UpdateDateTimeProperty(Guid projectId, string propertyId, DateTime value)** | void |  |
@@ -8731,16 +9017,17 @@ Base class: ClientObject
 | **UpdateIdeaListItemStatus(Guid projectId, string status)** | void |  |
 | **UpdateIntegerProperty(Guid projectId, string propertyId, int value)** | void |  |
 | **UpdateNumberProperty(Guid projectId, string propertyId, double value)** | void |  |
-| **UpdateProjectStageStatus(Guid projectId, Guid stageId, string statusInformation, UpdateProjectStageStatusFieldValue stageStatusValue, bool append)** | void |  |
+| **UpdateProjectStageStatus(Guid projectId, Guid stageId, string statusInformation, [UpdateProjectStageStatusFieldValue](#updateprojectstagestatusfieldvalue-enum) stageStatusValue, bool append)** | void |  |
 | **UpdateTextProperty(Guid projectId, string propertyId, string value)** | void |  |
-# WorkflowDesigner Class
+## WorkflowDesigner Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8754,19 +9041,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **WorkflowDesigner(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# WorkflowDesignerField Class
+## WorkflowDesignerField Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8785,19 +9073,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **WorkflowDesignerField(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# WorkflowDesignerFieldCollection Class
+## WorkflowDesignerFieldCollection Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 Base class: ClientObjectCollection<[WorkflowDesignerField](#workflowdesignerfield-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8807,7 +9096,7 @@ Base class: ClientObjectCollection<[WorkflowDesignerField](#workflowdesignerfiel
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -8817,32 +9106,34 @@ Base class: ClientObjectCollection<[WorkflowDesignerField](#workflowdesignerfiel
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **WorkflowDesignerFieldCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(string objectId)** | [WorkflowDesignerField](#workflowdesignerfield-class) |  |
-# WorkflowDesignerFieldObjectPropertyNames Class
+## WorkflowDesignerFieldObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **LookupEntries** | string |  |
-# WorkflowDesignerFieldPropertyNames Class
+## WorkflowDesignerFieldPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8851,22 +9142,24 @@ Namespace: Microsoft.ProjectServer.Client
 | **IsLookupField** | string |  |
 | **IsReadOnly** | string |  |
 | **SPFieldType** | string |  |
-# WorkflowDesignerObjectPropertyNames Class
+## WorkflowDesignerObjectPropertyNames Class
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Fields** | string |  |
-# WorkFormat Enum
+## WorkFormat Enum
 
 Namespace: Microsoft.ProjectServer.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|

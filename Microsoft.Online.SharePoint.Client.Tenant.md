@@ -1,156 +1,159 @@
-# Microsoft.Online.SharePoint.Client.Tenant.dll v.16.1.0.0 API documentation
+# Microsoft.Online.SharePoint.Client.Tenant v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [ScriptTypeFactory Class](#scripttypefactory-class) | [SPContainerSortProperties Enum](#spcontainersortproperties-enum) | [SyntexPowerAppsEnvironmentsContext Class](#syntexpowerappsenvironmentscontext-class) |
-| [ConnectionStatus Enum](#connectionstatus-enum) | [SPContainerTypeBillingClassification Enum](#spcontainertypebillingclassification-enum) | [SyntexPremiumFeatureSettings Class](#syntexpremiumfeaturesettings-class) |
-| [CredentialsType Enum](#credentialstype-enum) | [SPContainerTypeBillingProperties Class](#spcontainertypebillingproperties-class) | [SyntexSiteSpecificFeatureStatus Enum](#syntexsitespecificfeaturestatus-enum) |
-| [DeviceActionId Enum](#deviceactionid-enum) | [SPContainerTypeConfigurationProperties Class](#spcontainertypeconfigurationproperties-class) | [TeamsChannelTypeValue Enum](#teamschanneltypevalue-enum) |
-| [DeviceStatus Enum](#devicestatus-enum) | [SPContainerTypeProperties Class](#spcontainertypeproperties-class) | [TemplateEnum Enum](#templateenum-enum) |
-| [EPerfBottleneck Enum](#eperfbottleneck-enum) | [SPContainerTypeStatus Class](#spcontainertypestatus-class) | [Tenant Class](#tenant-class) |
-| [MigrationTaskStatus Enum](#migrationtaskstatus-enum) | [SPContainerTypeTenantType Enum](#spcontainertypetenanttype-enum) | [TenantBrowseUserInfoPolicyValue Enum](#tenantbrowseuserinfopolicyvalue-enum) |
-| [ScheduleType Enum](#scheduletype-enum) | [SPDataGovernanceClientException Class](#spdatagovernanceclientexception-class) | [TenantFontPackage Class](#tenantfontpackage-class) |
-| [SourceType Enum](#sourcetype-enum) | [SPDataGovernanceInsightCreateParameters Class](#spdatagovernanceinsightcreateparameters-class) | [TenantFontPackageCreationParameters Class](#tenantfontpackagecreationparameters-class) |
-| [StorageActionId Enum](#storageactionid-enum) | [SPDataGovernanceInsightExportedReport Class](#spdatagovernanceinsightexportedreport-class) | [TenantFontPackagePropertyNames Class](#tenantfontpackagepropertynames-class) |
-| [TaskActionId Enum](#taskactionid-enum) | [SPDataGovernanceInsightMetadata Class](#spdatagovernanceinsightmetadata-class) | [TenantListDesign Class](#tenantlistdesign-class) |
-| [TaskErrorCode Enum](#taskerrorcode-enum) | [SPDataGovernanceInsightQueryParameters Class](#spdatagovernanceinsightqueryparameters-class) | [TenantListDesignColor Enum](#tenantlistdesigncolor-enum) |
-| [TaskFailure Enum](#taskfailure-enum) | [SPDataGovernanceInsightResponse Class](#spdatagovernanceinsightresponse-class) | [TenantListDesignCreationInfo Class](#tenantlistdesigncreationinfo-class) |
-| [TaskManagementStatus Enum](#taskmanagementstatus-enum) | [SPDataGovernanceInsightRestApiClient Class](#spdatagovernanceinsightrestapiclient-class) | [TenantListDesignIcon Enum](#tenantlistdesignicon-enum) |
-| [LogExport Class](#logexport-class) | [SPDataGovernanceOptInParameters Class](#spdatagovernanceoptinparameters-class) | [TenantListDesignPropertyNames Class](#tenantlistdesignpropertynames-class) |
-| [LogFileInfo Class](#logfileinfo-class) | [SPDataGovernanceRestApiClientBase Class](#spdatagovernancerestapiclientbase-class) | [TenantLog Class](#tenantlog-class) |
-| [LogFileInfoPropertyNames Class](#logfileinfopropertynames-class) | [SPDataGovernanceSARRestApiClient Class](#spdatagovernancesarrestapiclient-class) | [TenantLogEntry Class](#tenantlogentry-class) |
-| [DDIAdapter Class](#ddiadapter-class) | [SPDataGovernanceSARStartSiteReviewResponse Class](#spdatagovernancesarstartsitereviewresponse-class) | [TenantLogEntryPropertyNames Class](#tenantlogentrypropertynames-class) |
-| [AppErrorEntry Class](#apperrorentry-class) | [SPDataGovernanceSiteReviewsResponse Class](#spdatagovernancesitereviewsresponse-class) | [TenantLogPropertyNames Class](#tenantlogpropertynames-class) |
-| [AppErrorEntryPropertyNames Class](#apperrorentrypropertynames-class) | [SPDeletedContainerProperties Class](#spdeletedcontainerproperties-class) | [TenantObjectPropertyNames Class](#tenantobjectpropertynames-class) |
-| [AppErrorType Enum](#apperrortype-enum) | [SPDeletedContainerTypeProperties Class](#spdeletedcontainertypeproperties-class) | [TenantOutOfBoxSiteTemplateSettings Class](#tenantoutofboxsitetemplatesettings-class) |
-| [AppInfo Class](#appinfo-class) | [SPOAppBillingProperties Class](#spoappbillingproperties-class) | [TenantPropertyNames Class](#tenantpropertynames-class) |
-| [AppInfoPropertyNames Class](#appinfopropertynames-class) | [SPOContainerQueryParams Class](#spocontainerqueryparams-class) | [TenantSiteDesign Class](#tenantsitedesign-class) |
-| [AppSource Enum](#appsource-enum) | [SPOContentSecurityPolicyConfiguration Class](#spocontentsecuritypolicyconfiguration-class) | [TenantSiteDesignCreationInfo Class](#tenantsitedesigncreationinfo-class) |
-| [AppViewsPolicy Enum](#appviewspolicy-enum) | [SPOContentSecurityPolicyEntry Class](#spocontentsecuritypolicyentry-class) | [TenantSiteDesignPrincipal Class](#tenantsitedesignprincipal-class) |
-| [AzureSubscriptionState Enum](#azuresubscriptionstate-enum) | [SPOCopilotAgentInsightsCopilotAgentsOnSitesDetails Class](#spocopilotagentinsightscopilotagentsonsitesdetails-class) | [TenantSiteDesignPrincipalPropertyNames Class](#tenantsitedesignprincipalpropertynames-class) |
-| [columnsInfo Class](#columnsinfo-class) | [SPOCopilotAgentInsightsReportMetadata Class](#spocopilotagentinsightsreportmetadata-class) | [TenantSiteDesignPrincipalRights Enum](#tenantsitedesignprincipalrights-enum) |
-| [CompanyWideSharingLinksPolicy Enum](#companywidesharinglinkspolicy-enum) | [SPOCopilotAgentInsightsRestApiClient Class](#spocopilotagentinsightsrestapiclient-class) | [TenantSiteDesignPropertyNames Class](#tenantsitedesignpropertynames-class) |
-| [CreatePolicyRequest Class](#createpolicyrequest-class) | [SPOCopilotAgentInsightsSiteDistribution Class](#spocopilotagentinsightssitedistribution-class) | [TenantSiteDesignRun Class](#tenantsitedesignrun-class) |
-| [CustomCdnSiteCollectionAppInfo Class](#customcdnsitecollectionappinfo-class) | [SPOCopilotAgentInsightsTopSitesDetails Class](#spocopilotagentinsightstopsitesdetails-class) | [TenantSiteDesignRunPropertyNames Class](#tenantsitedesignrunpropertynames-class) |
-| [CustomCdnSiteCollectionAppInfoPropertyNames Class](#customcdnsitecollectionappinfopropertynames-class) | [SPOCopilotAgentInsightType Enum](#spocopilotagentinsighttype-enum) | [TenantSiteDesignTask Class](#tenantsitedesigntask-class) |
-| [CustomCdnTenantAppInfo Class](#customcdntenantappinfo-class) | [SPOCopilotPromoUsage Class](#spocopilotpromousage-class) | [TenantSiteDesignTaskPropertyNames Class](#tenantsitedesigntaskpropertynames-class) |
-| [CustomCdnTenantAppInfoPropertyNames Class](#customcdntenantappinfopropertynames-class) | [SPODeletedSitePropertiesEnumerable Class](#spodeletedsitepropertiesenumerable-class) | [TenantSiteScript Class](#tenantsitescript-class) |
-| [DataCollectionStatus Enum](#datacollectionstatus-enum) | [SPODeletedSitePropertiesEnumerablePropertyNames Class](#spodeletedsitepropertiesenumerablepropertynames-class) | [TenantSiteScriptActionOutcome Enum](#tenantsitescriptactionoutcome-enum) |
-| [DeletedSiteProperties Class](#deletedsiteproperties-class) | [SPOFileArchivePolicyInfo Class](#spofilearchivepolicyinfo-class) | [TenantSiteScriptActionResult Class](#tenantsitescriptactionresult-class) |
-| [DeletedSitePropertiesPropertyNames Class](#deletedsitepropertiespropertynames-class) | [SPOFileArchivePolicyReportInfo Class](#spofilearchivepolicyreportinfo-class) | [TenantSiteScriptActionResultPropertyNames Class](#tenantsitescriptactionresultpropertynames-class) |
-| [DenyAddAndCustomizePagesStatus Enum](#denyaddandcustomizepagesstatus-enum) | [SPOFileArchivePolicySiteInfo Class](#spofilearchivepolicysiteinfo-class) | [TenantSiteScriptActionStatus Class](#tenantsitescriptactionstatus-class) |
-| [DetailedEEEURecipientsType Enum](#detailedeeeurecipientstype-enum) | [SPOFileArchivePolicyState Enum](#spofilearchivepolicystate-enum) | [TenantSiteScriptActionStatusPropertyNames Class](#tenantsitescriptactionstatuspropertynames-class) |
-| [EEEUType Enum](#eeeutype-enum) | [SPOFileArchivePolicyType Enum](#spofilearchivepolicytype-enum) | [TenantSiteScriptCreationInfo Class](#tenantsitescriptcreationinfo-class) |
-| [ErrorFacet Class](#errorfacet-class) | [SPOFileVersionBatchDeleteJobProgress Class](#spofileversionbatchdeletejobprogress-class) | [TenantSiteScriptPropertyNames Class](#tenantsitescriptpropertynames-class) |
-| [EsignatureThirdPartyProvidersInfo Class](#esignaturethirdpartyprovidersinfo-class) | [SPOFileVersionExpirationReportJobProgress Class](#spofileversionexpirationreportjobprogress-class) | [TenantSiteScriptSerializationInfo Class](#tenantsitescriptserializationinfo-class) |
-| [FeatureEnabledInContentCenter Enum](#featureenabledincontentcenter-enum) | [SPOFileVersionFileTypePolicySettings Class](#spofileversionfiletypepolicysettings-class) | [TenantSiteScriptSerializationResult Class](#tenantsitescriptserializationresult-class) |
-| [FileSensitivityLabelInfo Class](#filesensitivitylabelinfo-class) | [SPOFileVersionPolicySettings Class](#spofileversionpolicysettings-class) | [TenantTemplateDesignType Enum](#tenanttemplatedesigntype-enum) |
-| [FileSensitivityLabelInfoPropertyNames Class](#filesensitivitylabelinfopropertynames-class) | [SPOHubSiteUserRights Enum](#spohubsiteuserrights-enum) | [UpdateGroupSitePropertiesParameters Class](#updategroupsitepropertiesparameters-class) |
-| [FlowsPolicy Enum](#flowspolicy-enum) | [SPOInsightsReportMetadata Class](#spoinsightsreportmetadata-class) | [UserInfo Class](#userinfo-class) |
-| [GroupInfo Class](#groupinfo-class) | [SPOListParameters Class](#spolistparameters-class) | [UserMigrationProperties Class](#usermigrationproperties-class) |
-| [HubSitePermission Class](#hubsitepermission-class) | [SPOM365AgentInsightsM365AgentsOnSitesDetails Class](#spom365agentinsightsm365agentsonsitesdetails-class) | [UserMigrationPropertiesEnumerable Class](#usermigrationpropertiesenumerable-class) |
-| [HubSiteProperties Class](#hubsiteproperties-class) | [SPOM365AgentInsightsReportMetadata Class](#spom365agentinsightsreportmetadata-class) | [UserMigrationPropertiesEnumerableFilter Class](#usermigrationpropertiesenumerablefilter-class) |
-| [HubSitePropertiesPropertyNames Class](#hubsitepropertiespropertynames-class) | [SPOM365AgentInsightsRestApiClient Class](#spom365agentinsightsrestapiclient-class) | [UserMigrationPropertiesEnumerablePropertyNames Class](#usermigrationpropertiesenumerablepropertynames-class) |
-| [ISPOPortalLaunchValidator Class](#ispoportallaunchvalidator-class) | [SPOM365AgentInsightsSiteDistributionDetails Class](#spom365agentinsightssitedistributiondetails-class) | [UserMigrationPropertiesPropertyNames Class](#usermigrationpropertiespropertynames-class) |
-| [KnowledgeAgentFeatureScopeValue Enum](#knowledgeagentfeaturescopevalue-enum) | [SPOM365AgentInsightsTop20AgentsDetails Class](#spom365agentinsightstop20agentsdetails-class) | [WorkloadEnum Enum](#workloadenum-enum) |
-| [MonthlyUsage Class](#monthlyusage-class) | [SPOM365AgentInsightType Enum](#spom365agentinsighttype-enum) | [SPO3rdPartyAADPermissionGrant Class](#spo3rdpartyaadpermissiongrant-class) |
-| [NullableBoolean Enum](#nullableboolean-enum) | [SPOMalwareFile Class](#spomalwarefile-class) | [SPO3rdPartyAADPermissionGrantManager Class](#spo3rdpartyaadpermissiongrantmanager-class) |
-| [ObjectCharacterRecognitionMode Enum](#objectcharacterrecognitionmode-enum) | [SPOMalwareFileObjectPropertyNames Class](#spomalwarefileobjectpropertynames-class) | [SPO3rdPartyAADPermissionGrantPropertyNames Class](#spo3rdpartyaadpermissiongrantpropertynames-class) |
-| [OdbMigrationStatus Enum](#odbmigrationstatus-enum) | [SPOMalwareFilePropertyNames Class](#spomalwarefilepropertynames-class) | [SPOWebAppServicePrincipal Class](#spowebappserviceprincipal-class) |
-| [OptInReportEntityEnum Enum](#optinreportentityenum-enum) | [SpoOperation Class](#spooperation-class) | [SPOWebAppServicePrincipalObjectPropertyNames Class](#spowebappserviceprincipalobjectpropertynames-class) |
-| [OptInReportEntityType Enum](#optinreportentitytype-enum) | [SpoOperationPropertyNames Class](#spooperationpropertynames-class) | [SPOWebAppServicePrincipalPermissionGrant Class](#spowebappserviceprincipalpermissiongrant-class) |
-| [PersonalSiteFilter Enum](#personalsitefilter-enum) | [SPOPortalLaunchValidationResult Class](#spoportallaunchvalidationresult-class) | [SPOWebAppServicePrincipalPermissionGrantCollection Class](#spowebappserviceprincipalpermissiongrantcollection-class) |
-| [PowerAppsEnvironment Class](#powerappsenvironment-class) | [SPOPortalLaunchValidationResultPropertyNames Class](#spoportallaunchvalidationresultpropertynames-class) | [SPOWebAppServicePrincipalPermissionGrantPropertyNames Class](#spowebappserviceprincipalpermissiongrantpropertynames-class) |
-| [PowerAppsEnvironmentContext Class](#powerappsenvironmentcontext-class) | [SPOPortalLaunchValidationResultTypes Enum](#spoportallaunchvalidationresulttypes-enum) | [SPOWebAppServicePrincipalPermissionRequest Class](#spowebappserviceprincipalpermissionrequest-class) |
-| [PrivacyEnum Enum](#privacyenum-enum) | [SPOPortalLaunchValidator Class](#spoportallaunchvalidator-class) | [SPOWebAppServicePrincipalPermissionRequestCollection Class](#spowebappserviceprincipalpermissionrequestcollection-class) |
-| [PWAEnabledStatus Enum](#pwaenabledstatus-enum) | [SPORestrictedContentDiscoverabilityClient Class](#sporestrictedcontentdiscoverabilityclient-class) | [SPOWebAppServicePrincipalPermissionRequestPropertyNames Class](#spowebappserviceprincipalpermissionrequestpropertynames-class) |
-| [RecentAdminActionReportPayload Class](#recentadminactionreportpayload-class) | [SPORestrictedContentDiscoverabilitySiteDetails Class](#sporestrictedcontentdiscoverabilitysitedetails-class) | [SPOWebAppServicePrincipalPropertyNames Class](#spowebappserviceprincipalpropertynames-class) |
-| [ReportEntityEnum Enum](#reportentityenum-enum) | [SPORestrictedSiteCreationConfiguration Class](#sporestrictedsitecreationconfiguration-class) | [BlockDownloadLinksFileTypes Enum](#blockdownloadlinksfiletypes-enum) |
-| [ReportEntityType Enum](#reportentitytype-enum) | [SPORestrictedSiteCreationConfigurationForApps Class](#sporestrictedsitecreationconfigurationforapps-class) | [ExternalUser Class](#externaluser-class) |
-| [ReportStatus Enum](#reportstatus-enum) | [SPORestrictedSiteCreationConfigurationForAppsPropertyNames Class](#sporestrictedsitecreationconfigurationforappspropertynames-class) | [ExternalUserCollection Class](#externalusercollection-class) |
-| [ReportTypeEnum Enum](#reporttypeenum-enum) | [SPORestrictedSiteCreationConfigurationPropertyNames Class](#sporestrictedsitecreationconfigurationpropertynames-class) | [ExternalUserPropertyNames Class](#externaluserpropertynames-class) |
-| [RestrictedSearchMode Enum](#restrictedsearchmode-enum) | [SPOServicePrioritizationAppRegistration Class](#sposerviceprioritizationappregistration-class) | [GetExternalUsersResults Class](#getexternalusersresults-class) |
-| [RestrictedToRegion Enum](#restrictedtoregion-enum) | [SPOServicePrioritizationAppRegistrations Class](#sposerviceprioritizationappregistrations-class) | [GetExternalUsersResultsObjectPropertyNames Class](#getexternalusersresultsobjectpropertynames-class) |
-| [SandboxedCodeActivationCapabilities Enum](#sandboxedcodeactivationcapabilities-enum) | [SPOServicePrioritizationBillingPayload Class](#sposerviceprioritizationbillingpayload-class) | [GetExternalUsersResultsPropertyNames Class](#getexternalusersresultspropertynames-class) |
-| [SecondaryAdministratorsFieldsData Class](#secondaryadministratorsfieldsdata-class) | [SPOServicePrioritizationPolicyFromTenantStore Class](#sposerviceprioritizationpolicyfromtenantstore-class) | [GroupCreationParams Class](#groupcreationparams-class) |
-| [SecondaryAdministratorsInfo Class](#secondaryadministratorsinfo-class) | [SpoSiteLockState Enum](#spositelockstate-enum) | [GroupCreationParamsPropertyNames Class](#groupcreationparamspropertynames-class) |
-| [SelectedSitesListOperations Enum](#selectedsiteslistoperations-enum) | [SPOSitePropertiesEnumerable Class](#spositepropertiesenumerable-class) | [ImageTaggingChoice Enum](#imagetaggingchoice-enum) |
-| [SettingDataProperty Class](#settingdataproperty-class) | [SPOSitePropertiesEnumerableFilter Class](#spositepropertiesenumerablefilter-class) | [ImportProfilePropertiesJobError Enum](#importprofilepropertiesjoberror-enum) |
-| [SharePointEmbeddedClientLogProperties Class](#sharepointembeddedclientlogproperties-class) | [SPOSitePropertiesEnumerablePropertyNames Class](#spositepropertiesenumerablepropertynames-class) | [ImportProfilePropertiesJobInfo Class](#importprofilepropertiesjobinfo-class) |
-| [SharePointEmbeddedClientLogType Enum](#sharepointembeddedclientlogtype-enum) | [SPOTenantCdnPolicy Class](#spotenantcdnpolicy-class) | [ImportProfilePropertiesJobInfoPropertyNames Class](#importprofilepropertiesjobinfopropertynames-class) |
-| [SharePointEmbeddedClientOperation Enum](#sharepointembeddedclientoperation-enum) | [SPOTenantCdnPolicyPropertyNames Class](#spotenantcdnpolicypropertynames-class) | [ImportProfilePropertiesJobState Enum](#importprofilepropertiesjobstate-enum) |
-| [SharePointEmbeddedClientOperationStatus Enum](#sharepointembeddedclientoperationstatus-enum) | [SPOTenantCdnPolicyType Enum](#spotenantcdnpolicytype-enum) | [ImportProfilePropertiesJobStatusCollection Class](#importprofilepropertiesjobstatuscollection-class) |
-| [SharePointTenantSettingCategory Enum](#sharepointtenantsettingcategory-enum) | [SPOTenantCdnType Enum](#spotenantcdntype-enum) | [ImportProfilePropertiesUserIdType Enum](#importprofilepropertiesuseridtype-enum) |
-| [SharingType Enum](#sharingtype-enum) | [SPOTenantGroupIdentityMapping Class](#spotenantgroupidentitymapping-class) | [MediaTranscriptionAutomaticFeaturesPolicyType Enum](#mediatranscriptionautomaticfeaturespolicytype-enum) |
-| [SharingTypeLegacy Enum](#sharingtypelegacy-enum) | [SPOTenantGroupIdentityMappingPropertyNames Class](#spotenantgroupidentitymappingpropertynames-class) | [MediaTranscriptionPolicyType Enum](#mediatranscriptionpolicytype-enum) |
-| [SiteAccessReportEntityEnum Enum](#siteaccessreportentityenum-enum) | [SPOTenantInstance Class](#spotenantinstance-class) | [Office365Tenant Class](#office365tenant-class) |
-| [SiteAdministratorsFieldsData Class](#siteadministratorsfieldsdata-class) | [SPOTenantInstancePropertyNames Class](#spotenantinstancepropertynames-class) | [Office365TenantPropertyNames Class](#office365tenantpropertynames-class) |
-| [SiteAdministratorsInfo Class](#siteadministratorsinfo-class) | [SPOTenantOdbFeature Class](#spotenantodbfeature-class) | [RemoveExternalUsersResults Class](#removeexternalusersresults-class) |
-| [SiteCreationProperties Class](#sitecreationproperties-class) | [SPOTenantOdbFeaturePropertyNames Class](#spotenantodbfeaturepropertynames-class) | [RemoveExternalUsersResultsPropertyNames Class](#removeexternalusersresultspropertynames-class) |
-| [SiteInfoForSitePicker Class](#siteinfoforsitepicker-class) | [SPOTenantSiteUserInvitation Class](#spotenantsiteuserinvitation-class) | [SensitiveByDefaultState Enum](#sensitivebydefaultstate-enum) |
-| [SiteProperties Class](#siteproperties-class) | [SPOTenantSiteUserInvitationPropertyNames Class](#spotenantsiteuserinvitationpropertynames-class) | [SharingCapabilities Enum](#sharingcapabilities-enum) |
-| [SitePropertiesPropertyNames Class](#sitepropertiespropertynames-class) | [SPOTenantUserIdentityMapping Class](#spotenantuseridentitymapping-class) | [SharingDomainRestrictionModes Enum](#sharingdomainrestrictionmodes-enum) |
-| [SiteRenameStatesInTenantRename Enum](#siterenamestatesintenantrename-enum) | [SPOTenantUserIdentityMappingPropertyNames Class](#spotenantuseridentitymappingpropertynames-class) | [SharingLinkType Enum](#sharinglinktype-enum) |
-| [SiteReviewStatus Enum](#sitereviewstatus-enum) | [SPOTenantVersionPolicyImpact Class](#spotenantversionpolicyimpact-class) | [SharingPermissionType Enum](#sharingpermissiontype-enum) |
-| [SiteUserGroupInfo Class](#siteusergroupinfo-class) | [SPOTenantWebTemplate Class](#spotenantwebtemplate-class) | [SharingRole Enum](#sharingrole-enum) |
-| [SiteUserGroupsData Class](#siteusergroupsdata-class) | [SPOTenantWebTemplateCollection Class](#spotenantwebtemplatecollection-class) | [SortOrder Enum](#sortorder-enum) |
-| [SiteUserInfoVisibilityPolicyValue Enum](#siteuserinfovisibilitypolicyvalue-enum) | [SPOWebAppServicePrincipalPublic Class](#spowebappserviceprincipalpublic-class) | [SpecialCharactersState Enum](#specialcharactersstate-enum) |
-| [SPAuditDataCollectionResponse Class](#spauditdatacollectionresponse-class) | [SPSitePage Class](#spsitepage-class) | [SPOAuthenticationContextPolicyAccessType Enum](#spoauthenticationcontextpolicyaccesstype-enum) |
-| [SPContainerApplicationProperties Class](#spcontainerapplicationproperties-class) | [SPSitePageCopyJobProgress Class](#spsitepagecopyjobprogress-class) | [SPOConditionalAccessPolicyType Enum](#spoconditionalaccesspolicytype-enum) |
-| [SPContainerArchiveStatusFilterProperties Enum](#spcontainerarchivestatusfilterproperties-enum) | [SPSyntexApplicationProperties Class](#spsyntexapplicationproperties-class) | [SPOLimitedAccessFileType Enum](#spolimitedaccessfiletype-enum) |
-| [SPContainerCollection Class](#spcontainercollection-class) | [SPSyntexManagementUtilities Class](#spsyntexmanagementutilities-class) | [SPOTlsTokenBindingPolicyValue Enum](#spotlstokenbindingpolicyvalue-enum) |
-| [SPContainerCreationDateFilterBeforeDays Enum](#spcontainercreationdatefilterbeforedays-enum) | [SPSyntexOCRBackfillTrigger Class](#spsyntexocrbackfilltrigger-class) | [SPOUserSessionRevocationResult Class](#spousersessionrevocationresult-class) |
-| [SPContainerFilterOrder Class](#spcontainerfilterorder-class) | [SyntexBillingContext Class](#syntexbillingcontext-class) | [SPOUserSessionRevocationResultPropertyNames Class](#spousersessionrevocationresultpropertynames-class) |
-| [SPContainerFilterProperties Enum](#spcontainerfilterproperties-enum) | [SyntexCheckManagementAllowedResponse Class](#syntexcheckmanagementallowedresponse-class) | [SPOUserSessionRevocationState Enum](#spousersessionrevocationstate-enum) |
-| [SPContainerOwnersFilterOwnerByCount Enum](#spcontainerownersfilterownerbycount-enum) | [SyntexConsumptionBillingActivationStatus Enum](#syntexconsumptionbillingactivationstatus-enum) | [StreamLaunchConfigValues Enum](#streamlaunchconfigvalues-enum) |
-| [SPContainerOwnershipTypeFilterProperties Enum](#spcontainerownershiptypefilterproperties-enum) | [SyntexConsumptionBillingEnabledFeatures Enum](#syntexconsumptionbillingenabledfeatures-enum) | [ThemeProperties Class](#themeproperties-class) |
-| [SPContainerProperties Class](#spcontainerproperties-class) | [SyntexFeatureScopeSettingsValues Class](#syntexfeaturescopesettingsvalues-class) | [ThemePropertiesPropertyNames Class](#themepropertiespropertynames-class) |
-| [SPContainerSearchParameters Class](#spcontainersearchparameters-class) | [SyntexFeatureScopeValue Enum](#syntexfeaturescopevalue-enum) | [Workflows2013State Enum](#workflows2013state-enum) |
-| [SPContainerSortOrder Class](#spcontainersortorder-class) | [SyntexGetModifiedListResponse Class](#syntexgetmodifiedlistresponse-class) |   |
-# ScriptTypeFactory Class
+| [ScriptTypeFactory Class](#scripttypefactory-class) | [ConnectionStatus Enum](#connectionstatus-enum) | [CredentialsType Enum](#credentialstype-enum) |
+| [DeviceActionId Enum](#deviceactionid-enum) | [DeviceStatus Enum](#devicestatus-enum) | [EPerfBottleneck Enum](#eperfbottleneck-enum) |
+| [MigrationTaskStatus Enum](#migrationtaskstatus-enum) | [ScheduleType Enum](#scheduletype-enum) | [SourceType Enum](#sourcetype-enum) |
+| [StorageActionId Enum](#storageactionid-enum) | [TaskActionId Enum](#taskactionid-enum) | [TaskErrorCode Enum](#taskerrorcode-enum) |
+| [TaskFailure Enum](#taskfailure-enum) | [TaskManagementStatus Enum](#taskmanagementstatus-enum) | [LogExport Class](#logexport-class) |
+| [LogFileInfo Class](#logfileinfo-class) | [LogFileInfoPropertyNames Class](#logfileinfopropertynames-class) | [DDIAdapter Class](#ddiadapter-class) |
+| [AppErrorEntry Class](#apperrorentry-class) | [AppErrorEntryPropertyNames Class](#apperrorentrypropertynames-class) | [AppErrorType Enum](#apperrortype-enum) |
+| [AppInfo Class](#appinfo-class) | [AppInfoPropertyNames Class](#appinfopropertynames-class) | [AppSource Enum](#appsource-enum) |
+| [AppViewsPolicy Enum](#appviewspolicy-enum) | [AzureSubscriptionState Enum](#azuresubscriptionstate-enum) | [columnsInfo Class](#columnsinfo-class) |
+| [CompanyWideSharingLinksPolicy Enum](#companywidesharinglinkspolicy-enum) | [CreatePolicyRequest Class](#createpolicyrequest-class) | [CustomCdnSiteCollectionAppInfo Class](#customcdnsitecollectionappinfo-class) |
+| [CustomCdnSiteCollectionAppInfoPropertyNames Class](#customcdnsitecollectionappinfopropertynames-class) | [CustomCdnTenantAppInfo Class](#customcdntenantappinfo-class) | [CustomCdnTenantAppInfoPropertyNames Class](#customcdntenantappinfopropertynames-class) |
+| [DataCollectionStatus Enum](#datacollectionstatus-enum) | [DeletedSiteProperties Class](#deletedsiteproperties-class) | [DeletedSitePropertiesPropertyNames Class](#deletedsitepropertiespropertynames-class) |
+| [DenyAddAndCustomizePagesStatus Enum](#denyaddandcustomizepagesstatus-enum) | [DetailedEEEURecipientsType Enum](#detailedeeeurecipientstype-enum) | [EEEUType Enum](#eeeutype-enum) |
+| [ErrorFacet Class](#errorfacet-class) | [EsignatureThirdPartyProvidersInfo Class](#esignaturethirdpartyprovidersinfo-class) | [FeatureEnabledInContentCenter Enum](#featureenabledincontentcenter-enum) |
+| [FileSensitivityLabelInfo Class](#filesensitivitylabelinfo-class) | [FileSensitivityLabelInfoPropertyNames Class](#filesensitivitylabelinfopropertynames-class) | [FlowsPolicy Enum](#flowspolicy-enum) |
+| [GroupInfo Class](#groupinfo-class) | [HubSitePermission Class](#hubsitepermission-class) | [HubSiteProperties Class](#hubsiteproperties-class) |
+| [HubSitePropertiesPropertyNames Class](#hubsitepropertiespropertynames-class) | [ISPOPortalLaunchValidator Interface](#ispoportallaunchvalidator-interface) | [KnowledgeAgentFeatureScopeValue Enum](#knowledgeagentfeaturescopevalue-enum) |
+| [MonthlyUsage Class](#monthlyusage-class) | [NullableBoolean Enum](#nullableboolean-enum) | [ObjectCharacterRecognitionMode Enum](#objectcharacterrecognitionmode-enum) |
+| [OdbMigrationStatus Enum](#odbmigrationstatus-enum) | [OptInReportEntityEnum Enum](#optinreportentityenum-enum) | [OptInReportEntityType Enum](#optinreportentitytype-enum) |
+| [PersonalSiteFilter Enum](#personalsitefilter-enum) | [PowerAppsEnvironment Class](#powerappsenvironment-class) | [PowerAppsEnvironmentContext Class](#powerappsenvironmentcontext-class) |
+| [PrivacyEnum Enum](#privacyenum-enum) | [PWAEnabledStatus Enum](#pwaenabledstatus-enum) | [RecentAdminActionReportPayload Class](#recentadminactionreportpayload-class) |
+| [ReportEntityEnum Enum](#reportentityenum-enum) | [ReportEntityType Enum](#reportentitytype-enum) | [ReportStatus Enum](#reportstatus-enum) |
+| [ReportTypeEnum Enum](#reporttypeenum-enum) | [RestrictedSearchMode Enum](#restrictedsearchmode-enum) | [RestrictedToRegion Enum](#restrictedtoregion-enum) |
+| [SandboxedCodeActivationCapabilities Enum](#sandboxedcodeactivationcapabilities-enum) | [SecondaryAdministratorsFieldsData Class](#secondaryadministratorsfieldsdata-class) | [SecondaryAdministratorsInfo Class](#secondaryadministratorsinfo-class) |
+| [SelectedSitesListOperations Enum](#selectedsiteslistoperations-enum) | [SettingDataProperty Class](#settingdataproperty-class) | [SharePointEmbeddedClientLogProperties Class](#sharepointembeddedclientlogproperties-class) |
+| [SharePointEmbeddedClientLogType Enum](#sharepointembeddedclientlogtype-enum) | [SharePointEmbeddedClientOperation Enum](#sharepointembeddedclientoperation-enum) | [SharePointEmbeddedClientOperationStatus Enum](#sharepointembeddedclientoperationstatus-enum) |
+| [SharePointTenantSettingCategory Enum](#sharepointtenantsettingcategory-enum) | [SharingType Enum](#sharingtype-enum) | [SharingTypeLegacy Enum](#sharingtypelegacy-enum) |
+| [SiteAccessReportEntityEnum Enum](#siteaccessreportentityenum-enum) | [SiteAdministratorsFieldsData Class](#siteadministratorsfieldsdata-class) | [SiteAdministratorsInfo Class](#siteadministratorsinfo-class) |
+| [SiteCreationProperties Class](#sitecreationproperties-class) | [SiteInfoForSitePicker Class](#siteinfoforsitepicker-class) | [SiteProperties Class](#siteproperties-class) |
+| [SitePropertiesPropertyNames Class](#sitepropertiespropertynames-class) | [SiteRenameStatesInTenantRename Enum](#siterenamestatesintenantrename-enum) | [SiteReviewStatus Enum](#sitereviewstatus-enum) |
+| [SiteUserGroupInfo Class](#siteusergroupinfo-class) | [SiteUserGroupsData Class](#siteusergroupsdata-class) | [SiteUserInfoVisibilityPolicyValue Enum](#siteuserinfovisibilitypolicyvalue-enum) |
+| [SPAuditDataCollectionResponse Class](#spauditdatacollectionresponse-class) | [SPContainerApplicationProperties Class](#spcontainerapplicationproperties-class) | [SPContainerArchiveStatusFilterProperties Enum](#spcontainerarchivestatusfilterproperties-enum) |
+| [SPContainerCollection Class](#spcontainercollection-class) | [SPContainerCreationDateFilterBeforeDays Enum](#spcontainercreationdatefilterbeforedays-enum) | [SPContainerFilterOrder Class](#spcontainerfilterorder-class) |
+| [SPContainerFilterProperties Enum](#spcontainerfilterproperties-enum) | [SPContainerOwnersFilterOwnerByCount Enum](#spcontainerownersfilterownerbycount-enum) | [SPContainerOwnershipTypeFilterProperties Enum](#spcontainerownershiptypefilterproperties-enum) |
+| [SPContainerProperties Class](#spcontainerproperties-class) | [SPContainerSearchParameters Class](#spcontainersearchparameters-class) | [SPContainerSortOrder Class](#spcontainersortorder-class) |
+| [SPContainerSortProperties Enum](#spcontainersortproperties-enum) | [SPContainerTypeBillingClassification Enum](#spcontainertypebillingclassification-enum) | [SPContainerTypeBillingProperties Class](#spcontainertypebillingproperties-class) |
+| [SPContainerTypeConfigurationProperties Class](#spcontainertypeconfigurationproperties-class) | [SPContainerTypeProperties Class](#spcontainertypeproperties-class) | [SPContainerTypeStatus Class](#spcontainertypestatus-class) |
+| [SPContainerTypeTenantType Enum](#spcontainertypetenanttype-enum) | [SPDataGovernanceClientException Class](#spdatagovernanceclientexception-class) | [SPDataGovernanceInsightCreateParameters Class](#spdatagovernanceinsightcreateparameters-class) |
+| [SPDataGovernanceInsightExportedReport Class](#spdatagovernanceinsightexportedreport-class) | [SPDataGovernanceInsightMetadata Class](#spdatagovernanceinsightmetadata-class) | [SPDataGovernanceInsightQueryParameters Class](#spdatagovernanceinsightqueryparameters-class) |
+| [SPDataGovernanceInsightResponse Class](#spdatagovernanceinsightresponse-class) | [SPDataGovernanceInsightRestApiClient Class](#spdatagovernanceinsightrestapiclient-class) | [SPDataGovernanceOptInParameters Class](#spdatagovernanceoptinparameters-class) |
+| [SPDataGovernanceRestApiClientBase Class](#spdatagovernancerestapiclientbase-class) | [SPDataGovernanceSARRestApiClient Class](#spdatagovernancesarrestapiclient-class) | [SPDataGovernanceSARStartSiteReviewResponse Class](#spdatagovernancesarstartsitereviewresponse-class) |
+| [SPDataGovernanceSiteReviewsResponse Class](#spdatagovernancesitereviewsresponse-class) | [SPDeletedContainerProperties Class](#spdeletedcontainerproperties-class) | [SPDeletedContainerTypeProperties Class](#spdeletedcontainertypeproperties-class) |
+| [SPOAppBillingProperties Class](#spoappbillingproperties-class) | [SPOContainerQueryParams Class](#spocontainerqueryparams-class) | [SPOContentSecurityPolicyConfiguration Class](#spocontentsecuritypolicyconfiguration-class) |
+| [SPOContentSecurityPolicyEntry Class](#spocontentsecuritypolicyentry-class) | [SPOCopilotAgentInsightsCopilotAgentsOnSitesDetails Class](#spocopilotagentinsightscopilotagentsonsitesdetails-class) | [SPOCopilotAgentInsightsReportMetadata Class](#spocopilotagentinsightsreportmetadata-class) |
+| [SPOCopilotAgentInsightsRestApiClient Class](#spocopilotagentinsightsrestapiclient-class) | [SPOCopilotAgentInsightsSiteDistribution Class](#spocopilotagentinsightssitedistribution-class) | [SPOCopilotAgentInsightsTopSitesDetails Class](#spocopilotagentinsightstopsitesdetails-class) |
+| [SPOCopilotAgentInsightType Enum](#spocopilotagentinsighttype-enum) | [SPOCopilotPromoUsage Class](#spocopilotpromousage-class) | [SPODeletedSitePropertiesEnumerable Class](#spodeletedsitepropertiesenumerable-class) |
+| [SPODeletedSitePropertiesEnumerablePropertyNames Class](#spodeletedsitepropertiesenumerablepropertynames-class) | [SPOFileArchivePolicyInfo Class](#spofilearchivepolicyinfo-class) | [SPOFileArchivePolicyReportInfo Class](#spofilearchivepolicyreportinfo-class) |
+| [SPOFileArchivePolicySiteInfo Class](#spofilearchivepolicysiteinfo-class) | [SPOFileArchivePolicyState Enum](#spofilearchivepolicystate-enum) | [SPOFileArchivePolicyType Enum](#spofilearchivepolicytype-enum) |
+| [SPOFileVersionBatchDeleteJobProgress Class](#spofileversionbatchdeletejobprogress-class) | [SPOFileVersionExpirationReportJobProgress Class](#spofileversionexpirationreportjobprogress-class) | [SPOFileVersionFileTypePolicySettings Class](#spofileversionfiletypepolicysettings-class) |
+| [SPOFileVersionPolicySettings Class](#spofileversionpolicysettings-class) | [SPOHubSiteUserRights Enum](#spohubsiteuserrights-enum) | [SPOInsightsReportMetadata Class](#spoinsightsreportmetadata-class) |
+| [SPOListParameters Class](#spolistparameters-class) | [SPOM365AgentInsightsM365AgentsOnSitesDetails Class](#spom365agentinsightsm365agentsonsitesdetails-class) | [SPOM365AgentInsightsReportMetadata Class](#spom365agentinsightsreportmetadata-class) |
+| [SPOM365AgentInsightsRestApiClient Class](#spom365agentinsightsrestapiclient-class) | [SPOM365AgentInsightsSiteDistributionDetails Class](#spom365agentinsightssitedistributiondetails-class) | [SPOM365AgentInsightsTop20AgentsDetails Class](#spom365agentinsightstop20agentsdetails-class) |
+| [SPOM365AgentInsightType Enum](#spom365agentinsighttype-enum) | [SPOMalwareFile Class](#spomalwarefile-class) | [SPOMalwareFileObjectPropertyNames Class](#spomalwarefileobjectpropertynames-class) |
+| [SPOMalwareFilePropertyNames Class](#spomalwarefilepropertynames-class) | [SpoOperation Class](#spooperation-class) | [SpoOperationPropertyNames Class](#spooperationpropertynames-class) |
+| [SPOPortalLaunchValidationResult Class](#spoportallaunchvalidationresult-class) | [SPOPortalLaunchValidationResultPropertyNames Class](#spoportallaunchvalidationresultpropertynames-class) | [SPOPortalLaunchValidationResultTypes Enum](#spoportallaunchvalidationresulttypes-enum) |
+| [SPOPortalLaunchValidator Class](#spoportallaunchvalidator-class) | [SPORestrictedContentDiscoverabilityClient Class](#sporestrictedcontentdiscoverabilityclient-class) | [SPORestrictedContentDiscoverabilitySiteDetails Class](#sporestrictedcontentdiscoverabilitysitedetails-class) |
+| [SPORestrictedSiteCreationConfiguration Class](#sporestrictedsitecreationconfiguration-class) | [SPORestrictedSiteCreationConfigurationForApps Class](#sporestrictedsitecreationconfigurationforapps-class) | [SPORestrictedSiteCreationConfigurationForAppsPropertyNames Class](#sporestrictedsitecreationconfigurationforappspropertynames-class) |
+| [SPORestrictedSiteCreationConfigurationPropertyNames Class](#sporestrictedsitecreationconfigurationpropertynames-class) | [SPOServicePrioritizationAppRegistration Class](#sposerviceprioritizationappregistration-class) | [SPOServicePrioritizationAppRegistrations Class](#sposerviceprioritizationappregistrations-class) |
+| [SPOServicePrioritizationBillingPayload Class](#sposerviceprioritizationbillingpayload-class) | [SPOServicePrioritizationPolicyFromTenantStore Class](#sposerviceprioritizationpolicyfromtenantstore-class) | [SpoSiteLockState Enum](#spositelockstate-enum) |
+| [SPOSitePropertiesEnumerable Class](#spositepropertiesenumerable-class) | [SPOSitePropertiesEnumerableFilter Class](#spositepropertiesenumerablefilter-class) | [SPOSitePropertiesEnumerablePropertyNames Class](#spositepropertiesenumerablepropertynames-class) |
+| [SPOTenantCdnPolicy Class](#spotenantcdnpolicy-class) | [SPOTenantCdnPolicyPropertyNames Class](#spotenantcdnpolicypropertynames-class) | [SPOTenantCdnPolicyType Enum](#spotenantcdnpolicytype-enum) |
+| [SPOTenantCdnType Enum](#spotenantcdntype-enum) | [SPOTenantGroupIdentityMapping Class](#spotenantgroupidentitymapping-class) | [SPOTenantGroupIdentityMappingPropertyNames Class](#spotenantgroupidentitymappingpropertynames-class) |
+| [SPOTenantInstance Class](#spotenantinstance-class) | [SPOTenantInstancePropertyNames Class](#spotenantinstancepropertynames-class) | [SPOTenantOdbFeature Class](#spotenantodbfeature-class) |
+| [SPOTenantOdbFeaturePropertyNames Class](#spotenantodbfeaturepropertynames-class) | [SPOTenantSiteUserInvitation Class](#spotenantsiteuserinvitation-class) | [SPOTenantSiteUserInvitationPropertyNames Class](#spotenantsiteuserinvitationpropertynames-class) |
+| [SPOTenantUserIdentityMapping Class](#spotenantuseridentitymapping-class) | [SPOTenantUserIdentityMappingPropertyNames Class](#spotenantuseridentitymappingpropertynames-class) | [SPOTenantVersionPolicyImpact Class](#spotenantversionpolicyimpact-class) |
+| [SPOTenantWebTemplate Class](#spotenantwebtemplate-class) | [SPOTenantWebTemplateCollection Class](#spotenantwebtemplatecollection-class) | [SPOWebAppServicePrincipalPublic Class](#spowebappserviceprincipalpublic-class) |
+| [SPSitePage Class](#spsitepage-class) | [SPSitePageCopyJobProgress Class](#spsitepagecopyjobprogress-class) | [SPSyntexApplicationProperties Class](#spsyntexapplicationproperties-class) |
+| [SPSyntexManagementUtilities Class](#spsyntexmanagementutilities-class) | [SPSyntexOCRBackfillTrigger Class](#spsyntexocrbackfilltrigger-class) | [SyntexBillingContext Class](#syntexbillingcontext-class) |
+| [SyntexCheckManagementAllowedResponse Class](#syntexcheckmanagementallowedresponse-class) | [SyntexConsumptionBillingActivationStatus Enum](#syntexconsumptionbillingactivationstatus-enum) | [SyntexConsumptionBillingEnabledFeatures Enum](#syntexconsumptionbillingenabledfeatures-enum) |
+| [SyntexFeatureScopeSettingsValues Class](#syntexfeaturescopesettingsvalues-class) | [SyntexFeatureScopeValue Enum](#syntexfeaturescopevalue-enum) | [SyntexGetModifiedListResponse Class](#syntexgetmodifiedlistresponse-class) |
+| [SyntexPowerAppsEnvironmentsContext Class](#syntexpowerappsenvironmentscontext-class) | [SyntexPremiumFeatureSettings Class](#syntexpremiumfeaturesettings-class) | [SyntexSiteSpecificFeatureStatus Enum](#syntexsitespecificfeaturestatus-enum) |
+| [TeamsChannelTypeValue Enum](#teamschanneltypevalue-enum) | [TemplateEnum Enum](#templateenum-enum) | [Tenant Class](#tenant-class) |
+| [TenantBrowseUserInfoPolicyValue Enum](#tenantbrowseuserinfopolicyvalue-enum) | [TenantFontPackage Class](#tenantfontpackage-class) | [TenantFontPackageCreationParameters Class](#tenantfontpackagecreationparameters-class) |
+| [TenantFontPackagePropertyNames Class](#tenantfontpackagepropertynames-class) | [TenantListDesign Class](#tenantlistdesign-class) | [TenantListDesignColor Enum](#tenantlistdesigncolor-enum) |
+| [TenantListDesignCreationInfo Class](#tenantlistdesigncreationinfo-class) | [TenantListDesignIcon Enum](#tenantlistdesignicon-enum) | [TenantListDesignPropertyNames Class](#tenantlistdesignpropertynames-class) |
+| [TenantLog Class](#tenantlog-class) | [TenantLogEntry Class](#tenantlogentry-class) | [TenantLogEntryPropertyNames Class](#tenantlogentrypropertynames-class) |
+| [TenantLogPropertyNames Class](#tenantlogpropertynames-class) | [TenantObjectPropertyNames Class](#tenantobjectpropertynames-class) | [TenantOutOfBoxSiteTemplateSettings Class](#tenantoutofboxsitetemplatesettings-class) |
+| [TenantPropertyNames Class](#tenantpropertynames-class) | [TenantSiteDesign Class](#tenantsitedesign-class) | [TenantSiteDesignCreationInfo Class](#tenantsitedesigncreationinfo-class) |
+| [TenantSiteDesignPrincipal Class](#tenantsitedesignprincipal-class) | [TenantSiteDesignPrincipalPropertyNames Class](#tenantsitedesignprincipalpropertynames-class) | [TenantSiteDesignPrincipalRights Enum](#tenantsitedesignprincipalrights-enum) |
+| [TenantSiteDesignPropertyNames Class](#tenantsitedesignpropertynames-class) | [TenantSiteDesignRun Class](#tenantsitedesignrun-class) | [TenantSiteDesignRunPropertyNames Class](#tenantsitedesignrunpropertynames-class) |
+| [TenantSiteDesignTask Class](#tenantsitedesigntask-class) | [TenantSiteDesignTaskPropertyNames Class](#tenantsitedesigntaskpropertynames-class) | [TenantSiteScript Class](#tenantsitescript-class) |
+| [TenantSiteScriptActionOutcome Enum](#tenantsitescriptactionoutcome-enum) | [TenantSiteScriptActionResult Class](#tenantsitescriptactionresult-class) | [TenantSiteScriptActionResultPropertyNames Class](#tenantsitescriptactionresultpropertynames-class) |
+| [TenantSiteScriptActionStatus Class](#tenantsitescriptactionstatus-class) | [TenantSiteScriptActionStatusPropertyNames Class](#tenantsitescriptactionstatuspropertynames-class) | [TenantSiteScriptCreationInfo Class](#tenantsitescriptcreationinfo-class) |
+| [TenantSiteScriptPropertyNames Class](#tenantsitescriptpropertynames-class) | [TenantSiteScriptSerializationInfo Class](#tenantsitescriptserializationinfo-class) | [TenantSiteScriptSerializationResult Class](#tenantsitescriptserializationresult-class) |
+| [TenantTemplateDesignType Enum](#tenanttemplatedesigntype-enum) | [UpdateGroupSitePropertiesParameters Class](#updategroupsitepropertiesparameters-class) | [UserInfo Class](#userinfo-class) |
+| [UserMigrationProperties Class](#usermigrationproperties-class) | [UserMigrationPropertiesEnumerable Class](#usermigrationpropertiesenumerable-class) | [UserMigrationPropertiesEnumerableFilter Class](#usermigrationpropertiesenumerablefilter-class) |
+| [UserMigrationPropertiesEnumerablePropertyNames Class](#usermigrationpropertiesenumerablepropertynames-class) | [UserMigrationPropertiesPropertyNames Class](#usermigrationpropertiespropertynames-class) | [WorkloadEnum Enum](#workloadenum-enum) |
+| [SPO3rdPartyAADPermissionGrant Class](#spo3rdpartyaadpermissiongrant-class) | [SPO3rdPartyAADPermissionGrantManager Class](#spo3rdpartyaadpermissiongrantmanager-class) | [SPO3rdPartyAADPermissionGrantPropertyNames Class](#spo3rdpartyaadpermissiongrantpropertynames-class) |
+| [SPOWebAppServicePrincipal Class](#spowebappserviceprincipal-class) | [SPOWebAppServicePrincipalObjectPropertyNames Class](#spowebappserviceprincipalobjectpropertynames-class) | [SPOWebAppServicePrincipalPermissionGrant Class](#spowebappserviceprincipalpermissiongrant-class) |
+| [SPOWebAppServicePrincipalPermissionGrantCollection Class](#spowebappserviceprincipalpermissiongrantcollection-class) | [SPOWebAppServicePrincipalPermissionGrantPropertyNames Class](#spowebappserviceprincipalpermissiongrantpropertynames-class) | [SPOWebAppServicePrincipalPermissionRequest Class](#spowebappserviceprincipalpermissionrequest-class) |
+| [SPOWebAppServicePrincipalPermissionRequestCollection Class](#spowebappserviceprincipalpermissionrequestcollection-class) | [SPOWebAppServicePrincipalPermissionRequestPropertyNames Class](#spowebappserviceprincipalpermissionrequestpropertynames-class) | [SPOWebAppServicePrincipalPropertyNames Class](#spowebappserviceprincipalpropertynames-class) |
+| [BlockDownloadLinksFileTypes Enum](#blockdownloadlinksfiletypes-enum) | [ExternalUser Class](#externaluser-class) | [ExternalUserCollection Class](#externalusercollection-class) |
+| [ExternalUserPropertyNames Class](#externaluserpropertynames-class) | [GetExternalUsersResults Class](#getexternalusersresults-class) | [GetExternalUsersResultsObjectPropertyNames Class](#getexternalusersresultsobjectpropertynames-class) |
+| [GetExternalUsersResultsPropertyNames Class](#getexternalusersresultspropertynames-class) | [GroupCreationParams Class](#groupcreationparams-class) | [GroupCreationParamsPropertyNames Class](#groupcreationparamspropertynames-class) |
+| [ImageTaggingChoice Enum](#imagetaggingchoice-enum) | [ImportProfilePropertiesJobError Enum](#importprofilepropertiesjoberror-enum) | [ImportProfilePropertiesJobInfo Class](#importprofilepropertiesjobinfo-class) |
+| [ImportProfilePropertiesJobInfoPropertyNames Class](#importprofilepropertiesjobinfopropertynames-class) | [ImportProfilePropertiesJobState Enum](#importprofilepropertiesjobstate-enum) | [ImportProfilePropertiesJobStatusCollection Class](#importprofilepropertiesjobstatuscollection-class) |
+| [ImportProfilePropertiesUserIdType Enum](#importprofilepropertiesuseridtype-enum) | [MediaTranscriptionAutomaticFeaturesPolicyType Enum](#mediatranscriptionautomaticfeaturespolicytype-enum) | [MediaTranscriptionPolicyType Enum](#mediatranscriptionpolicytype-enum) |
+| [Office365Tenant Class](#office365tenant-class) | [Office365TenantPropertyNames Class](#office365tenantpropertynames-class) | [RemoveExternalUsersResults Class](#removeexternalusersresults-class) |
+| [RemoveExternalUsersResultsPropertyNames Class](#removeexternalusersresultspropertynames-class) | [SensitiveByDefaultState Enum](#sensitivebydefaultstate-enum) | [SharingCapabilities Enum](#sharingcapabilities-enum) |
+| [SharingDomainRestrictionModes Enum](#sharingdomainrestrictionmodes-enum) | [SharingLinkType Enum](#sharinglinktype-enum) | [SharingPermissionType Enum](#sharingpermissiontype-enum) |
+| [SharingRole Enum](#sharingrole-enum) | [SortOrder Enum](#sortorder-enum) | [SpecialCharactersState Enum](#specialcharactersstate-enum) |
+| [SPOAuthenticationContextPolicyAccessType Enum](#spoauthenticationcontextpolicyaccesstype-enum) | [SPOConditionalAccessPolicyType Enum](#spoconditionalaccesspolicytype-enum) | [SPOLimitedAccessFileType Enum](#spolimitedaccessfiletype-enum) |
+| [SPOTlsTokenBindingPolicyValue Enum](#spotlstokenbindingpolicyvalue-enum) | [SPOUserSessionRevocationResult Class](#spousersessionrevocationresult-class) | [SPOUserSessionRevocationResultPropertyNames Class](#spousersessionrevocationresultpropertynames-class) |
+| [SPOUserSessionRevocationState Enum](#spousersessionrevocationstate-enum) | [StreamLaunchConfigValues Enum](#streamlaunchconfigvalues-enum) | [ThemeProperties Class](#themeproperties-class) |
+| [ThemePropertiesPropertyNames Class](#themepropertiespropertynames-class) | [Workflows2013State Enum](#workflows2013state-enum) |   |
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.Online.SharePoint.Client.TenantAdmin
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | IFromJson |  |
-# ConnectionStatus Enum
+## ConnectionStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **Connected** |  |
 | **Disconnected** |  |
-# CredentialsType Enum
+## CredentialsType Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Source** |  |
 | **Target** |  |
-# DeviceActionId Enum
+## DeviceActionId Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -164,12 +167,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **UpdateWorkingFolder** |  |
 | **ValidateWorkingFolder** |  |
 | **Debug** |  |
-# DeviceStatus Enum
+## DeviceStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -182,12 +186,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **Enabling** |  |
 | **Disconnected** |  |
 | **NotAccessible** |  |
-# EPerfBottleneck Enum
+## EPerfBottleneck Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -197,12 +202,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **Packing_DiskWriting** |  |
 | **Uploading** |  |
 | **SPOProcessing** |  |
-# MigrationTaskStatus Enum
+## MigrationTaskStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -214,12 +220,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **Suspended** |  |
 | **Pause** |  |
 | **Completed** |  |
-# ScheduleType Enum
+## ScheduleType Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -228,23 +235,25 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **Daily** |  |
 | **Weekly** |  |
 | **Monthly** |  |
-# SourceType Enum
+## SourceType Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **FileShare** |  |
 | **SharePoint** |  |
-# StorageActionId Enum
+## StorageActionId Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -252,12 +261,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **Update** |  |
 | **Upgrade** |  |
 | **Debug** |  |
-# TaskActionId Enum
+## TaskActionId Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -271,12 +281,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **DeleteTask** |  |
 | **AddTask** |  |
 | **Debug** |  |
-# TaskErrorCode Enum
+## TaskErrorCode Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -288,12 +299,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **TargetCredentialsNotFound** |  |
 | **TargetCredentialsInvalid** |  |
 | **InvalidDecryptionKey** |  |
-# TaskFailure Enum
+## TaskFailure Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -304,12 +316,13 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **FailedToCancelTask** |  |
 | **FailedRunningTask** |  |
 | **FailedToUploadReport** |  |
-# TaskManagementStatus Enum
+## TaskManagementStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -323,14 +336,15 @@ Namespace: Microsoft.Online.SharePoint.MigrationCenter.Common
 | **Completed** |  |
 | **Failed** |  |
 | **Scheduled** |  |
-# LogExport Class
+## LogExport Class
 
 Namespace: Microsoft.Online.SharePoint.SPLogger
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -343,27 +357,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LogExport(ClientRuntimeContext context)** |  |
 | **LogExport(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetFiles(string partitionId, string logType)** | ClientObjectList\<[LogFileInfo](#logfileinfo-class)\> |  |
-| **GetLogTypes()** | ClientArrayResult\<string\> |  |
-| **GetPartitions(string logType)** | ClientArrayResult\<string\> |  |
-# LogFileInfo Class
+| **GetFiles(string partitionId, string logType)** | ClientObjectList<[LogFileInfo](#logfileinfo-class)> |  |
+| **GetLogTypes()** | ClientArrayResult<string> |  |
+| **GetPartitions(string logType)** | ClientArrayResult<string> |  |
+## LogFileInfo Class
 
 Namespace: Microsoft.Online.SharePoint.SPLogger
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -382,17 +397,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LogFileInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LogFileInfoPropertyNames Class
+## LogFileInfoPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.SPLogger
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -402,14 +418,15 @@ Namespace: Microsoft.Online.SharePoint.SPLogger
 | **Exception** | string |  |
 | **FileName** | string |  |
 | **Url** | string |  |
-# DDIAdapter Class
+## DDIAdapter Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdmin.MiddleTier
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -422,30 +439,31 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DDIAdapter(ClientRuntimeContext context)** |  |
 | **DDIAdapter(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetList(string schema, string workflow, Stream stream)** | ClientResult\<string\> |  |
-| **GetObject(string schema, string workflow, Stream stream)** | ClientResult\<string\> |  |
-| **MultiObjectExecute(string schema, string workflow, Stream stream)** | ClientResult\<string\> |  |
-| **NewObject(string schema, string workflow, Stream stream)** | ClientResult\<string\> |  |
-| **RemoveObjects(string schema, string workflow, Stream stream)** | ClientResult\<string\> |  |
-| **SetObject(string schema, string workflow, Stream stream)** | ClientResult\<string\> |  |
-# AppErrorEntry Class
+| **GetList(string schema, string workflow, Stream stream)** | ClientResult<string> |  |
+| **GetObject(string schema, string workflow, Stream stream)** | ClientResult<string> |  |
+| **MultiObjectExecute(string schema, string workflow, Stream stream)** | ClientResult<string> |  |
+| **NewObject(string schema, string workflow, Stream stream)** | ClientResult<string> |  |
+| **RemoveObjects(string schema, string workflow, Stream stream)** | ClientResult<string> |  |
+| **SetObject(string schema, string workflow, Stream stream)** | ClientResult<string> |  |
+## AppErrorEntry Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -464,18 +482,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **AppErrorEntry(ClientRuntimeContext context)** |  |
 | **AppErrorEntry(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# AppErrorEntryPropertyNames Class
+## AppErrorEntryPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -485,12 +504,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **InstanceUrl** | string |  |
 | **ProductId** | string |  |
 | **TimeStampInUTC** | string |  |
-# AppErrorType Enum
+## AppErrorType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -498,14 +518,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **InstallError** |  |
 | **UpgradeError** |  |
 | **RuntimeError** |  |
-# AppInfo Class
+## AppInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -521,52 +542,56 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **AppInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# AppInfoPropertyNames Class
+## AppInfoPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **ProductId** | string |  |
 | **Source** | string |  |
-# AppSource Enum
+## AppSource Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **CorporateGallery** |  |
 | **MarketPlace** |  |
-# AppViewsPolicy Enum
+## AppViewsPolicy Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unknown** |  |
 | **Disabled** |  |
 | **NotDisabled** |  |
-# AzureSubscriptionState Enum
+## AzureSubscriptionState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -577,45 +602,48 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Expired** |  |
 | **PastDue** |  |
 | **Warned** |  |
-# columnsInfo Class
+## columnsInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **columnName** | string |  |
 | **viewFieldName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CompanyWideSharingLinksPolicy Enum
+## CompanyWideSharingLinksPolicy Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unknown** |  |
 | **Disabled** |  |
 | **NotDisabled** |  |
-# CreatePolicyRequest Class
+## CreatePolicyRequest Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -630,19 +658,20 @@ Base class: ClientValueObject
 | **policyTemplate** | PolicyTemplate |  |
 | **policyType** | PolicyTypes |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CustomCdnSiteCollectionAppInfo Class
+## CustomCdnSiteCollectionAppInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -660,17 +689,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CustomCdnSiteCollectionAppInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# CustomCdnSiteCollectionAppInfoPropertyNames Class
+## CustomCdnSiteCollectionAppInfoPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -679,14 +709,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SiteId** | string |  |
 | **SiteUrl** | string |  |
 | **Title** | string |  |
-# CustomCdnTenantAppInfo Class
+## CustomCdnTenantAppInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -701,28 +732,30 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CustomCdnTenantAppInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# CustomCdnTenantAppInfoPropertyNames Class
+## CustomCdnTenantAppInfoPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ProductId** | string |  |
 | **Title** | string |  |
-# DataCollectionStatus Enum
+## DataCollectionStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -730,14 +763,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Paused** |  |
 | **InProgress** |  |
 | **Triggered** |  |
-# DeletedSiteProperties Class
+## DeletedSiteProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -758,18 +792,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DeletedSiteProperties(ClientRuntimeContext context, string url)** |  |
 | **DeletedSiteProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# DeletedSitePropertiesPropertyNames Class
+## DeletedSitePropertiesPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -781,97 +816,104 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **StorageMaximumLevel** | string |  |
 | **Url** | string |  |
 | **UserCodeMaximumLevel** | string |  |
-# DenyAddAndCustomizePagesStatus Enum
+## DenyAddAndCustomizePagesStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unknown** |  |
 | **Disabled** |  |
 | **Enabled** |  |
-# DetailedEEEURecipientsType Enum
+## DetailedEEEURecipientsType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **EveryoneExceptExternalUsers** |  |
 | **Everyone** |  |
-# EEEUType Enum
+## EEEUType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **SPGroups** |  |
 | **FilesAndFolders** |  |
-# ErrorFacet Class
+## ErrorFacet Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Code** | string |  |
 | **Message** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# EsignatureThirdPartyProvidersInfo Class
+## EsignatureThirdPartyProvidersInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsEnabled** | bool |  |
 | **ProviderName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# FeatureEnabledInContentCenter Enum
+## FeatureEnabledInContentCenter Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Enabled** |  |
 | **Disabled** |  |
-# FileSensitivityLabelInfo Class
+## FileSensitivityLabelInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -888,17 +930,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **FileSensitivityLabelInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# FileSensitivityLabelInfoPropertyNames Class
+## FileSensitivityLabelInfoPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -906,45 +949,48 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **LabelId** | string |  |
 | **ParentLabelId** | string |  |
 | **ProtectionEnabled** | string |  |
-# FlowsPolicy Enum
+## FlowsPolicy Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unknown** |  |
 | **Disabled** |  |
 | **NotDisabled** |  |
-# GroupInfo Class
+## GroupInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **GroupStatusInAAD** | int |  |
 | **SiteUrl** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# HubSitePermission Class
+## HubSitePermission Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -952,19 +998,20 @@ Base class: ClientValueObject
 | **PrincipalName** | string |  |
 | **Rights** | [SPOHubSiteUserRights](#spohubsiteuserrights-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# HubSiteProperties Class
+## HubSiteProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -974,7 +1021,7 @@ Base class: ClientObject
 | **ID** | Guid |  |
 | **LogoUrl** | string |  |
 | **ParentHubSiteId** | Guid |  |
-| **Permissions** | IList\<[HubSitePermission](#hubsitepermission-class)\> |  |
+| **Permissions** | IList<[HubSitePermission](#hubsitepermission-class)> |  |
 | **RequiresJoinApproval** | bool |  |
 | **SiteDesignId** | Guid |  |
 | **SiteId** | Guid |  |
@@ -989,22 +1036,23 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **HubSiteProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Update()** | void |  |
-# HubSitePropertiesPropertyNames Class
+## HubSitePropertiesPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1020,17 +1068,19 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SiteId** | string |  |
 | **SiteUrl** | string |  |
 | **Title** | string |  |
-# ISPOPortalLaunchValidator Class
+## ISPOPortalLaunchValidator Interface
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-# KnowledgeAgentFeatureScopeValue Enum
+
+## KnowledgeAgentFeatureScopeValue Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1038,14 +1088,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **AllSites** |  |
 | **ExcludeSelectedSites** |  |
 | **IncludeSelectedSites** |  |
-# MonthlyUsage Class
+## MonthlyUsage Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1054,41 +1105,44 @@ Base class: ClientValueObject
 | **PromotionRemaining** | int |  |
 | **PromotionUsed** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# NullableBoolean Enum
+## NullableBoolean Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **NULL** |  |
 | **TRUE** |  |
 | **FALSE** |  |
-# ObjectCharacterRecognitionMode Enum
+## ObjectCharacterRecognitionMode Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Disabled** |  |
 | **InclusionList** |  |
 | **ExclusionList** |  |
-# OdbMigrationStatus Enum
+## OdbMigrationStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1097,12 +1151,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Completed** |  |
 | **Failed** |  |
 | **Invalid** |  |
-# OptInReportEntityEnum Enum
+## OptInReportEntityEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1114,12 +1169,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **CopilotAppInsights** |  |
 | **M365AgentInsights** |  |
 | **AppInsights** |  |
-# OptInReportEntityType Enum
+## OptInReportEntityType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1130,43 +1186,46 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **CustomGroup** |  |
 | **M365AgentInsights** |  |
 | **AppInsights** |  |
-# PersonalSiteFilter Enum
+## PersonalSiteFilter Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **UseServerDefault** |  |
 | **Include** |  |
 | **Exclude** |  |
-# PowerAppsEnvironment Class
+## PowerAppsEnvironment Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PowerAppsEnvironmentContext Class
+## PowerAppsEnvironmentContext Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1177,43 +1236,46 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **UpdatedUTC** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PrivacyEnum Enum
+## PrivacyEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **All** |  |
 | **Private** |  |
 | **Public** |  |
-# PWAEnabledStatus Enum
+## PWAEnabledStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unknown** |  |
 | **Disabled** |  |
 | **Enabled** |  |
-# RecentAdminActionReportPayload Class
+## RecentAdminActionReportPayload Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1225,17 +1287,18 @@ Base class: ClientValueObject
 | **sites** | string |  |
 | **users** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportEntityEnum Enum
+## ReportEntityEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1249,12 +1312,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **PermissionsReport** |  |
 | **EveryoneExceptExternalUsers** |  |
 | **Everyone** |  |
-# ReportEntityType Enum
+## ReportEntityType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1264,12 +1328,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SitePermissions** |  |
 | **UserPermissions** |  |
 | **DetailedEEEU** |  |
-# ReportStatus Enum
+## ReportStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1281,34 +1346,37 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **NotFound** |  |
 | **Failed** |  |
 | **Archived** |  |
-# ReportTypeEnum Enum
+## ReportTypeEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Snapshot** |  |
 | **RecentActivity** |  |
-# RestrictedSearchMode Enum
+## RestrictedSearchMode Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Disabled** |  |
 | **Enabled** |  |
-# RestrictedToRegion Enum
+## RestrictedToRegion Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1316,12 +1384,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **BlockMoveOnly** |  |
 | **BlockFull** |  |
 | **Unknown** |  |
-# SandboxedCodeActivationCapabilities Enum
+## SandboxedCodeActivationCapabilities Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1329,14 +1398,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Check** |  |
 | **Disabled** |  |
 | **Enabled** |  |
-# SecondaryAdministratorsFieldsData Class
+## SecondaryAdministratorsFieldsData Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1344,19 +1414,20 @@ Base class: ClientValueObject
 | **secondaryAdministratorLoginNames** | string[] |  |
 | **siteId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SecondaryAdministratorsInfo Class
+## SecondaryAdministratorsInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1365,31 +1436,33 @@ Base class: ClientValueObject
 | **name** | string |  |
 | **userPrincipalName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SelectedSitesListOperations Enum
+## SelectedSitesListOperations Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Overwrite** |  |
 | **Append** |  |
 | **Remove** |  |
-# SettingDataProperty Class
+## SettingDataProperty Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1401,19 +1474,20 @@ Base class: ClientValueObject
 | **SettingName** | string |  |
 | **SettingValue** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SharePointEmbeddedClientLogProperties Class
+## SharePointEmbeddedClientLogProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1423,29 +1497,31 @@ Base class: ClientValueObject
 | **Operation** | [SharePointEmbeddedClientOperation](#sharepointembeddedclientoperation-enum) |  |
 | **OperationStatus** | [SharePointEmbeddedClientOperationStatus](#sharepointembeddedclientoperationstatus-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SharePointEmbeddedClientLogType Enum
+## SharePointEmbeddedClientLogType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Medium** |  |
 | **High** |  |
 | **Unexpected** |  |
-# SharePointEmbeddedClientOperation Enum
+## SharePointEmbeddedClientOperation Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1453,24 +1529,26 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ContainerTypeBilling** |  |
 | **AddSPOContainerTypeBilling** |  |
 | **SetSPOContainerType** |  |
-# SharePointEmbeddedClientOperationStatus Enum
+## SharePointEmbeddedClientOperationStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Success** |  |
 | **ExpectedFailure** |  |
 | **UnexpectedFailure** |  |
-# SharePointTenantSettingCategory Enum
+## SharePointTenantSettingCategory Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1482,36 +1560,39 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Organization** |  |
 | **SharePoint** |  |
 | **Sharing** |  |
-# SharingType Enum
+## SharingType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **anonymousLink** |  |
 | **companyLink** |  |
 | **secureLink** |  |
-# SharingTypeLegacy Enum
+## SharingTypeLegacy Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **AnonymousLink** |  |
 | **CompanyLink** |  |
 | **SecureLink** |  |
-# SiteAccessReportEntityEnum Enum
+## SiteAccessReportEntityEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1524,33 +1605,35 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **EveryoneExceptExternalUsersForItems** |  |
 | **PermissionedUsers** |  |
 | **PermissionsReport** |  |
-# SiteAdministratorsFieldsData Class
+## SiteAdministratorsFieldsData Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **siteAdministrators** | string[] |  |
 | **siteId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SiteAdministratorsInfo Class
+## SiteAdministratorsInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1559,19 +1642,20 @@ Base class: ClientValueObject
 | **name** | string |  |
 | **userPrincipalName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SiteCreationProperties Class
+## SiteCreationProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1588,19 +1672,20 @@ Base class: ClientValueObject
 | **UserCodeMaximumLevel** | double |  |
 | **UserCodeWarningLevel** | double |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SiteInfoForSitePicker Class
+## SiteInfoForSitePicker Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1609,19 +1694,20 @@ Base class: ClientValueObject
 | **SiteName** | string |  |
 | **Url** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SiteProperties Class
+## SiteProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1645,7 +1731,7 @@ Base class: ClientObject
 | **BlockDownloadLinksFileType** | [BlockDownloadLinksFileTypes](#blockdownloadlinksfiletypes-enum) |  |
 | **BlockDownloadMicrosoft365GroupIds** | Guid[] |  |
 | **BlockDownloadPolicy** | bool |  |
-| **BlockDownloadPolicyFileTypeIds** | IList\<string\> |  |
+| **BlockDownloadPolicyFileTypeIds** | IList<string> |  |
 | **BlockGuestsAsSiteAdmin** | SharingState |  |
 | **BonusDiskQuota** | long |  |
 | **ClearGroupId** | bool |  |
@@ -1755,7 +1841,7 @@ Base class: ClientObject
 | **Template** | string |  |
 | **TimeZoneId** | int |  |
 | **Title** | string |  |
-| **TitleTranslations** | IEnumerable\<SPResourceEntry\> |  |
+| **TitleTranslations** | IEnumerable<SPResourceEntry> |  |
 | **Url** | string |  |
 | **UserCodeMaximumLevel** | double |  |
 | **UserCodeWarningLevel** | double |  |
@@ -1772,24 +1858,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SiteProperties(ClientRuntimeContext context, string url)** |  |
 | **SiteProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **ClearSharingLockDown(ClientRuntimeContext context, string siteUrl)** | void |  |
 | **Update()** | [SpoOperation](#spooperation-class) |  |
-# SitePropertiesPropertyNames Class
+## SitePropertiesPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1931,12 +2018,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **VersionPolicyFileTypeOverride** | string |  |
 | **VersionSize** | string |  |
 | **WebsCount** | string |  |
-# SiteRenameStatesInTenantRename Enum
+## SiteRenameStatesInTenantRename Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1944,12 +2032,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **InProgress** |  |
 | **Success** |  |
 | **AttentionRequired** |  |
-# SiteReviewStatus Enum
+## SiteReviewStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1957,32 +2046,34 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Pending** |  |
 | **Failed** |  |
 | **Completed** |  |
-# SiteUserGroupInfo Class
+## SiteUserGroupInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **userGroup** | IList\<[UserInfo](#userinfo-class)\> |  |
+| **userGroup** | IList<[UserInfo](#userinfo-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SiteUserGroupsData Class
+## SiteUserGroupsData Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1991,17 +2082,18 @@ Base class: ClientValueObject
 | **siteId** | Guid |  |
 | **visitors** | [UserInfo](#userinfo-class)[] |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SiteUserInfoVisibilityPolicyValue Enum
+## SiteUserInfoVisibilityPolicyValue Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2010,14 +2102,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ApplyToGuestAndExternalUsers** |  |
 | **ApplyToInternalUsers** |  |
 | **ApplyToAllUsers** |  |
-# SPAuditDataCollectionResponse Class
+## SPAuditDataCollectionResponse Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2026,19 +2119,20 @@ Base class: ClientValueObject
 | **OptOutDateTime** | DateTime |  |
 | **ReportEntity** | [OptInReportEntityType](#optinreportentitytype-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerApplicationProperties Class
+## SPContainerApplicationProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2047,17 +2141,18 @@ Base class: ClientValueObject
 | **OwningApplicationId** | Guid |  |
 | **OwningApplicationName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerArchiveStatusFilterProperties Enum
+## SPContainerArchiveStatusFilterProperties Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2066,31 +2161,33 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **RecentlyArchived** |  |
 | **Reactivating** |  |
 | **Archived** |  |
-# SPContainerCollection Class
+## SPContainerCollection Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **ContainerCollection** | IList\<[SPContainerProperties](#spcontainerproperties-class)\> |  |
+| **ContainerCollection** | IList<[SPContainerProperties](#spcontainerproperties-class)> |  |
 | **PagingToken** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerCreationDateFilterBeforeDays Enum
+## SPContainerCreationDateFilterBeforeDays Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2099,14 +2196,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **OlderThanSeven** |  |
 | **OlderThanThirty** |  |
 | **OlderThanNinety** |  |
-# SPContainerFilterOrder Class
+## SPContainerFilterOrder Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2117,24 +2215,25 @@ Base class: ClientValueObject
 | **FilteringApplicationName** | string |  |
 | **FilteringContainerTypeId** | string |  |
 | **FilteringField** | [SPContainerFilterProperties](#spcontainerfilterproperties-enum) |  |
-| **FilteringSensitivityLabels** | IList\<string\> |  |
+| **FilteringSensitivityLabels** | IList<string> |  |
 | **OpticalCharacterRecognitionEnabled** | bool |  |
 | **OwnersCount** | [SPContainerOwnersFilterOwnerByCount](#spcontainerownersfilterownerbycount-enum) |  |
 | **OwnershipType** | [SPContainerOwnershipTypeFilterProperties](#spcontainerownershiptypefilterproperties-enum) |  |
 | **PrincipalOwnerIdentifier** | string |  |
 | **PublisherName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerFilterProperties Enum
+## SPContainerFilterProperties Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2148,12 +2247,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **DeletionDateTime** |  |
 | **ArchiveStatus** |  |
 | **SensitivityLabel** |  |
-# SPContainerOwnersFilterOwnerByCount Enum
+## SPContainerOwnersFilterOwnerByCount Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2162,12 +2262,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SixToFifteen** |  |
 | **SixteenToThirty** |  |
 | **ThirtyPlus** |  |
-# SPContainerOwnershipTypeFilterProperties Enum
+## SPContainerOwnershipTypeFilterProperties Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2175,14 +2276,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **UserOwned** |  |
 | **GroupOwned** |  |
 | **ApplicationOwned** |  |
-# SPContainerProperties Class
+## SPContainerProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2211,15 +2313,15 @@ Base class: ClientValueObject
 | **IBSegmentsToRemove** | Guid[] |  |
 | **LastArchivedDateTime** | DateTime |  |
 | **LimitedAccessFileType** | [SPOLimitedAccessFileType](#spolimitedaccessfiletype-enum) |  |
-| **Managers** | IList\<string\> |  |
+| **Managers** | IList<string> |  |
 | **NewPrincipalOwnerIdentifier** | string |  |
-| **Owners** | IList\<string\> |  |
+| **Owners** | IList<string> |  |
 | **OwnersCount** | int |  |
 | **OwnershipType** | string |  |
 | **OwningApplicationId** | Guid |  |
 | **OwningApplicationName** | string |  |
 | **PrincipalOwnerIdentifier** | string |  |
-| **Readers** | IList\<string\> |  |
+| **Readers** | IList<string> |  |
 | **ReadOnlyForBlockDownloadPolicy** | bool |  |
 | **ReadOnlyForUnmanagedDevices** | bool |  |
 | **RestrictContentOrgWideSearch** | bool |  |
@@ -2234,82 +2336,87 @@ Base class: ClientValueObject
 | **StorageMaximumLevel** | long |  |
 | **StorageUsed** | long |  |
 | **TransferFromPrincipalOwnerIdentifier** | string |  |
-| **Writers** | IList\<string\> |  |
+| **Writers** | IList<string> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerSearchParameters Class
+## SPContainerSearchParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **SearchText** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerSortOrder Class
+## SPContainerSortOrder Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Ascending** | bool |  |
 | **SortingField** | [SPContainerSortProperties](#spcontainersortproperties-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerSortProperties Enum
+## SPContainerSortProperties Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **CreationDateTime** |  |
 | **StorageUsed** |  |
 | **DeletionDateTime** |  |
-# SPContainerTypeBillingClassification Enum
+## SPContainerTypeBillingClassification Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Standard** |  |
 | **Trial** |  |
 | **DirectToCustomer** |  |
-# SPContainerTypeBillingProperties Class
+## SPContainerTypeBillingProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2318,19 +2425,20 @@ Base class: ClientValueObject
 | **Region** | string |  |
 | **ResourceGroup** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerTypeConfigurationProperties Class
+## SPContainerTypeConfigurationProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2339,7 +2447,7 @@ Base class: ClientValueObject
 | **Classification** | [SPContainerTypeBillingClassification](#spcontainertypebillingclassification-enum) |  |
 | **ContainerTypeId** | Guid |  |
 | **ContainerTypeName** | string |  |
-| **CopilotEmbeddedChatHosts** | IList\<string\> |  |
+| **CopilotEmbeddedChatHosts** | IList<string> |  |
 | **IsArchiveEnabled** | [NullableBoolean](#nullableboolean-enum) |  |
 | **IsDiscoverablilityDisabled** | [NullableBoolean](#nullableboolean-enum) |  |
 | **IsMoveDisabled** | [NullableBoolean](#nullableboolean-enum) |  |
@@ -2352,19 +2460,20 @@ Base class: ClientValueObject
 | **WhoCanShareAnonymousAllowList** | Guid[] |  |
 | **WhoCanShareAuthenticatedGuestAllowList** | Guid[] |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerTypeProperties Class
+## SPContainerTypeProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2385,19 +2494,20 @@ Base class: ClientValueObject
 | **ResourceGroup** | string |  |
 | **SPContainerTypeBillingClassification** | [SPContainerTypeBillingClassification](#spcontainertypebillingclassification-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerTypeStatus Class
+## SPContainerTypeStatus Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2406,30 +2516,32 @@ Base class: ClientValueObject
 | **IsActiveBillingProfile** | bool |  |
 | **IsArchivable** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPContainerTypeTenantType Enum
+## SPContainerTypeTenantType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **OwningTenant** |  |
 | **ConsumingTenant** |  |
-# SPDataGovernanceClientException Class
+## SPDataGovernanceClientException Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2442,19 +2554,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPDataGovernanceClientException(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPDataGovernanceInsightCreateParameters Class
+## SPDataGovernanceInsightCreateParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2465,25 +2578,26 @@ Base class: ClientValueObject
 | **Privacy** | string |  |
 | **ReportEntity** | [ReportEntityEnum](#reportentityenum-enum) |  |
 | **ReportType** | [ReportTypeEnum](#reporttypeenum-enum) |  |
-| **SiteSensitivityLabelGUID** | IList\<Guid\> |  |
-| **Template** | IList\<[TemplateEnum](#templateenum-enum)\> |  |
-| **UserEmailList** | IList\<string\> |  |
-| **UserIDList** | IList\<Guid\> |  |
+| **SiteSensitivityLabelGUID** | IList<Guid> |  |
+| **Template** | IList<[TemplateEnum](#templateenum-enum)> |  |
+| **UserEmailList** | IList<string> |  |
+| **UserIDList** | IList<Guid> |  |
 | **Workload** | [WorkloadEnum](#workloadenum-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceInsightExportedReport Class
+## SPDataGovernanceInsightExportedReport Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2496,38 +2610,40 @@ Base class: ClientValueObject
 | **ReportNameUserPermissions** | string |  |
 | **SharingLinkType** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceInsightMetadata Class
+## SPDataGovernanceInsightMetadata Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ReportId** | Guid |  |
 | **Status** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceInsightQueryParameters Class
+## SPDataGovernanceInsightQueryParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2535,19 +2651,20 @@ Base class: ClientValueObject
 | **ReportEntity** | [ReportEntityEnum](#reportentityenum-enum) |  |
 | **Workload** | [WorkloadEnum](#workloadenum-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceInsightResponse Class
+## SPDataGovernanceInsightResponse Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2561,10 +2678,10 @@ Base class: ClientValueObject
 | **DetailedEEEUReportMaxRowCount** | int |  |
 | **DetailedEEEUSchemaVersion** | int |  |
 | **EEEUType** | string |  |
-| **InvalidUserEntries** | IList\<string\> |  |
+| **InvalidUserEntries** | IList<string> |  |
 | **LabelId** | Guid |  |
 | **LabelName** | string |  |
-| **PrivacyEEEU** | IList\<string\> |  |
+| **PrivacyEEEU** | IList<string> |  |
 | **PrivacySitePermissions** | string |  |
 | **ReportEndTimeEEEU** | string |  |
 | **ReportEndTimeSharingLink** | string |  |
@@ -2577,36 +2694,37 @@ Base class: ClientValueObject
 | **ReportStartTimeEEEU** | string |  |
 | **ReportStartTimeSharingLink** | string |  |
 | **ReportType** | string |  |
-| **SensitivityEEEU** | IList\<string\> |  |
-| **SensitivitySitePermissions** | IList\<string\> |  |
+| **SensitivityEEEU** | IList<string> |  |
+| **SensitivitySitePermissions** | IList<string> |  |
 | **SharingLinkType** | string |  |
 | **SitesFoundEEEU** | int |  |
 | **SitesFoundSharingLink** | int |  |
 | **Status** | string |  |
-| **TemplatesEEEU** | IList\<string\> |  |
-| **TemplatesSitePermissions** | IList\<string\> |  |
+| **TemplatesEEEU** | IList<string> |  |
+| **TemplatesSitePermissions** | IList<string> |  |
 | **TriggeredDateTime** | string |  |
-| **UserEmailList** | IList\<string\> |  |
+| **UserEmailList** | IList<string> |  |
 | **UserID** | Guid |  |
-| **UserIDList** | IList\<Guid\> |  |
+| **UserIDList** | IList<Guid> |  |
 | **UserLimit** | int |  |
 | **Variation** | string |  |
 | **Version** | string |  |
 | **Workload** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceInsightRestApiClient Class
+## SPDataGovernanceInsightRestApiClient Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2619,59 +2737,61 @@ Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientba
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPDataGovernanceInsightRestApiClient(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **SPDataGovernanceInsightRestApiClient(ClientRuntimeContext context, string authorizationHeader, string url, string userAgent)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateDataAccessGovernanceReport(ReportEntityEnum reportEntity, WorkloadEnum workload, ReportTypeEnum reportType, string fileSensitivityLabelName, string fileSensitivityLabelGUID, string name, IList\<TemplateEnum\> template, string privacy, IList\<Guid\> siteSensitivityLabelGUID, int countOfUsersMoreThan)** | ClientResult\<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)\> |  |
-| **CreateDataAccessGovernanceReportV2(ReportEntityEnum reportEntity, WorkloadEnum workload, ReportTypeEnum reportType, string fileSensitivityLabelName, string fileSensitivityLabelGUID, string name, IList\<TemplateEnum\> template, string privacy, IList\<Guid\> siteSensitivityLabelGUID, int countOfUsersMoreThan, IList\<Guid\> userIDList)** | ClientResult\<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)\> |  |
-| **CreateDataAccessGovernanceReportV3(ReportEntityEnum reportEntity, WorkloadEnum workload, ReportTypeEnum reportType, string fileSensitivityLabelName, string fileSensitivityLabelGUID, string name, IList\<TemplateEnum\> template, string privacy, IList\<Guid\> siteSensitivityLabelGUID, int countOfUsersMoreThan, IList\<string\> userEmailList)** | ClientResult\<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)\> |  |
-| **CreateDataAccessGovernanceReportV4(SPDataGovernanceInsightCreateParameters request)** | ClientResult\<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)\> |  |
-| **ExportSPODataAccessGovernanceInsight(Guid reportId)** | ClientResult\<string\> |  |
-| **ExportSPODataAccessGovernanceInsightV2(Guid reportId)** | ClientResult\<string\> |  |
-| **ExportSPODataAccessGovernanceInsightV3(Guid reportId)** | ClientResult\<string\> |  |
-| **GetSPOAuditDataCollectionForAllReports()** | IList\<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)\> |  |
-| **GetSPOAuditDataCollectionForReport(OptInReportEntityEnum reportEntity)** | IList\<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)\> |  |
-| **GetSPODataAccessGovernanceInsight(ReportEntityEnum reportEntity, WorkloadEnum workLoad)** | IList\<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)\> |  |
-| **GetSPODataAccessGovernanceInsightById(Guid reportId)** | ClientResult\<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)\> |  |
-| **GetSPODataAccessGovernanceInsightV2(ReportEntityEnum reportEntity)** | IList\<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)\> |  |
-| **GetSPODataAccessGovernanceInsightV3(SPDataGovernanceInsightQueryParameters request)** | IList\<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)\> |  |
+| **CreateDataAccessGovernanceReport([ReportEntityEnum](#reportentityenum-enum) reportEntity, [WorkloadEnum](#workloadenum-enum) workload, [ReportTypeEnum](#reporttypeenum-enum) reportType, string fileSensitivityLabelName, string fileSensitivityLabelGUID, string name, IList<[TemplateEnum](#templateenum-enum)> template, string privacy, IList<Guid> siteSensitivityLabelGUID, int countOfUsersMoreThan)** | ClientResult<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)> |  |
+| **CreateDataAccessGovernanceReportV2([ReportEntityEnum](#reportentityenum-enum) reportEntity, [WorkloadEnum](#workloadenum-enum) workload, [ReportTypeEnum](#reporttypeenum-enum) reportType, string fileSensitivityLabelName, string fileSensitivityLabelGUID, string name, IList<[TemplateEnum](#templateenum-enum)> template, string privacy, IList<Guid> siteSensitivityLabelGUID, int countOfUsersMoreThan, IList<Guid> userIDList)** | ClientResult<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)> |  |
+| **CreateDataAccessGovernanceReportV3([ReportEntityEnum](#reportentityenum-enum) reportEntity, [WorkloadEnum](#workloadenum-enum) workload, [ReportTypeEnum](#reporttypeenum-enum) reportType, string fileSensitivityLabelName, string fileSensitivityLabelGUID, string name, IList<[TemplateEnum](#templateenum-enum)> template, string privacy, IList<Guid> siteSensitivityLabelGUID, int countOfUsersMoreThan, IList<string> userEmailList)** | ClientResult<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)> |  |
+| **CreateDataAccessGovernanceReportV4([SPDataGovernanceInsightCreateParameters](#spdatagovernanceinsightcreateparameters-class) request)** | ClientResult<[SPDataGovernanceInsightMetadata](#spdatagovernanceinsightmetadata-class)> |  |
+| **ExportSPODataAccessGovernanceInsight(Guid reportId)** | ClientResult<string> |  |
+| **ExportSPODataAccessGovernanceInsightV2(Guid reportId)** | ClientResult<string> |  |
+| **ExportSPODataAccessGovernanceInsightV3(Guid reportId)** | ClientResult<string> |  |
+| **GetSPOAuditDataCollectionForAllReports()** | IList<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)> |  |
+| **GetSPOAuditDataCollectionForReport([OptInReportEntityEnum](#optinreportentityenum-enum) reportEntity)** | IList<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)> |  |
+| **GetSPODataAccessGovernanceInsight([ReportEntityEnum](#reportentityenum-enum) reportEntity, [WorkloadEnum](#workloadenum-enum) workLoad)** | IList<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)> |  |
+| **GetSPODataAccessGovernanceInsightById(Guid reportId)** | ClientResult<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)> |  |
+| **GetSPODataAccessGovernanceInsightV2([ReportEntityEnum](#reportentityenum-enum) reportEntity)** | IList<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)> |  |
+| **GetSPODataAccessGovernanceInsightV3([SPDataGovernanceInsightQueryParameters](#spdatagovernanceinsightqueryparameters-class) request)** | IList<[SPDataGovernanceInsightResponse](#spdatagovernanceinsightresponse-class)> |  |
 | **RemoveDataAccessGovernanceReport(Guid reportId)** | void |  |
-| **SetOptInStatusForReports(OptInReportEntityEnum reportEntity, bool optInStatus)** | ClientResult\<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)\> |  |
-| **SetOptInStatusForReportsV2(SPDataGovernanceOptInParameters request)** | ClientResult\<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)\> |  |
-# SPDataGovernanceOptInParameters Class
+| **SetOptInStatusForReports([OptInReportEntityEnum](#optinreportentityenum-enum) reportEntity, bool optInStatus)** | ClientResult<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)> |  |
+| **SetOptInStatusForReportsV2([SPDataGovernanceOptInParameters](#spdatagovernanceoptinparameters-class) request)** | ClientResult<[SPAuditDataCollectionResponse](#spauditdatacollectionresponse-class)> |  |
+## SPDataGovernanceOptInParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **OptInStatus** | bool |  |
 | **ReportEntity** | [OptInReportEntityEnum](#optinreportentityenum-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceRestApiClientBase Class
+## SPDataGovernanceRestApiClientBase Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2684,20 +2804,21 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPDataGovernanceRestApiClientBase(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **SPDataGovernanceRestApiClientBase(ClientRuntimeContext context, string authorizationHeader, string url, string userAgent)** |  |
-# SPDataGovernanceSARRestApiClient Class
+## SPDataGovernanceSARRestApiClient Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2710,26 +2831,27 @@ Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientba
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPDataGovernanceSARRestApiClient(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **SPDataGovernanceSARRestApiClient(ClientRuntimeContext context, string authorizationHeader, string url, string userAgent)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetSPOSiteReview(SiteAccessReportEntityEnum reportEntity, SiteReviewStatus siteReviewtatus, Guid siteReviewID, Guid siteID)** | IList\<[SPDataGovernanceSiteReviewsResponse](#spdatagovernancesitereviewsresponse-class)\> |  |
-| **StartSPOSiteReview(Guid detailedSourceReportId, Guid siteId, string adminComment)** | ClientResult\<[SPDataGovernanceSARStartSiteReviewResponse](#spdatagovernancesarstartsitereviewresponse-class)\> |  |
-# SPDataGovernanceSARStartSiteReviewResponse Class
+| **GetSPOSiteReview([SiteAccessReportEntityEnum](#siteaccessreportentityenum-enum) reportEntity, [SiteReviewStatus](#sitereviewstatus-enum) siteReviewtatus, Guid siteReviewID, Guid siteID)** | IList<[SPDataGovernanceSiteReviewsResponse](#spdatagovernancesitereviewsresponse-class)> |  |
+| **StartSPOSiteReview(Guid detailedSourceReportId, Guid siteId, string adminComment)** | ClientResult<[SPDataGovernanceSARStartSiteReviewResponse](#spdatagovernancesarstartsitereviewresponse-class)> |  |
+## SPDataGovernanceSARStartSiteReviewResponse Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2742,19 +2864,20 @@ Base class: ClientValueObject
 | **SiteName** | string |  |
 | **Status** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDataGovernanceSiteReviewsResponse Class
+## SPDataGovernanceSiteReviewsResponse Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2771,19 +2894,20 @@ Base class: ClientValueObject
 | **SiteName** | string |  |
 | **Status** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDeletedContainerProperties Class
+## SPDeletedContainerProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2792,37 +2916,39 @@ Base class: ClientValueObject
 | **CreatedOn** | DateTime |  |
 | **DeletedOn** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPDeletedContainerTypeProperties Class
+## SPDeletedContainerTypeProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ContainerTypeId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOAppBillingProperties Class
+## SPOAppBillingProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2834,39 +2960,41 @@ Base class: ClientValueObject
 | **SubscriptionState** | string |  |
 | **UsageCharges** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOContainerQueryParams Class
+## SPOContainerQueryParams Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FilterByColumnsList** | IList\<[SPContainerFilterOrder](#spcontainerfilterorder-class)\> |  |
-| **OrderByColumnsList** | IList\<[SPContainerSortOrder](#spcontainersortorder-class)\> |  |
+| **FilterByColumnsList** | IList<[SPContainerFilterOrder](#spcontainerfilterorder-class)> |  |
+| **OrderByColumnsList** | IList<[SPContainerSortOrder](#spcontainersortorder-class)> |  |
 | **PagingToken** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOContentSecurityPolicyConfiguration Class
+## SPOContentSecurityPolicyConfiguration Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObjectCollection<[SPOContentSecurityPolicyEntry](#spocontentsecuritypolicyentry-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2876,7 +3004,7 @@ Base class: ClientObjectCollection<[SPOContentSecurityPolicyEntry](#spocontentse
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2886,27 +3014,28 @@ Base class: ClientObjectCollection<[SPOContentSecurityPolicyEntry](#spocontentse
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOContentSecurityPolicyConfiguration(ClientRuntimeContext context)** |  |
 | **SPOContentSecurityPolicyConfiguration(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(string source)** | void |  |
 | **Remove(string source)** | void |  |
-| **UpdateScriptSources(IList\<string\> added, IList\<string\> removed)** | void |  |
-# SPOContentSecurityPolicyEntry Class
+| **UpdateScriptSources(IList<string> added, IList<string> removed)** | void |  |
+## SPOContentSecurityPolicyEntry Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2914,19 +3043,20 @@ Base class: ClientValueObject
 | **Modified** | DateTime |  |
 | **Source** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOCopilotAgentInsightsCopilotAgentsOnSitesDetails Class
+## SPOCopilotAgentInsightsCopilotAgentsOnSitesDetails Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2942,19 +3072,20 @@ Base class: ClientValueObject
 | **Template** | string |  |
 | **URL** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOCopilotAgentInsightsReportMetadata Class
+## SPOCopilotAgentInsightsReportMetadata Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2963,19 +3094,20 @@ Base class: ClientValueObject
 | **ReportPeriodInDays** | int |  |
 | **Status** | [ReportStatus](#reportstatus-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOCopilotAgentInsightsRestApiClient Class
+## SPOCopilotAgentInsightsRestApiClient Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2988,30 +3120,31 @@ Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientba
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOCopilotAgentInsightsRestApiClient(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **SPOCopilotAgentInsightsRestApiClient(ClientRuntimeContext context, string authorizationHeader, string url, string userAgent)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateCopilotAgentInsightsReport(int reportPeriod)** | ClientResult\<[SPOCopilotAgentInsightsReportMetadata](#spocopilotagentinsightsreportmetadata-class)\> |  |
-| **GetAllCopilotAgentInsightsReportsMetadata()** | IList\<[SPOCopilotAgentInsightsReportMetadata](#spocopilotagentinsightsreportmetadata-class)\> |  |
-| **GetCopilotAgentInsightsFullReportContent(Guid reportId, string reportSubType, bool isFullDetails)** | ClientResult\<string\> |  |
-| **GetCopilotAgentsOnSitesTopDetails(Guid reportId, bool isFullDetails)** | IList\<[SPOCopilotAgentInsightsCopilotAgentsOnSitesDetails](#spocopilotagentinsightscopilotagentsonsitesdetails-class)\> |  |
-| **GetSiteDistributionsTopDetails(Guid reportId, bool isFullDetails)** | IList\<[SPOCopilotAgentInsightsSiteDistribution](#spocopilotagentinsightssitedistribution-class)\> |  |
-| **GetTopSitesDetails(Guid reportId, bool isFullDetails)** | IList\<[SPOCopilotAgentInsightsTopSitesDetails](#spocopilotagentinsightstopsitesdetails-class)\> |  |
-# SPOCopilotAgentInsightsSiteDistribution Class
+| **CreateCopilotAgentInsightsReport(int reportPeriod)** | ClientResult<[SPOCopilotAgentInsightsReportMetadata](#spocopilotagentinsightsreportmetadata-class)> |  |
+| **GetAllCopilotAgentInsightsReportsMetadata()** | IList<[SPOCopilotAgentInsightsReportMetadata](#spocopilotagentinsightsreportmetadata-class)> |  |
+| **GetCopilotAgentInsightsFullReportContent(Guid reportId, string reportSubType, bool isFullDetails)** | ClientResult<string> |  |
+| **GetCopilotAgentsOnSitesTopDetails(Guid reportId, bool isFullDetails)** | IList<[SPOCopilotAgentInsightsCopilotAgentsOnSitesDetails](#spocopilotagentinsightscopilotagentsonsitesdetails-class)> |  |
+| **GetSiteDistributionsTopDetails(Guid reportId, bool isFullDetails)** | IList<[SPOCopilotAgentInsightsSiteDistribution](#spocopilotagentinsightssitedistribution-class)> |  |
+| **GetTopSitesDetails(Guid reportId, bool isFullDetails)** | IList<[SPOCopilotAgentInsightsTopSitesDetails](#spocopilotagentinsightstopsitesdetails-class)> |  |
+## SPOCopilotAgentInsightsSiteDistribution Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3019,19 +3152,20 @@ Base class: ClientValueObject
 | **Sites** | int |  |
 | **Template** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOCopilotAgentInsightsTopSitesDetails Class
+## SPOCopilotAgentInsightsTopSitesDetails Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3045,51 +3179,54 @@ Base class: ClientValueObject
 | **Template** | string |  |
 | **URL** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOCopilotAgentInsightType Enum
+## SPOCopilotAgentInsightType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **CopilotAgentsOnSites** |  |
 | **TopSites** |  |
 | **SiteDistribution** |  |
-# SPOCopilotPromoUsage Class
+## SPOCopilotPromoUsage Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsCopilotPromoEligible** | bool |  |
 | **IsCopilotPromoStatusEnabled** | bool |  |
-| **MonthlyUsage** | IList\<[MonthlyUsage](#monthlyusage-class)\> |  |
+| **MonthlyUsage** | IList<[MonthlyUsage](#monthlyusage-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPODeletedSitePropertiesEnumerable Class
+## SPODeletedSitePropertiesEnumerable Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObjectCollection<[DeletedSiteProperties](#deletedsiteproperties-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3101,7 +3238,7 @@ Base class: ClientObjectCollection<[DeletedSiteProperties](#deletedsitepropertie
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3111,30 +3248,32 @@ Base class: ClientObjectCollection<[DeletedSiteProperties](#deletedsitepropertie
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPODeletedSitePropertiesEnumerable(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPODeletedSitePropertiesEnumerablePropertyNames Class
+## SPODeletedSitePropertiesEnumerablePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **NextStartIndex** | string |  |
 | **NextStartIndexFromSharePoint** | string |  |
-# SPOFileArchivePolicyInfo Class
+## SPOFileArchivePolicyInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3153,19 +3292,20 @@ Base class: ClientValueObject
 | **State** | string |  |
 | **WhatIfMode** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOFileArchivePolicyReportInfo Class
+## SPOFileArchivePolicyReportInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3177,19 +3317,20 @@ Base class: ClientValueObject
 | **SiteProcessedCount** | int |  |
 | **WhatIfMode** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOFileArchivePolicySiteInfo Class
+## SPOFileArchivePolicySiteInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3197,42 +3338,45 @@ Base class: ClientValueObject
 | **SiteId** | Guid |  |
 | **SiteUrl** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOFileArchivePolicyState Enum
+## SPOFileArchivePolicyState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Active** |  |
 | **Inactive** |  |
-# SPOFileArchivePolicyType Enum
+## SPOFileArchivePolicyType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **AllSites** |  |
 | **SelectedSites** |  |
 | **AllODBSites** |  |
-# SPOFileVersionBatchDeleteJobProgress Class
+## SPOFileVersionBatchDeleteJobProgress Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3258,19 +3402,20 @@ Base class: ClientValueObject
 | **VersionsProcessed** | int |  |
 | **WorkItemId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOFileVersionExpirationReportJobProgress Class
+## SPOFileVersionExpirationReportJobProgress Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3279,19 +3424,20 @@ Base class: ClientValueObject
 | **Status** | string |  |
 | **Url** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOFileVersionFileTypePolicySettings Class
+## SPOFileVersionFileTypePolicySettings Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3302,19 +3448,20 @@ Base class: ClientValueObject
 | **MajorWithMinorVersionsLimit** | int |  |
 | **Name** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOFileVersionPolicySettings Class
+## SPOFileVersionPolicySettings Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3327,30 +3474,32 @@ Base class: ClientValueObject
 | **VersioningEnabled** | bool |  |
 | **VersionPolicyFileTypeOverride** | [SPOFileVersionFileTypePolicySettings](#spofileversionfiletypepolicysettings-class)[] |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOHubSiteUserRights Enum
+## SPOHubSiteUserRights Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **Join** |  |
-# SPOInsightsReportMetadata Class
+## SPOInsightsReportMetadata Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3358,38 +3507,40 @@ Base class: ClientValueObject
 | **Id** | Guid |  |
 | **Status** | [ReportStatus](#reportstatus-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOListParameters Class
+## SPOListParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | Guid |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOM365AgentInsightsM365AgentsOnSitesDetails Class
+## SPOM365AgentInsightsM365AgentsOnSitesDetails Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3413,19 +3564,20 @@ Base class: ClientValueObject
 | **TotalAgents** | int |  |
 | **TotalRequestVolume** | long |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOM365AgentInsightsReportMetadata Class
+## SPOM365AgentInsightsReportMetadata Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3434,19 +3586,20 @@ Base class: ClientValueObject
 | **ReportPeriodInDays** | int |  |
 | **Status** | [ReportStatus](#reportstatus-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOM365AgentInsightsRestApiClient Class
+## SPOM365AgentInsightsRestApiClient Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3459,30 +3612,31 @@ Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientba
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOM365AgentInsightsRestApiClient(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **SPOM365AgentInsightsRestApiClient(ClientRuntimeContext context, string authorizationHeader, string url, string userAgent)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateM365AgentInsightsReport(int reportPeriod)** | ClientResult\<[SPOM365AgentInsightsReportMetadata](#spom365agentinsightsreportmetadata-class)\> |  |
-| **GetAllM365AgentInsightsReportsMetadata()** | IList\<[SPOM365AgentInsightsReportMetadata](#spom365agentinsightsreportmetadata-class)\> |  |
-| **GetM365AgentInsightsFullReportContent(Guid reportId, string reportSubType, bool isFullDetails)** | ClientResult\<string\> |  |
-| **GetM365AgentsOnSitesTopDetails(Guid reportId, bool isFullDetails)** | IList\<[SPOM365AgentInsightsM365AgentsOnSitesDetails](#spom365agentinsightsm365agentsonsitesdetails-class)\> |  |
-| **GetSiteDistributionsTopDetails(Guid reportId, bool isFullDetails)** | IList\<[SPOM365AgentInsightsSiteDistributionDetails](#spom365agentinsightssitedistributiondetails-class)\> |  |
-| **GetTop20AgentsTopDetails(Guid reportId, bool isFullDetails)** | IList\<[SPOM365AgentInsightsTop20AgentsDetails](#spom365agentinsightstop20agentsdetails-class)\> |  |
-# SPOM365AgentInsightsSiteDistributionDetails Class
+| **CreateM365AgentInsightsReport(int reportPeriod)** | ClientResult<[SPOM365AgentInsightsReportMetadata](#spom365agentinsightsreportmetadata-class)> |  |
+| **GetAllM365AgentInsightsReportsMetadata()** | IList<[SPOM365AgentInsightsReportMetadata](#spom365agentinsightsreportmetadata-class)> |  |
+| **GetM365AgentInsightsFullReportContent(Guid reportId, string reportSubType, bool isFullDetails)** | ClientResult<string> |  |
+| **GetM365AgentsOnSitesTopDetails(Guid reportId, bool isFullDetails)** | IList<[SPOM365AgentInsightsM365AgentsOnSitesDetails](#spom365agentinsightsm365agentsonsitesdetails-class)> |  |
+| **GetSiteDistributionsTopDetails(Guid reportId, bool isFullDetails)** | IList<[SPOM365AgentInsightsSiteDistributionDetails](#spom365agentinsightssitedistributiondetails-class)> |  |
+| **GetTop20AgentsTopDetails(Guid reportId, bool isFullDetails)** | IList<[SPOM365AgentInsightsTop20AgentsDetails](#spom365agentinsightstop20agentsdetails-class)> |  |
+## SPOM365AgentInsightsSiteDistributionDetails Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3491,19 +3645,20 @@ Base class: ClientValueObject
 | **Sites** | int |  |
 | **Template** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOM365AgentInsightsTop20AgentsDetails Class
+## SPOM365AgentInsightsTop20AgentsDetails Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3512,31 +3667,33 @@ Base class: ClientValueObject
 | **RequestVolume** | long |  |
 | **SitesAccessed** | long |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOM365AgentInsightType Enum
+## SPOM365AgentInsightType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **M365AgentsOnSites** |  |
 | **SiteDistribution** |  |
 | **Top20Agents** |  |
-# SPOMalwareFile Class
+## SPOMalwareFile Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3554,32 +3711,34 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOMalwareFile(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetMalwareFileStream()** | ClientResult\<Stream\> |  |
-# SPOMalwareFileObjectPropertyNames Class
+| **GetMalwareFileStream()** | ClientResult<Stream> |  |
+## SPOMalwareFileObjectPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **File** | string |  |
-# SPOMalwareFilePropertyNames Class
+## SPOMalwareFilePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3587,14 +3746,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **MalwareInfo** | string |  |
 | **MalwareStatus** | string |  |
 | **SiteURL** | string |  |
-# SpoOperation Class
+## SpoOperation Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3610,31 +3770,33 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SpoOperation(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SpoOperationPropertyNames Class
+## SpoOperationPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **HasTimedout** | string |  |
 | **IsComplete** | string |  |
 | **PollingInterval** | string |  |
-# SPOPortalLaunchValidationResult Class
+## SPOPortalLaunchValidationResult Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3651,17 +3813,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOPortalLaunchValidationResult(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOPortalLaunchValidationResultPropertyNames Class
+## SPOPortalLaunchValidationResultPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3669,12 +3832,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ResultType** | string |  |
 | **Warnings** | string |  |
 | **WaveSetupContent** | string |  |
-# SPOPortalLaunchValidationResultTypes Enum
+## SPOPortalLaunchValidationResultTypes Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -3683,14 +3847,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ConfirmChange** |  |
 | **Warning** |  |
 | **Failed** |  |
-# SPOPortalLaunchValidator Class
+## SPOPortalLaunchValidator Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3703,19 +3868,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOPortalLaunchValidator(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPORestrictedContentDiscoverabilityClient Class
+## SPORestrictedContentDiscoverabilityClient Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3728,28 +3894,29 @@ Base class: [SPDataGovernanceRestApiClientBase](#spdatagovernancerestapiclientba
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPORestrictedContentDiscoverabilityClient(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **SPORestrictedContentDiscoverabilityClient(ClientRuntimeContext context, string authorizationHeader, string url, string userAgent)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateRestrictedContentDiscoverabilityReport()** | ClientResult\<[SPOInsightsReportMetadata](#spoinsightsreportmetadata-class)\> |  |
-| **GetAllRestrictedContentDiscoverabilityReports()** | IList\<[SPOInsightsReportMetadata](#spoinsightsreportmetadata-class)\> |  |
-| **GetRestrictContentOrgWideSearchUsageInsightsReportContent(Guid reportId)** | IList\<[SPORestrictedContentDiscoverabilitySiteDetails](#sporestrictedcontentdiscoverabilitysitedetails-class)\> |  |
-| **GetSPODataAccessGovernanceInsightById(Guid reportId)** | ClientResult\<[SPOInsightsReportMetadata](#spoinsightsreportmetadata-class)\> |  |
-# SPORestrictedContentDiscoverabilitySiteDetails Class
+| **CreateRestrictedContentDiscoverabilityReport()** | ClientResult<[SPOInsightsReportMetadata](#spoinsightsreportmetadata-class)> |  |
+| **GetAllRestrictedContentDiscoverabilityReports()** | IList<[SPOInsightsReportMetadata](#spoinsightsreportmetadata-class)> |  |
+| **GetRestrictContentOrgWideSearchUsageInsightsReportContent(Guid reportId)** | IList<[SPORestrictedContentDiscoverabilitySiteDetails](#sporestrictedcontentdiscoverabilitysitedetails-class)> |  |
+| **GetSPODataAccessGovernanceInsightById(Guid reportId)** | ClientResult<[SPOInsightsReportMetadata](#spoinsightsreportmetadata-class)> |  |
+## SPORestrictedContentDiscoverabilitySiteDetails Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3759,25 +3926,26 @@ Base class: ClientValueObject
 | **SiteUrl** | string |  |
 | **TimeCreated** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPORestrictedSiteCreationConfiguration Class
+## SPORestrictedSiteCreationConfiguration Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **AuditOnly** | bool |  |
 | **Enabled** | bool |  |
-| **GroupConfigurations** | IDictionary\<string, string\> |  |
+| **GroupConfigurations** | IDictionary<string, string> |  |
 | **Mode** | RestrictedSiteCreationMode |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
@@ -3788,23 +3956,24 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPORestrictedSiteCreationConfiguration(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPORestrictedSiteCreationConfigurationForApps Class
+## SPORestrictedSiteCreationConfigurationForApps Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **AppConfigurations** | IDictionary\<string, string\> |  |
+| **AppConfigurations** | IDictionary<string, string> |  |
 | **AuditOnly** | bool |  |
 | **Enabled** | bool |  |
 | **Mode** | RestrictedSiteCreationMode |  |
@@ -3817,17 +3986,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPORestrictedSiteCreationConfigurationForApps(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPORestrictedSiteCreationConfigurationForAppsPropertyNames Class
+## SPORestrictedSiteCreationConfigurationForAppsPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3835,12 +4005,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **AuditOnly** | string |  |
 | **Enabled** | string |  |
 | **Mode** | string |  |
-# SPORestrictedSiteCreationConfigurationPropertyNames Class
+## SPORestrictedSiteCreationConfigurationPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3848,14 +4019,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Enabled** | string |  |
 | **GroupConfigurations** | string |  |
 | **Mode** | string |  |
-# SPOServicePrioritizationAppRegistration Class
+## SPOServicePrioritizationAppRegistration Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3864,37 +4036,39 @@ Base class: ClientValueObject
 | **PolicyId** | string |  |
 | **QuotaMultiplier** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOServicePrioritizationAppRegistrations Class
+## SPOServicePrioritizationAppRegistrations Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Registrations** | IList\<[SPOServicePrioritizationAppRegistration](#sposerviceprioritizationappregistration-class)\> |  |
+| **Registrations** | IList<[SPOServicePrioritizationAppRegistration](#sposerviceprioritizationappregistration-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOServicePrioritizationBillingPayload Class
+## SPOServicePrioritizationBillingPayload Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3910,19 +4084,20 @@ Base class: ClientValueObject
 | **Service** | string |  |
 | **Tags** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOServicePrioritizationPolicyFromTenantStore Class
+## SPOServicePrioritizationPolicyFromTenantStore Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3932,17 +4107,18 @@ Base class: ClientValueObject
 | **PolicyId** | Guid |  |
 | **ResourceGroup** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SpoSiteLockState Enum
+## SpoSiteLockState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -3950,14 +4126,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **NoAdditions** |  |
 | **ReadOnly** |  |
 | **NoAccess** |  |
-# SPOSitePropertiesEnumerable Class
+## SPOSitePropertiesEnumerable Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObjectCollection<[SiteProperties](#siteproperties-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -3969,7 +4146,7 @@ Base class: ClientObjectCollection<[SiteProperties](#siteproperties-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -3979,19 +4156,20 @@ Base class: ClientObjectCollection<[SiteProperties](#siteproperties-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOSitePropertiesEnumerable(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOSitePropertiesEnumerableFilter Class
+## SPOSitePropertiesEnumerableFilter Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4007,30 +4185,32 @@ Base class: ClientValueObject
 | **StartIndex** | string |  |
 | **Template** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOSitePropertiesEnumerablePropertyNames Class
+## SPOSitePropertiesEnumerablePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **NextStartIndex** | string |  |
 | **NextStartIndexFromSharePoint** | string |  |
-# SPOTenantCdnPolicy Class
+## SPOTenantCdnPolicy Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4045,28 +4225,30 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantCdnPolicy(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOTenantCdnPolicyPropertyNames Class
+## SPOTenantCdnPolicyPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **PolicyType** | string |  |
 | **PolicyValue** | string |  |
-# SPOTenantCdnPolicyType Enum
+## SPOTenantCdnPolicyType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -4074,26 +4256,28 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ExcludeRestrictedSiteClassifications** |  |
 | **ExcludeIfNoScriptDisabled** |  |
 | **ExcludeRestrictedSiteClassificationsFileExtensions** |  |
-# SPOTenantCdnType Enum
+## SPOTenantCdnType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Public** |  |
 | **Private** |  |
 | **None** |  |
-# SPOTenantGroupIdentityMapping Class
+## SPOTenantGroupIdentityMapping Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4111,17 +4295,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantGroupIdentityMapping(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOTenantGroupIdentityMappingPropertyNames Class
+## SPOTenantGroupIdentityMappingPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4130,14 +4315,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SourceTenantCompanyId** | string |  |
 | **TargetGroupName** | string |  |
 | **TargetGroupObjectId** | string |  |
-# SPOTenantInstance Class
+## SPOTenantInstance Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4156,17 +4342,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantInstance(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOTenantInstancePropertyNames Class
+## SPOTenantInstancePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4176,14 +4363,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **PortalUrl** | string |  |
 | **RootSiteUrl** | string |  |
 | **TenantAdminUrl** | string |  |
-# SPOTenantOdbFeature Class
+## SPOTenantOdbFeature Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4202,17 +4390,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantOdbFeature(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOTenantOdbFeaturePropertyNames Class
+## SPOTenantOdbFeaturePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4222,14 +4411,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Message** | string |  |
 | **Scope** | string |  |
 | **UserPrincipleName** | string |  |
-# SPOTenantSiteUserInvitation Class
+## SPOTenantSiteUserInvitation Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4247,17 +4437,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantSiteUserInvitation(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOTenantSiteUserInvitationPropertyNames Class
+## SPOTenantSiteUserInvitationPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4266,14 +4457,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ShareId** | string |  |
 | **SiteId** | string |  |
 | **WebId** | string |  |
-# SPOTenantUserIdentityMapping Class
+## SPOTenantUserIdentityMapping Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4292,17 +4484,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantUserIdentityMapping(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOTenantUserIdentityMappingPropertyNames Class
+## SPOTenantUserIdentityMappingPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4312,33 +4505,35 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **TargetUserPuid** | string |  |
 | **TargetUserUpn** | string |  |
 | **UserType** | string |  |
-# SPOTenantVersionPolicyImpact Class
+## SPOTenantVersionPolicyImpact Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TrimCount** | int |  |
 | **TrimStorageGB** | double |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOTenantWebTemplate Class
+## SPOTenantWebTemplate Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4350,19 +4545,20 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPOTenantWebTemplateCollection Class
+## SPOTenantWebTemplateCollection Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObjectCollection<[SPOTenantWebTemplate](#spotenantwebtemplate-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4372,7 +4568,7 @@ Base class: ClientObjectCollection<[SPOTenantWebTemplate](#spotenantwebtemplate-
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -4382,19 +4578,20 @@ Base class: ClientObjectCollection<[SPOTenantWebTemplate](#spotenantwebtemplate-
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOTenantWebTemplateCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOWebAppServicePrincipalPublic Class
+## SPOWebAppServicePrincipalPublic Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4407,13 +4604,13 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOWebAppServicePrincipalPublic(ClientRuntimeContext context)** |  |
 | **SPOWebAppServicePrincipalPublic(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -4421,14 +4618,15 @@ Base class: ClientObject
 | **GetCustomSpfx3rdPartyAppPrincipal()** | Spfx3rdPartyCustomPrincipalInfo |  |
 | **RemoveCustomSpfx3rdPartyAppPrincipal()** | void |  |
 | **UpdateCustomSpfx3rdPartyAppPrincipalClientSecret(string clientSecret)** | void |  |
-# SPSitePage Class
+## SPSitePage Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4439,19 +4637,20 @@ Base class: ClientValueObject
 | **Title** | string |  |
 | **UniqueId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPSitePageCopyJobProgress Class
+## SPSitePageCopyJobProgress Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4462,28 +4661,29 @@ Base class: ClientValueObject
 | **StatusMessage** | string |  |
 | **WorkItemId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPSyntexApplicationProperties Class
+## SPSyntexApplicationProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ApplicationId** | Guid |  |
 | **ApplicationName** | string |  |
-| **Applications** | IList\<Guid\> |  |
-| **AppOnlyPermissions** | IList\<string\> |  |
-| **CopilotEmbeddedChatHosts** | IList\<string\> |  |
-| **DelegatedPermissions** | IList\<string\> |  |
+| **Applications** | IList<Guid> |  |
+| **AppOnlyPermissions** | IList<string> |  |
+| **CopilotEmbeddedChatHosts** | IList<string> |  |
+| **DelegatedPermissions** | IList<string> |  |
 | **ItemMajorVersionLimit** | int |  |
 | **OverrideTenantSharingCapability** | bool |  |
 | **OverrideTenantSharingCapabilityNullable** | [NullableBoolean](#nullableboolean-enum) |  |
@@ -4491,19 +4691,20 @@ Base class: ClientValueObject
 | **OwningApplicationName** | string |  |
 | **SharingCapability** | [SharingCapabilities](#sharingcapabilities-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SPSyntexManagementUtilities Class
+## SPSyntexManagementUtilities Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4516,30 +4717,31 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPSyntexManagementUtilities(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CheckIfKnowledgeAgentManagementIsAllowed(ClientRuntimeContext context, Site adminSite)** | void |  |
-| **CheckIfSyntexManagementIsAllowed(ClientRuntimeContext context, Site adminSite)** | ClientResult\<[SyntexCheckManagementAllowedResponse](#syntexcheckmanagementallowedresponse-class)\> |  |
-| **ConvertKnowledgeAgentScopeToTenantSettings(ClientRuntimeContext context, KnowledgeAgentFeatureScopeValue input, string parameterName)** | ClientResult\<[SyntexFeatureScopeSettingsValues](#syntexfeaturescopesettingsvalues-class)\> |  |
-| **ConvertScopeToTenantSettings(ClientRuntimeContext context, SyntexFeatureScopeValue input, string parameterName)** | ClientResult\<[SyntexFeatureScopeSettingsValues](#syntexfeaturescopesettingsvalues-class)\> |  |
-| **GetContentCenterSiteInfoFromURL(ClientRuntimeContext context, string siteUrl)** | ClientResult\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **GetModifiedSelectedSitesList(ClientRuntimeContext context, Site adminSite, IEnumerable\<Guid\> currentSiteIds, string[] inputSiteUrls, SelectedSitesListOperations operation, string parameterName)** | ClientResult\<[SyntexGetModifiedListResponse](#syntexgetmodifiedlistresponse-class)\> |  |
-| **IsKnowledgeAgentManagementAllowed(ClientRuntimeContext context, Site adminSite)** | ClientResult\<bool\> |  |
-# SPSyntexOCRBackfillTrigger Class
+| **CheckIfSyntexManagementIsAllowed(ClientRuntimeContext context, Site adminSite)** | ClientResult<[SyntexCheckManagementAllowedResponse](#syntexcheckmanagementallowedresponse-class)> |  |
+| **ConvertKnowledgeAgentScopeToTenantSettings(ClientRuntimeContext context, [KnowledgeAgentFeatureScopeValue](#knowledgeagentfeaturescopevalue-enum) input, string parameterName)** | ClientResult<[SyntexFeatureScopeSettingsValues](#syntexfeaturescopesettingsvalues-class)> |  |
+| **ConvertScopeToTenantSettings(ClientRuntimeContext context, [SyntexFeatureScopeValue](#syntexfeaturescopevalue-enum) input, string parameterName)** | ClientResult<[SyntexFeatureScopeSettingsValues](#syntexfeaturescopesettingsvalues-class)> |  |
+| **GetContentCenterSiteInfoFromURL(ClientRuntimeContext context, string siteUrl)** | ClientResult<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **GetModifiedSelectedSitesList(ClientRuntimeContext context, Site adminSite, IEnumerable<Guid> currentSiteIds, string[] inputSiteUrls, [SelectedSitesListOperations](#selectedsiteslistoperations-enum) operation, string parameterName)** | ClientResult<[SyntexGetModifiedListResponse](#syntexgetmodifiedlistresponse-class)> |  |
+| **IsKnowledgeAgentManagementAllowed(ClientRuntimeContext context, Site adminSite)** | ClientResult<bool> |  |
+## SPSyntexOCRBackfillTrigger Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4552,24 +4754,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPSyntexOCRBackfillTrigger(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **TriggerOCRBackfillBySiteUrl(ClientRuntimeContext context, string targetSiteUrl)** | ClientResult\<bool\> |  |
-# SyntexBillingContext Class
+| **TriggerOCRBackfillBySiteUrl(ClientRuntimeContext context, string targetSiteUrl)** | ClientResult<bool> |  |
+## SyntexBillingContext Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4580,62 +4783,66 @@ Base class: ClientValueObject
 | **Location** | string |  |
 | **Updated** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SyntexCheckManagementAllowedResponse Class
+## SyntexCheckManagementAllowedResponse Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **allowedBillingOnly** | bool |  |
 | **allowedLicenseOrBilling** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SyntexConsumptionBillingActivationStatus Enum
+## SyntexConsumptionBillingActivationStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Unknown** |  |
 | **None** |  |
 | **Active** |  |
-# SyntexConsumptionBillingEnabledFeatures Enum
+## SyntexConsumptionBillingEnabledFeatures Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **DocumentUnderstanding** |  |
 | **ContentAssembly** |  |
-# SyntexFeatureScopeSettingsValues Class
+## SyntexFeatureScopeSettingsValues Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4643,87 +4850,92 @@ Base class: ClientValueObject
 | **FileName** | string |  |
 | **SiteScopingMode** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SyntexFeatureScopeValue Enum
+## SyntexFeatureScopeValue Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **NoSites** |  |
 | **AllSites** |  |
 | **SelectedSites** |  |
-# SyntexGetModifiedListResponse Class
+## SyntexGetModifiedListResponse Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **IgnoredUrlsList** | IEnumerable\<string\> |  |
-| **ModifiedSelectedSitesList** | IEnumerable\<Guid\> |  |
+| **IgnoredUrlsList** | IEnumerable<string> |  |
+| **ModifiedSelectedSitesList** | IEnumerable<Guid> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SyntexPowerAppsEnvironmentsContext Class
+## SyntexPowerAppsEnvironmentsContext Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Environments** | IEnumerable\<[PowerAppsEnvironmentContext](#powerappsenvironmentcontext-class)\> |  |
+| **Environments** | IEnumerable<[PowerAppsEnvironmentContext](#powerappsenvironmentcontext-class)> |  |
 | **TimerJobSyncDisabled** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SyntexPremiumFeatureSettings Class
+## SyntexPremiumFeatureSettings Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **SiteList** | IEnumerable\<Guid\> |  |
+| **SiteList** | IEnumerable<Guid> |  |
 | **SiteListFileName** | string |  |
 | **Status** | [SyntexSiteSpecificFeatureStatus](#syntexsitespecificfeaturestatus-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SyntexSiteSpecificFeatureStatus Enum
+## SyntexSiteSpecificFeatureStatus Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -4731,12 +4943,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Enabled** |  |
 | **EnabledWithNoSites** |  |
 | **DisabledWithNoSites** |  |
-# TeamsChannelTypeValue Enum
+## TeamsChannelTypeValue Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -4744,12 +4957,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **PrivateChannel** |  |
 | **SharedChannel** |  |
 | **StandardChannel** |  |
-# TemplateEnum Enum
+## TemplateEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -4758,14 +4972,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **CommunicationSites** |  |
 | **TeamSites** |  |
 | **OtherSites** |  |
-# Tenant Class
+## Tenant Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -4773,8 +4988,8 @@ Base class: ClientObject
 | **AIBuilderDefaultPowerAppsEnvironment** | string |  |
 | **AIBuilderEnabled** | bool |  |
 | **AIBuilderEnabledInContentCenter** | int |  |
-| **AIBuilderSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **AIBuilderSiteList** | IEnumerable\<Guid\> |  |
+| **AIBuilderSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **AIBuilderSiteList** | IEnumerable<Guid> |  |
 | **AIBuilderSiteListFileName** | string |  |
 | **AllOrganizationSecurityGroupId** | Guid |  |
 | **AllowAnonymousMeetingParticipantsToAccessWhiteboards** | SharingState |  |
@@ -4782,7 +4997,7 @@ Base class: ClientObject
 | **AllowClassicPublishingSiteCreation** | bool |  |
 | **AllowCommentsTextOnEmailEnabled** | bool |  |
 | **AllowDownloadingNonWebViewableFiles** | bool |  |
-| **AllowedDomainListForSyncClient** | IList\<Guid\> |  |
+| **AllowedDomainListForSyncClient** | IList<Guid> |  |
 | **AllowEditing** | bool |  |
 | **AllowEveryoneExceptExternalUsersClaimInPrivateSite** | bool |  |
 | **AllowFileArchive** | bool |  |
@@ -4792,8 +5007,8 @@ Base class: ClientObject
 | **AllowLegacyBrowserAuthProtocolsEnabledSetting** | bool |  |
 | **AllowLimitedAccessOnUnmanagedDevices** | bool |  |
 | **AllowOverrideForBlockUserInfoVisibility** | bool |  |
-| **AllowSelectSecurityGroupsInSPSitesList** | IList\<string\> |  |
-| **AllowSelectSGsInODBListInTenant** | IList\<string\> |  |
+| **AllowSelectSecurityGroupsInSPSitesList** | IList<string> |  |
+| **AllowSelectSGsInODBListInTenant** | IList<string> |  |
 | **AllowSensitivityLabelOnRecords** | bool |  |
 | **AllowSharingOutsideRestrictedAccessControlGroups** | bool |  |
 | **AllowWebPropertyBagUpdateWhenDenyAddAndCustomizePagesIsEnabled** | bool |  |
@@ -4807,10 +5022,10 @@ Base class: ClientObject
 | **ArchiveRedirectUrl** | string |  |
 | **AuthContextResilienceMode** | SPResilienceModeType |  |
 | **AutofillColumnsCustomModelEnabled** | bool |  |
-| **AutofillColumnsCustomModelSettings** | IEnumerable\<SyntexCustomModelSetting\> |  |
+| **AutofillColumnsCustomModelSettings** | IEnumerable<SyntexCustomModelSetting> |  |
 | **AutofillColumnsEnabled** | bool |  |
-| **AutofillColumnsSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **AutofillColumnsSiteList** | IEnumerable\<Guid\> |  |
+| **AutofillColumnsSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **AutofillColumnsSiteList** | IEnumerable<Guid> |  |
 | **AutofillColumnsSiteListFileName** | string |  |
 | **BaselineSecurityModeThirdPartyAppHPA** | BaselineSecurityModeThirdPartyAppHPASetting |  |
 | **BccExternalSharingInvitations** | bool |  |
@@ -4840,7 +5055,7 @@ Base class: ClientObject
 | **ConditionalAccessPolicyErrorHelpLink** | string |  |
 | **ContentSecurityPolicyConfigSynced** | bool |  |
 | **ContentSecurityPolicyEnforcement** | bool |  |
-| **ContentTypeSyncSiteTemplatesList** | IEnumerable\<string\> |  |
+| **ContentTypeSyncSiteTemplatesList** | IEnumerable<string> |  |
 | **CopilotSearchOptIn** | bool |  |
 | **CoreAnyoneSharingLinkMaxExpirationInDays** | int |  |
 | **CoreAnyoneSharingLinkRecommendedExpirationInDays** | int |  |
@@ -4869,8 +5084,8 @@ Base class: ClientObject
 | **DelayDenyAddAndCustomizePagesEnforcementOnClassicPublishingSites** | bool |  |
 | **DelegateRestrictedAccessControlConfiguration** | bool |  |
 | **DelegateRestrictedContentDiscoveryConfiguration** | bool |  |
-| **DenySelectSecurityGroupsInSPSitesList** | IList\<string\> |  |
-| **DenySelectSGsInODBListInTenant** | IList\<string\> |  |
+| **DenySelectSecurityGroupsInSPSitesList** | IList<string> |  |
+| **DenySelectSGsInODBListInTenant** | IList<string> |  |
 | **DisableAddToOneDrive** | bool |  |
 | **DisableBackToClassic** | bool |  |
 | **DisableCustomAppAuthentication** | bool |  |
@@ -4892,8 +5107,8 @@ Base class: ClientObject
 | **DisplayStartASiteOption** | bool |  |
 | **DocumentUnderstandingEnabled** | bool |  |
 | **DocumentUnderstandingEnabledInContentCenter** | SyntexSiteScopeContentCenterMode |  |
-| **DocumentUnderstandingSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **DocumentUnderstandingSiteList** | IEnumerable\<Guid\> |  |
+| **DocumentUnderstandingSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **DocumentUnderstandingSiteList** | IEnumerable<Guid> |  |
 | **DocumentUnderstandingSiteListFileName** | string |  |
 | **EmailAttestationEnabled** | bool |  |
 | **EmailAttestationReAuthDays** | int |  |
@@ -4919,16 +5134,16 @@ Base class: ClientObject
 | **EnableSiteArchive** | bool |  |
 | **EnableTenantRestrictionsInsights** | bool |  |
 | **EnforceRequestDigest** | bool |  |
-| **ESignatureAppList** | IEnumerable\<string\> |  |
+| **ESignatureAppList** | IEnumerable<string> |  |
 | **ESignatureEnabled** | bool |  |
-| **ESignatureSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **ESignatureSiteList** | IEnumerable\<Guid\> |  |
+| **ESignatureSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **ESignatureSiteList** | IEnumerable<Guid> |  |
 | **ESignatureSiteListFileName** | string |  |
-| **ESignatureThirdPartyProviderInfoList** | IEnumerable\<string\> |  |
-| **ESignatureThirdPartyProviderList** | IEnumerable\<string\> |  |
+| **ESignatureThirdPartyProviderInfoList** | IEnumerable<string> |  |
+| **ESignatureThirdPartyProviderList** | IEnumerable<string> |  |
 | **ESignatureThirdPartyProviderListFileName** | string |  |
 | **ExcludedBlockDownloadGroupIds** | Guid[] |  |
-| **ExcludedFileExtensionsForSyncClient** | IList\<string\> |  |
+| **ExcludedFileExtensionsForSyncClient** | IList<string> |  |
 | **ExemptNativeUsersFromTenantLevelRestricedAccessControl** | bool |  |
 | **ExpireVersionsAfterDays** | int |  |
 | **ExtendPermissionsToUnprotectedFiles** | bool |  |
@@ -4941,8 +5156,8 @@ Base class: ClientObject
 | **FileVersionPolicyXml** | string |  |
 | **FolderAnonymousLinkType** | AnonymousLinkType |  |
 | **GuestSharingGroupAllowListInTenant** | string |  |
-| **GuestSharingGroupAllowListInTenantByGroupId** | IList\<string\> |  |
-| **GuestSharingGroupAllowListInTenantByPrincipalIdentity** | IList\<string\> |  |
+| **GuestSharingGroupAllowListInTenantByGroupId** | IList<string> |  |
+| **GuestSharingGroupAllowListInTenantByPrincipalIdentity** | IList<string> |  |
 | **HardDeprecationRPSEnabled** | bool |  |
 | **HasAdminCompletedCUConfiguration** | bool |  |
 | **HasIntelligentContentServicesCapability** | bool |  |
@@ -4952,8 +5167,8 @@ Base class: ClientObject
 | **HideSyncButtonOnODB** | bool |  |
 | **IBImplicitGroupBased** | bool |  |
 | **ImageTaggingOption** | [ImageTaggingChoice](#imagetaggingchoice-enum) |  |
-| **ImageTaggingSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **ImageTaggingSiteList** | IEnumerable\<Guid\> |  |
+| **ImageTaggingSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **ImageTaggingSiteList** | IEnumerable<Guid> |  |
 | **ImageTaggingSiteListFileName** | string |  |
 | **IncludeAtAGlanceInShareEmails** | bool |  |
 | **InformationBarriersSuspension** | bool |  |
@@ -4981,8 +5196,8 @@ Base class: ClientObject
 | **IsWBFluidEnabled** | bool |  |
 | **KnowledgeAgentEnabled** | bool |  |
 | **KnowledgeAgentScopeMode** | KnowledgeAgentScopeMode |  |
-| **KnowledgeAgentSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **KnowledgeAgentSiteList** | IEnumerable\<Guid\> |  |
+| **KnowledgeAgentSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **KnowledgeAgentSiteList** | IEnumerable<Guid> |  |
 | **KnowledgeAgentSiteListFileName** | string |  |
 | **LabelMismatchEmailHelpLink** | string |  |
 | **LegacyAuthProtocolsEnabled** | bool |  |
@@ -5007,15 +5222,15 @@ Base class: ClientObject
 | **NotificationsInSharePointEnabled** | bool |  |
 | **NotifyOwnersWhenInvitationsAccepted** | bool |  |
 | **NotifyOwnersWhenItemsReshared** | bool |  |
-| **OCRAdminODBGroupList** | IEnumerable\<Guid\> |  |
-| **OCRAdminODBUserList** | IEnumerable\<Guid\> |  |
-| **OCRAdminSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **OCRAdminSiteList** | IEnumerable\<Guid\> |  |
+| **OCRAdminODBGroupList** | IEnumerable<Guid> |  |
+| **OCRAdminODBUserList** | IEnumerable<Guid> |  |
+| **OCRAdminSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **OCRAdminSiteList** | IEnumerable<Guid> |  |
 | **OCRAdminSiteListFileName** | string |  |
-| **OCRComplianceODBGroupList** | IEnumerable\<Guid\> |  |
-| **OCRComplianceODBUserList** | IEnumerable\<Guid\> |  |
-| **OCRComplianceSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **OCRComplianceSiteList** | IEnumerable\<Guid\> |  |
+| **OCRComplianceODBGroupList** | IEnumerable<Guid> |  |
+| **OCRComplianceODBUserList** | IEnumerable<Guid> |  |
+| **OCRComplianceSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **OCRComplianceSiteList** | IEnumerable<Guid> |  |
 | **OCRComplianceSiteListFileName** | string |  |
 | **OCRModeForAdminODBs** | [ObjectCharacterRecognitionMode](#objectcharacterrecognitionmode-enum) |  |
 | **OCRModeForAdminSites** | [ObjectCharacterRecognitionMode](#objectcharacterrecognitionmode-enum) |  |
@@ -5050,14 +5265,14 @@ Base class: ClientObject
 | **PermissiveBrowserFileHandlingOverride** | bool |  |
 | **PrebuiltEnabled** | bool |  |
 | **PrebuiltEnabledInContentCenter** | SyntexSiteScopeContentCenterMode |  |
-| **PrebuiltSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **PrebuiltSiteList** | IEnumerable\<Guid\> |  |
+| **PrebuiltSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **PrebuiltSiteList** | IEnumerable<Guid> |  |
 | **PrebuiltSiteListFileName** | string |  |
 | **PreventExternalUsersFromResharing** | bool |  |
 | **ProvisionSharedWithEveryoneFolder** | bool |  |
 | **PublicCdnAllowedFileTypes** | string |  |
 | **PublicCdnEnabled** | bool |  |
-| **PublicCdnOrigins** | IList\<string\> |  |
+| **PublicCdnOrigins** | IList<string> |  |
 | **RecycleBinRetentionPeriod** | int |  |
 | **ReduceTempTokenLifetimeEnabled** | bool |  |
 | **ReduceTempTokenLifetimeValue** | int |  |
@@ -5105,20 +5320,20 @@ Base class: ClientObject
 | **StreamLaunchConfigUpdateCount** | int |  |
 | **SyncPrivacyProfileProperties** | bool |  |
 | **SyntexBillingSubscriptionSettings** | [SyntexBillingContext](#syntexbillingcontext-class) |  |
-| **SyntexInternalFeatureFlags** | IDictionary\<string, bool\> |  |
+| **SyntexInternalFeatureFlags** | IDictionary<string, bool> |  |
 | **SyntexMediaAnalyticsSettings** | [SyntexPremiumFeatureSettings](#syntexpremiumfeaturesettings-class) |  |
-| **SyntexPaygFeatureActivations** | IDictionary\<string, string\> |  |
+| **SyntexPaygFeatureActivations** | IDictionary<string, string> |  |
 | **SyntexPlaybackTranscriptTranslationSettings** | [SyntexPremiumFeatureSettings](#syntexpremiumfeaturesettings-class) |  |
 | **SyntexPowerAppsEnvironmentsContext** | [SyntexPowerAppsEnvironmentsContext](#syntexpowerappsenvironmentscontext-class) |  |
 | **TaxonomyTaggingEnabled** | bool |  |
-| **TaxonomyTaggingSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **TaxonomyTaggingSiteList** | IEnumerable\<Guid\> |  |
+| **TaxonomyTaggingSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **TaxonomyTaggingSiteList** | IEnumerable<Guid> |  |
 | **TaxonomyTaggingSiteListFileName** | string |  |
 | **TenantDataLossPreventionQuarantineSettings** | TenantDataLossPreventionQuarantineSettings |  |
 | **TlsTokenBindingPolicyValue** | [SPOTlsTokenBindingPolicyValue](#spotlstokenbindingpolicyvalue-enum) |  |
 | **TranslationEnabled** | bool |  |
-| **TranslationSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **TranslationSiteList** | IEnumerable\<Guid\> |  |
+| **TranslationSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **TranslationSiteList** | IEnumerable<Guid> |  |
 | **TranslationSiteListFileName** | string |  |
 | **UniversalAnnotationDisabled** | bool |  |
 | **UnlicensedOdbActiveStorageRetentionPeriod** | int |  |
@@ -5129,8 +5344,8 @@ Base class: ClientObject
 | **ViewersCanCommentOnMediaDisabled** | bool |  |
 | **ViewInFileExplorerEnabled** | bool |  |
 | **WhoCanShareAllowListInTenant** | string |  |
-| **WhoCanShareAllowListInTenantByGroupId** | IList\<string\> |  |
-| **WhoCanShareAllowListInTenantByPrincipalIdentity** | IList\<string\> |  |
+| **WhoCanShareAllowListInTenantByGroupId** | IList<string> |  |
+| **WhoCanShareAllowListInTenantByPrincipalIdentity** | IList<string> |  |
 | **Workflow2010Disabled** | bool |  |
 | **Workflows2013State** | [Workflows2013State](#workflows2013state-enum) |  |
 | **Context** | ClientRuntimeContext |  |
@@ -5142,23 +5357,23 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Tenant(ClientRuntimeContext context)** |  |
 | **Tenant(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **ActivateApplicationBillingPolicy(string billingPolicyId)** | ClientResult\<[SPOAppBillingProperties](#spoappbillingproperties-class)\> |  |
+| **ActivateApplicationBillingPolicy(string billingPolicyId)** | ClientResult<[SPOAppBillingProperties](#spoappbillingproperties-class)> |  |
 | **AddBlockedPageCreationContentType(TemplateFileType contentType)** | void |  |
-| **AddBrandTenantFontPackage(TenantFontPackageCreationParameters tenantFontPackageCreationParams)** | [TenantFontPackage](#tenantfontpackage-class) |  |
-| **AddCompanyHomeSite(string homeSiteUrl, int order, Guid[] audiences)** | ClientResult\<TargetedSiteDetails\> |  |
-| **AddContentEventsCustomEmails(ContentEventCategory category, IList\<string\> customEmails)** | void |  |
-| **AddHomeSite(string homeSiteUrl, int order, Guid[] audiences)** | ClientResult\<TargetedSiteDetails\> |  |
-| **AddOrUpdateTenantIdentityMap(string[] mapItems)** | IList\<string\> |  |
+| **AddBrandTenantFontPackage([TenantFontPackageCreationParameters](#tenantfontpackagecreationparameters-class) tenantFontPackageCreationParams)** | [TenantFontPackage](#tenantfontpackage-class) |  |
+| **AddCompanyHomeSite(string homeSiteUrl, int order, Guid[] audiences)** | ClientResult<TargetedSiteDetails> |  |
+| **AddContentEventsCustomEmails(ContentEventCategory category, IList<string> customEmails)** | void |  |
+| **AddHomeSite(string homeSiteUrl, int order, Guid[] audiences)** | ClientResult<TargetedSiteDetails> |  |
+| **AddOrUpdateTenantIdentityMap(string[] mapItems)** | IList<string> |  |
 | **AddOrUpdateTenantSingleGroupIdentityMappingItem(Guid sourceTenantCompanyId, Guid sourceGroupObjectId, Guid targetGroupObjectId, string targetGroupName, TenantIdentityMappingGroupType groupType)** | void |  |
 | **AddOrUpdateTenantSingleUserIdentityMappingItem(Guid sourceTenantCompanyId, string sourceUserKey, string targetUserPuid, string targetUserUpn, string targetUserEmail, TenantIdentityMappingUserType userType)** | void |  |
 | **AddPreAuthAllowDenyListItemSetting(bool allowPreAuth, string newSetting)** | void |  |
@@ -5167,328 +5382,328 @@ Base class: ClientObject
 | **AddSiteDesignTask(ClientRuntimeContext context, string webUrl, Guid siteDesignId)** | [TenantSiteDesignTask](#tenantsitedesigntask-class) |  |
 | **AddSiteToFileArchivePolicy(Guid policyId, string siteUrl, bool isExcluded)** | void |  |
 | **AddSPOContainerRole(string ContainerId, string loginName, string roleName)** | void |  |
-| **AddSPORestrictedSearchAllowedList(IList\<string\> siteUrls)** | void |  |
+| **AddSPORestrictedSearchAllowedList(IList<string> siteUrls)** | void |  |
 | **AddSPOServicePrioritizationAppRegistration(Guid appId, Guid policyId, int quotaMultiplier)** | void |  |
-| **AddTenantCdnOrigin(SPOTenantCdnType cdnType, string originUrl)** | void |  |
-| **AddTenantOdbFeature(IList\<string\> userPrincipleNames, FeatureScope scope, IList\<Guid\> featureIds)** | ClientObjectList\<[SPOTenantOdbFeature](#spotenantodbfeature-class)\> |  |
-| **AddTenantSingleUserOdbFeature(string userPrincipleName, FeatureScope scope, IList\<Guid\> featureIds)** | ClientObjectList\<[SPOTenantOdbFeature](#spotenantodbfeature-class)\> |  |
-| **AddTenantTheme(string name, string themeJson)** | ClientResult\<bool\> |  |
-| **AddTenantThemeAdvanced(string name, string themeJson, bool shouldParseColorPair)** | ClientResult\<bool\> |  |
-| **AddToOrgAssetsLibAndCdn(SPOTenantCdnType cdnType, string libUrl, string thumbnailUrl)** | void |  |
-| **AddToOrgAssetsLibAndCdnV2(SPOTenantCdnType cdnType, string libUrl, string thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded)** | void |  |
-| **AddToOrgAssetsLibAndCdnWithType(SPOTenantCdnType cdnType, string libUrl, string thumbnailUrl, OrgAssetType orgAssetType)** | void |  |
-| **AddToOrgAssetsLibWithConfig(SPOTenantCdnType cdnType, string libUrl, string thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded, OrgAssetsLibraryConfigParam configParam)** | void |  |
+| **AddTenantCdnOrigin([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string originUrl)** | void |  |
+| **AddTenantOdbFeature(IList<string> userPrincipleNames, FeatureScope scope, IList<Guid> featureIds)** | ClientObjectList<[SPOTenantOdbFeature](#spotenantodbfeature-class)> |  |
+| **AddTenantSingleUserOdbFeature(string userPrincipleName, FeatureScope scope, IList<Guid> featureIds)** | ClientObjectList<[SPOTenantOdbFeature](#spotenantodbfeature-class)> |  |
+| **AddTenantTheme(string name, string themeJson)** | ClientResult<bool> |  |
+| **AddTenantThemeAdvanced(string name, string themeJson, bool shouldParseColorPair)** | ClientResult<bool> |  |
+| **AddToOrgAssetsLibAndCdn([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string libUrl, string thumbnailUrl)** | void |  |
+| **AddToOrgAssetsLibAndCdnV2([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string libUrl, string thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded)** | void |  |
+| **AddToOrgAssetsLibAndCdnWithType([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string libUrl, string thumbnailUrl, OrgAssetType orgAssetType)** | void |  |
+| **AddToOrgAssetsLibWithConfig([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string libUrl, string thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded, OrgAssetsLibraryConfigParam configParam)** | void |  |
 | **ApplyBrandFontPackageById(Guid fontPackageID, string targetWebUrl)** | void |  |
-| **ApplyListDesign(string webUrl, Guid listDesignId)** | ClientObjectList\<[TenantSiteScriptActionResult](#tenantsitescriptactionresult-class)\> |  |
-| **ApplySiteDesign(string webUrl, Guid siteDesignId)** | ClientObjectList\<[TenantSiteScriptActionResult](#tenantsitescriptactionresult-class)\> |  |
-| **ApplyTenantFileVersionPolicy(SPOFileVersionPolicySettings versionPolicy, IList\<TenantApplyFileVersionPolicyRequestAction\> tenantApplyFileVersionPolicyRequestActions)** | [SpoOperation](#spooperation-class) |  |
+| **ApplyListDesign(string webUrl, Guid listDesignId)** | ClientObjectList<[TenantSiteScriptActionResult](#tenantsitescriptactionresult-class)> |  |
+| **ApplySiteDesign(string webUrl, Guid siteDesignId)** | ClientObjectList<[TenantSiteScriptActionResult](#tenantsitescriptactionresult-class)> |  |
+| **ApplyTenantFileVersionPolicy([SPOFileVersionPolicySettings](#spofileversionpolicysettings-class) versionPolicy, IList<TenantApplyFileVersionPolicyRequestAction> tenantApplyFileVersionPolicyRequestActions)** | [SpoOperation](#spooperation-class) |  |
 | **ArchiveSiteById(Guid siteId)** | [SpoOperation](#spooperation-class) |  |
 | **ArchiveSiteByUrl(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
-| **BulkRemoveResourceAsAuthoritative(IEnumerable\<Guid\> siteIds)** | IEnumerable\<BulkInsertOperationResult\> |  |
-| **BulkSetResourceAsAuthoritative(IEnumerable\<Guid\> siteIds)** | IEnumerable\<BulkInsertOperationResult\> |  |
-| **CheckMnATenantIdentityMapCallCorrectness()** | ClientResult\<MnATenantIdentityMapCallCorrectnessCheckResult\> |  |
+| **BulkRemoveResourceAsAuthoritative(IEnumerable<Guid> siteIds)** | IEnumerable<BulkInsertOperationResult> |  |
+| **BulkSetResourceAsAuthoritative(IEnumerable<Guid> siteIds)** | IEnumerable<BulkInsertOperationResult> |  |
+| **CheckMnATenantIdentityMapCallCorrectness()** | ClientResult<MnATenantIdentityMapCallCorrectnessCheckResult> |  |
 | **ClearPreAuthAllowDenyListSettings(bool shouldClearAllowList)** | void |  |
 | **ConnectSiteToHubSite(string siteUrl, string hubSiteUrl)** | void |  |
 | **ConnectSiteToHubSiteById(string siteUrl, Guid hubSiteId)** | void |  |
-| **CopyPersonalSitePage(string sourceSiteUrl, string destinationSiteUrl, string pageName, bool deleteSourcePage)** | ClientResult\<[SPSitePageCopyJobProgress](#spsitepagecopyjobprogress-class)\> |  |
-| **CreateApplicationBillingPolicyValidation(string applicationId)** | ClientResult\<bool\> |  |
-| **CreateFileArchivePolicy(string policyName, string policyType, int monthsSinceLastAccessCriteria, string[] fileTypeCriteria, bool isWhatIfMode, string[] fileTypeExclusionCriteria)** | ClientResult\<[SPOFileArchivePolicyInfo](#spofilearchivepolicyinfo-class)\> |  |
-| **CreateGroupForSite(string siteUrl, string displayName, string alias, bool isPublic, GroupCreationParams optionalParams)** | void |  |
-| **CreateListDesign(TenantListDesignCreationInfo info)** | [TenantListDesign](#tenantlistdesign-class) |  |
+| **CopyPersonalSitePage(string sourceSiteUrl, string destinationSiteUrl, string pageName, bool deleteSourcePage)** | ClientResult<[SPSitePageCopyJobProgress](#spsitepagecopyjobprogress-class)> |  |
+| **CreateApplicationBillingPolicyValidation(string applicationId)** | ClientResult<bool> |  |
+| **CreateFileArchivePolicy(string policyName, string policyType, int monthsSinceLastAccessCriteria, string[] fileTypeCriteria, bool isWhatIfMode, string[] fileTypeExclusionCriteria)** | ClientResult<[SPOFileArchivePolicyInfo](#spofilearchivepolicyinfo-class)> |  |
+| **CreateGroupForSite(string siteUrl, string displayName, string alias, bool isPublic, [GroupCreationParams](#groupcreationparams-class) optionalParams)** | void |  |
+| **CreateListDesign([TenantListDesignCreationInfo](#tenantlistdesigncreationinfo-class) info)** | [TenantListDesign](#tenantlistdesign-class) |  |
 | **CreatePortalLaunchWaves(string portalLaunchWaveSetupString, bool isWhatIf, bool isTesting, bool changeConfirmed)** | [SPOPortalLaunchValidationResult](#spoportallaunchvalidationresult-class) |  |
-| **CreateSite(SiteCreationProperties siteCreationProperties)** | [SpoOperation](#spooperation-class) |  |
-| **CreateSiteDesign(TenantSiteDesignCreationInfo info)** | [TenantSiteDesign](#tenantsitedesign-class) |  |
-| **CreateSiteScript(TenantSiteScriptCreationInfo info)** | [TenantSiteScript](#tenantsitescript-class) |  |
-| **CreateSiteScriptPackage(TenantSiteScriptCreationInfo info)** | [TenantSiteScript](#tenantsitescript-class) |  |
-| **CreateSiteSharingReportJobForTenantAdmin(string siteUrl, string reportWebUrl, string reportFolderUrl)** | ClientResult\<string\> |  |
-| **CreateTenantCdnDefaultOrigins(SPOTenantCdnType cdnType)** | void |  |
+| **CreateSite([SiteCreationProperties](#sitecreationproperties-class) siteCreationProperties)** | [SpoOperation](#spooperation-class) |  |
+| **CreateSiteDesign([TenantSiteDesignCreationInfo](#tenantsitedesigncreationinfo-class) info)** | [TenantSiteDesign](#tenantsitedesign-class) |  |
+| **CreateSiteScript([TenantSiteScriptCreationInfo](#tenantsitescriptcreationinfo-class) info)** | [TenantSiteScript](#tenantsitescript-class) |  |
+| **CreateSiteScriptPackage([TenantSiteScriptCreationInfo](#tenantsitescriptcreationinfo-class) info)** | [TenantSiteScript](#tenantsitescript-class) |  |
+| **CreateSiteSharingReportJobForTenantAdmin(string siteUrl, string reportWebUrl, string reportFolderUrl)** | ClientResult<string> |  |
+| **CreateTenantCdnDefaultOrigins([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | void |  |
 | **DeactivateBrandCenterFeatures()** | void |  |
-| **DecodeClaim(string identifier)** | ClientResult\<string\> |  |
-| **DecodeClaims(IList\<string\> claims)** | IList\<string\> |  |
+| **DecodeClaim(string identifier)** | ClientResult<string> |  |
+| **DecodeClaims(IList<string> claims)** | IList<string> |  |
 | **DeleteSiteDesign(Guid id)** | void |  |
 | **DeleteSiteScript(Guid id)** | void |  |
 | **DeleteSPOContainerTypeById(Guid containerTypeId)** | void |  |
 | **DeleteSPOServicePrioritizationAppRegistration(Guid appId)** | void |  |
-| **DeleteSPOServicePrioritizationAppRegistrationsByPolicy(Guid policyId)** | ClientResult\<int\> |  |
+| **DeleteSPOServicePrioritizationAppRegistrationsByPolicy(Guid policyId)** | ClientResult<int> |  |
 | **DeleteTenantTheme(string name)** | void |  |
 | **DisableSpacesActivationOnSite(string siteUrl, bool disable)** | void |  |
 | **DisconnectSiteFromHubSite(string siteUrl)** | void |  |
-| **EnableCommunicationSite(string siteUrl, Guid designPackageId)** | ClientResult\<string\> |  |
-| **EncodeClaim(string identifier)** | ClientResult\<string\> |  |
-| **EncodeClaims(IList\<string\> identifiers)** | IList\<string\> |  |
-| **ExportCSVFile(int timeZoneId)** | ClientResult\<string\> |  |
+| **EnableCommunicationSite(string siteUrl, Guid designPackageId)** | ClientResult<string> |  |
+| **EncodeClaim(string identifier)** | ClientResult<string> |  |
+| **EncodeClaims(IList<string> identifiers)** | IList<string> |  |
+| **ExportCSVFile(int timeZoneId)** | ClientResult<string> |  |
 | **GetAllDeletedPersonalSitesPropertiesAllVersions(int startIndex)** | [SPODeletedSitePropertiesEnumerable](#spodeletedsitepropertiesenumerable-class) |  |
-| **GetAllGlobalThemes()** | ClientObjectList\<[ThemeProperties](#themeproperties-class)\> |  |
-| **GetAllOutOfBoxSiteTemplateSettings()** | IList\<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)\> |  |
-| **GetAllPortalLaunchWaves()** | ClientResult\<string\> |  |
-| **GetAllSPOContainersFromAdminList(SPOContainerQueryParams queryParams)** | ClientResult\<[SPContainerCollection](#spcontainercollection-class)\> |  |
-| **GetAllTenantThemes()** | ClientObjectList\<[ThemeProperties](#themeproperties-class)\> |  |
-| **GetAppErrors(Guid productId, DateTime timeStart, DateTime timeEnd)** | ClientObjectList\<[AppErrorEntry](#apperrorentry-class)\> |  |
-| **GetAppInfoByName(string name)** | ClientObjectList\<[AppInfo](#appinfo-class)\> |  |
-| **GetAppInfoByProductId(Guid productId)** | ClientObjectList\<[AppInfo](#appinfo-class)\> |  |
-| **GetAuthoritativeResources()** | IEnumerable\<AuthoritativeResourceProperties\> |  |
-| **GetBaselineSecurityModePreAuthSettings()** | ClientResult\<string\> |  |
-| **GetBillingPolicyIdForApp(Guid applicationId)** | ClientResult\<string\> |  |
-| **GetBlockedPageCreationContentTypes()** | IList\<TemplateFileType\> |  |
+| **GetAllGlobalThemes()** | ClientObjectList<[ThemeProperties](#themeproperties-class)> |  |
+| **GetAllOutOfBoxSiteTemplateSettings()** | IList<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)> |  |
+| **GetAllPortalLaunchWaves()** | ClientResult<string> |  |
+| **GetAllSPOContainersFromAdminList([SPOContainerQueryParams](#spocontainerqueryparams-class) queryParams)** | ClientResult<[SPContainerCollection](#spcontainercollection-class)> |  |
+| **GetAllTenantThemes()** | ClientObjectList<[ThemeProperties](#themeproperties-class)> |  |
+| **GetAppErrors(Guid productId, DateTime timeStart, DateTime timeEnd)** | ClientObjectList<[AppErrorEntry](#apperrorentry-class)> |  |
+| **GetAppInfoByName(string name)** | ClientObjectList<[AppInfo](#appinfo-class)> |  |
+| **GetAppInfoByProductId(Guid productId)** | ClientObjectList<[AppInfo](#appinfo-class)> |  |
+| **GetAuthoritativeResources()** | IEnumerable<AuthoritativeResourceProperties> |  |
+| **GetBaselineSecurityModePreAuthSettings()** | ClientResult<string> |  |
+| **GetBillingPolicyIdForApp(Guid applicationId)** | ClientResult<string> |  |
+| **GetBlockedPageCreationContentTypes()** | IList<TemplateFileType> |  |
 | **GetBrandTenantFontPackageById(Guid fontPackageID)** | [TenantFontPackage](#tenantfontpackage-class) |  |
-| **GetBrandTenantFontPackages()** | ClientObjectList\<[TenantFontPackage](#tenantfontpackage-class)\> |  |
-| **GetContainerTypeExists(SPContainerTypeBillingClassification billingType)** | ClientResult\<bool\> |  |
-| **GetContentEventCategories()** | IList\<string\> |  |
-| **GetContentEventsCustomEmails(ContentEventCategory category)** | IList\<SPContentEventsCustomEmailProperty\> |  |
+| **GetBrandTenantFontPackages()** | ClientObjectList<[TenantFontPackage](#tenantfontpackage-class)> |  |
+| **GetContainerTypeExists([SPContainerTypeBillingClassification](#spcontainertypebillingclassification-enum) billingType)** | ClientResult<bool> |  |
+| **GetContentEventCategories()** | IList<string> |  |
+| **GetContentEventsCustomEmails(ContentEventCategory category)** | IList<SPContentEventsCustomEmailProperty> |  |
 | **GetContentSecurityPolicy()** | [SPOContentSecurityPolicyConfiguration](#spocontentsecuritypolicyconfiguration-class) |  |
-| **GetCopilotPromoOptInStatus()** | ClientResult\<bool\> |  |
-| **GetCustomCdnSiteCollectionApps(string siteUrl)** | ClientObjectList\<[CustomCdnSiteCollectionAppInfo](#customcdnsitecollectionappinfo-class)\> |  |
-| **GetCustomCdnTenantApps()** | ClientObjectList\<[CustomCdnTenantAppInfo](#customcdntenantappinfo-class)\> |  |
-| **GetCustomFontsMinorVersion(string libUrl)** | ClientResult\<int\> |  |
+| **GetCopilotPromoOptInStatus()** | ClientResult<bool> |  |
+| **GetCustomCdnSiteCollectionApps(string siteUrl)** | ClientObjectList<[CustomCdnSiteCollectionAppInfo](#customcdnsitecollectionappinfo-class)> |  |
+| **GetCustomCdnTenantApps()** | ClientObjectList<[CustomCdnTenantAppInfo](#customcdntenantappinfo-class)> |  |
+| **GetCustomFontsMinorVersion(string libUrl)** | ClientResult<int> |  |
 | **GetDeletedPersonalSitePropertiesAllVersions(string url)** | [SPODeletedSitePropertiesEnumerable](#spodeletedsitepropertiesenumerable-class) |  |
 | **GetDeletedSiteProperties(int startIndex)** | [SPODeletedSitePropertiesEnumerable](#spodeletedsitepropertiesenumerable-class) |  |
 | **GetDeletedSitePropertiesByUrl(string siteUrl)** | [DeletedSiteProperties](#deletedsiteproperties-class) |  |
 | **GetDeletedSitePropertiesFromSharePoint(string startIndex)** | [SPODeletedSitePropertiesEnumerable](#spodeletedsitepropertiesenumerable-class) |  |
-| **GetFileArchivePolicies(Guid policyId)** | ClientResult\<[SPOFileArchivePolicyInfo](#spofilearchivepolicyinfo-class)[]\> |  |
-| **GetFileArchivePolicyReports(Guid policyId)** | ClientResult\<[SPOFileArchivePolicyReportInfo](#spofilearchivepolicyreportinfo-class)[]\> |  |
-| **GetFileArchivePolicySites(Guid policyId)** | ClientResult\<[SPOFileArchivePolicySiteInfo](#spofilearchivepolicysiteinfo-class)[]\> |  |
-| **GetFileRequestBrandingProfiles()** | ClientResult\<FileRequestBrandingAssetConfig\> |  |
+| **GetFileArchivePolicies(Guid policyId)** | ClientResult<[SPOFileArchivePolicyInfo](#spofilearchivepolicyinfo-class)[]> |  |
+| **GetFileArchivePolicyReports(Guid policyId)** | ClientResult<[SPOFileArchivePolicyReportInfo](#spofilearchivepolicyreportinfo-class)[]> |  |
+| **GetFileArchivePolicySites(Guid policyId)** | ClientResult<[SPOFileArchivePolicySiteInfo](#spofilearchivepolicysiteinfo-class)[]> |  |
+| **GetFileRequestBrandingProfiles()** | ClientResult<FileRequestBrandingAssetConfig> |  |
 | **GetFileSensitivityLabelInfo(string fileUrl)** | [FileSensitivityLabelInfo](#filesensitivitylabelinfo-class) |  |
-| **GetFileVersionBatchDeleteJobProgress(string siteUrl)** | ClientResult\<string\> |  |
-| **GetFileVersionBatchDeleteJobProgressForLibrary(string siteUrl, SPOListParameters listParams)** | ClientResult\<[SPOFileVersionBatchDeleteJobProgress](#spofileversionbatchdeletejobprogress-class)\> |  |
-| **GetFileVersionExpirationReportJobProgress(string siteUrl, string reportUrl)** | ClientResult\<string\> |  |
-| **GetFileVersionExpirationReportJobProgressForLibrary(string siteUrl, SPOListParameters listParams, string reportUrl)** | ClientResult\<[SPOFileVersionExpirationReportJobProgress](#spofileversionexpirationreportjobprogress-class)\> |  |
-| **GetFileVersionPolicyForLibrary(string siteUrl, SPOListParameters listParams)** | ClientResult\<[SPOFileVersionPolicySettings](#spofileversionpolicysettings-class)\> |  |
+| **GetFileVersionBatchDeleteJobProgress(string siteUrl)** | ClientResult<string> |  |
+| **GetFileVersionBatchDeleteJobProgressForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams)** | ClientResult<[SPOFileVersionBatchDeleteJobProgress](#spofileversionbatchdeletejobprogress-class)> |  |
+| **GetFileVersionExpirationReportJobProgress(string siteUrl, string reportUrl)** | ClientResult<string> |  |
+| **GetFileVersionExpirationReportJobProgressForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams, string reportUrl)** | ClientResult<[SPOFileVersionExpirationReportJobProgress](#spofileversionexpirationreportjobprogress-class)> |  |
+| **GetFileVersionPolicyForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams)** | ClientResult<[SPOFileVersionPolicySettings](#spofileversionpolicysettings-class)> |  |
 | **GetGlobalTheme(string name)** | [ThemeProperties](#themeproperties-class) |  |
-| **GetHiddenBuiltInDesignPackages(ClientRuntimeContext context)** | ClientResult\<DesignPackageType\> |  |
-| **GetHomeSites()** | IList\<HomeSitesDetails\> |  |
-| **GetHomeSitesDetails()** | IList\<HomeSitesDetails\> |  |
+| **GetHiddenBuiltInDesignPackages(ClientRuntimeContext context)** | ClientResult<DesignPackageType> |  |
+| **GetHomeSites()** | IList<HomeSitesDetails> |  |
+| **GetHomeSitesDetails()** | IList<HomeSitesDetails> |  |
 | **GetHubSitePropertiesById(Guid hubSiteId)** | [HubSiteProperties](#hubsiteproperties-class) |  |
 | **GetHubSitePropertiesByUrl(string siteUrl)** | [HubSiteProperties](#hubsiteproperties-class) |  |
-| **GetHubSitesProperties()** | ClientObjectList\<[HubSiteProperties](#hubsiteproperties-class)\> |  |
-| **GetIdleSessionSignOutForUnmanagedDevices()** | ClientResult\<string\> |  |
-| **GetKnowledgeHubSite()** | ClientResult\<string\> |  |
-| **GetLandingSites(string userId)** | IList\<TargetedSiteDetails\> |  |
+| **GetHubSitesProperties()** | ClientObjectList<[HubSiteProperties](#hubsiteproperties-class)> |  |
+| **GetIdleSessionSignOutForUnmanagedDevices()** | ClientResult<string> |  |
+| **GetKnowledgeHubSite()** | ClientResult<string> |  |
+| **GetLandingSites(string userId)** | IList<TargetedSiteDetails> |  |
 | **GetListDesign(ClientRuntimeContext context, Guid id)** | [TenantListDesign](#tenantlistdesign-class) |  |
-| **GetListDesigns()** | ClientObjectList\<[TenantListDesign](#tenantlistdesign-class)\> |  |
+| **GetListDesigns()** | ClientObjectList<[TenantListDesign](#tenantlistdesign-class)> |  |
 | **GetMalwareInfectedFileInfo(string fileUri)** | [SPOMalwareFile](#spomalwarefile-class) |  |
-| **GetManageVersionPolicyJobProgress(string siteUrl)** | ClientResult\<string\> |  |
-| **GetMySiteHostUrl()** | ClientResult\<string\> |  |
-| **GetOrgAssets()** | ClientResult\<OrgAssets\> |  |
-| **GetOrgNewsSites()** | IEnumerable\<string\> |  |
-| **GetOrgRelationTargetGroupManagedPath(string targetMySiteHostUrl)** | ClientResult\<string\> |  |
-| **GetOutOfBoxFontPackageSettingsString()** | ClientResult\<string\> |  |
-| **GetOutOfBoxSiteTemplateSettings(ClientRuntimeContext context, Guid id)** | ClientResult\<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)\> |  |
-| **GetPersonalSiteUrl(string userPrincipalName)** | ClientResult\<string\> |  |
-| **GetPortalLaunchWaves(string siteUrl)** | ClientResult\<string\> |  |
-| **GetPreAuthSettings()** | ClientResult\<string\> |  |
+| **GetManageVersionPolicyJobProgress(string siteUrl)** | ClientResult<string> |  |
+| **GetMySiteHostUrl()** | ClientResult<string> |  |
+| **GetOrgAssets()** | ClientResult<OrgAssets> |  |
+| **GetOrgNewsSites()** | IEnumerable<string> |  |
+| **GetOrgRelationTargetGroupManagedPath(string targetMySiteHostUrl)** | ClientResult<string> |  |
+| **GetOutOfBoxFontPackageSettingsString()** | ClientResult<string> |  |
+| **GetOutOfBoxSiteTemplateSettings(ClientRuntimeContext context, Guid id)** | ClientResult<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)> |  |
+| **GetPersonalSiteUrl(string userPrincipalName)** | ClientResult<string> |  |
+| **GetPortalLaunchWaves(string siteUrl)** | ClientResult<string> |  |
+| **GetPreAuthSettings()** | ClientResult<string> |  |
 | **GetRestrictedSiteCreation()** | [SPORestrictedSiteCreationConfiguration](#sporestrictedsitecreationconfiguration-class) |  |
 | **GetRestrictedSiteCreationForApps()** | [SPORestrictedSiteCreationConfigurationForApps](#sporestrictedsitecreationconfigurationforapps-class) |  |
-| **GetRestrictedSiteCreationForAppsBySiteType(RestrictedSiteCreationSiteType siteType)** | IList\<Guid\> |  |
-| **GetRestrictedSiteCreationForSiteType(RestrictedSiteCreationSiteType siteType)** | ClientResult\<string\> |  |
-| **GetRootSiteUrl()** | ClientResult\<string\> |  |
-| **GetSharePointSettingData(SharePointTenantSettingCategory category)** | IList\<[SettingDataProperty](#settingdataproperty-class)\> |  |
+| **GetRestrictedSiteCreationForAppsBySiteType(RestrictedSiteCreationSiteType siteType)** | IList<Guid> |  |
+| **GetRestrictedSiteCreationForSiteType(RestrictedSiteCreationSiteType siteType)** | ClientResult<string> |  |
+| **GetRootSiteUrl()** | ClientResult<string> |  |
+| **GetSharePointSettingData([SharePointTenantSettingCategory](#sharepointtenantsettingcategory-enum) category)** | IList<[SettingDataProperty](#settingdataproperty-class)> |  |
 | **GetSiteByUrl(string url)** | Site |  |
 | **GetSiteDesign(ClientRuntimeContext context, Guid id)** | [TenantSiteDesign](#tenantsitedesign-class) |  |
-| **GetSiteDesignRights(ClientRuntimeContext context, Guid id)** | ClientObjectList\<[TenantSiteDesignPrincipal](#tenantsitedesignprincipal-class)\> |  |
-| **GetSiteDesignRun(string webUrl, Guid siteDesignId)** | ClientObjectList\<[TenantSiteDesignRun](#tenantsitedesignrun-class)\> |  |
-| **GetSiteDesignRunStatus(Guid siteId, Guid webId, Guid runId)** | ClientObjectList\<[TenantSiteScriptActionStatus](#tenantsitescriptactionstatus-class)\> |  |
-| **GetSiteDesigns()** | ClientObjectList\<[TenantSiteDesign](#tenantsitedesign-class)\> |  |
+| **GetSiteDesignRights(ClientRuntimeContext context, Guid id)** | ClientObjectList<[TenantSiteDesignPrincipal](#tenantsitedesignprincipal-class)> |  |
+| **GetSiteDesignRun(string webUrl, Guid siteDesignId)** | ClientObjectList<[TenantSiteDesignRun](#tenantsitedesignrun-class)> |  |
+| **GetSiteDesignRunStatus(Guid siteId, Guid webId, Guid runId)** | ClientObjectList<[TenantSiteScriptActionStatus](#tenantsitescriptactionstatus-class)> |  |
+| **GetSiteDesigns()** | ClientObjectList<[TenantSiteDesign](#tenantsitedesign-class)> |  |
 | **GetSiteDesignTask(ClientRuntimeContext context, Guid id)** | [TenantSiteDesignTask](#tenantsitedesigntask-class) |  |
-| **GetSiteDesignTasks(string webUrl)** | ClientObjectList\<[TenantSiteDesignTask](#tenantsitedesigntask-class)\> |  |
-| **GetSitePageCopyJobProgress(string destinationSiteUrl, Guid workItemId)** | ClientResult\<[SPSitePageCopyJobProgress](#spsitepagecopyjobprogress-class)\> |  |
+| **GetSiteDesignTasks(string webUrl)** | ClientObjectList<[TenantSiteDesignTask](#tenantsitedesigntask-class)> |  |
+| **GetSitePageCopyJobProgress(string destinationSiteUrl, Guid workItemId)** | ClientResult<[SPSitePageCopyJobProgress](#spsitepagecopyjobprogress-class)> |  |
 | **GetSiteProperties(int startIndex, bool includeDetail)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
 | **GetSitePropertiesByFilter(string filter, int startIndex, bool includeDetail)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
 | **GetSitePropertiesBySiteId(Guid siteId, bool includeDetail)** | [SiteProperties](#siteproperties-class) |  |
 | **GetSitePropertiesByUrl(string url, bool includeDetail)** | [SiteProperties](#siteproperties-class) |  |
 | **GetSitePropertiesFromSharePoint(string startIndex, bool includeDetail)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
 | **GetSitePropertiesFromSharePointByFilter(string filter, string startIndex, bool includeDetail)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
-| **GetSitePropertiesFromSharePointByFilters(SPOSitePropertiesEnumerableFilter speFilter)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
+| **GetSitePropertiesFromSharePointByFilters([SPOSitePropertiesEnumerableFilter](#spositepropertiesenumerablefilter-class) speFilter)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
 | **GetSiteScript(ClientRuntimeContext context, Guid id)** | [TenantSiteScript](#tenantsitescript-class) |  |
-| **GetSiteScriptFromList(ClientRuntimeContext context, string listUrl)** | ClientResult\<string\> |  |
-| **GetSiteScriptFromSite(string webUrl, TenantSiteScriptSerializationInfo info)** | ClientResult\<[TenantSiteScriptSerializationResult](#tenantsitescriptserializationresult-class)\> |  |
-| **GetSiteScriptPackageFile(Guid id)** | ClientResult\<Stream\> |  |
-| **GetSiteScriptPackageFromSite(string webUrl, TenantSiteScriptSerializationInfo info)** | ClientResult\<[TenantSiteScriptSerializationResult](#tenantsitescriptserializationresult-class)\> |  |
-| **GetSiteScripts()** | ClientObjectList\<[TenantSiteScript](#tenantsitescript-class)\> |  |
-| **GetSortedSPOContainersByApplicationId(Guid owningApplicationId, bool ascending, bool paged, string pagingToken, SPContainerArchiveStatusFilterProperties archiveStatus)** | ClientResult\<[SPContainerCollection](#spcontainercollection-class)\> |  |
-| **GetSPHSiteUrl()** | ClientResult\<string\> |  |
+| **GetSiteScriptFromList(ClientRuntimeContext context, string listUrl)** | ClientResult<string> |  |
+| **GetSiteScriptFromSite(string webUrl, [TenantSiteScriptSerializationInfo](#tenantsitescriptserializationinfo-class) info)** | ClientResult<[TenantSiteScriptSerializationResult](#tenantsitescriptserializationresult-class)> |  |
+| **GetSiteScriptPackageFile(Guid id)** | ClientResult<Stream> |  |
+| **GetSiteScriptPackageFromSite(string webUrl, [TenantSiteScriptSerializationInfo](#tenantsitescriptserializationinfo-class) info)** | ClientResult<[TenantSiteScriptSerializationResult](#tenantsitescriptserializationresult-class)> |  |
+| **GetSiteScripts()** | ClientObjectList<[TenantSiteScript](#tenantsitescript-class)> |  |
+| **GetSortedSPOContainersByApplicationId(Guid owningApplicationId, bool ascending, bool paged, string pagingToken, [SPContainerArchiveStatusFilterProperties](#spcontainerarchivestatusfilterproperties-enum) archiveStatus)** | ClientResult<[SPContainerCollection](#spcontainercollection-class)> |  |
+| **GetSPHSiteUrl()** | ClientResult<string> |  |
 | **GetSPOAllWebTemplates(string cultureName, int compatibilityLevel)** | [SPOTenantWebTemplateCollection](#spotenantwebtemplatecollection-class) |  |
-| **GetSPOAppBillingPolicies()** | IList\<[SPOAppBillingProperties](#spoappbillingproperties-class)\> |  |
-| **GetSPOContainerByContainerId(string containerId)** | ClientResult\<[SPContainerProperties](#spcontainerproperties-class)\> |  |
-| **GetSPOContainerByContainerSiteUrl(string containerSiteUrl)** | ClientResult\<[SPContainerProperties](#spcontainerproperties-class)\> |  |
-| **GetSPOContainersByApplicationId(Guid owningApplicationId, bool paged, string pagingToken, SPContainerArchiveStatusFilterProperties archiveStatus)** | ClientResult\<[SPContainerCollection](#spcontainercollection-class)\> |  |
-| **GetSPOContainerTypeById(Guid containerTypeId, SPContainerTypeTenantType containerTenantType)** | ClientResult\<[SPContainerTypeProperties](#spcontainertypeproperties-class)\> |  |
-| **GetSPOContainerTypeConfigurationByContainerTypeId(Guid containerTypeId)** | ClientResult\<[SPContainerTypeConfigurationProperties](#spcontainertypeconfigurationproperties-class)\> |  |
-| **GetSPOContainerTypes(SPContainerTypeTenantType containerTenantType)** | IList\<[SPContainerTypeProperties](#spcontainertypeproperties-class)\> |  |
-| **GetSPOCopilotPromoUsageStatistics()** | ClientResult\<[SPOCopilotPromoUsage](#spocopilotpromousage-class)\> |  |
-| **GetSPOCrossTenantContentMoveState(MnAWorkManagerContentType workManagerContentType, string partnerHostUrl, string sourceContentKey, Guid siteMoveId, int mnAMoveState, int mnAMoveDirection, uint limit, DateTime moveStartTime, DateTime moveEndTime, OrgRelationRole partnerRole)** | ClientResult\<string\> |  |
-| **GetSPOCrossTenantLongFilePathsForSiteRename(string oldUrl, string newUrl)** | IList\<string\> |  |
-| **GetSPODeletedContainers()** | IList\<[SPDeletedContainerProperties](#spdeletedcontainerproperties-class)\> |  |
-| **GetSPORestrictedSearchAllowedList()** | IList\<string\> |  |
-| **GetSPORestrictedSearchMode()** | ClientResult\<[RestrictedSearchMode](#restrictedsearchmode-enum)\> |  |
-| **GetSPOServicePrioritizationAppRegistrations()** | ClientResult\<[SPOServicePrioritizationAppRegistrations](#sposerviceprioritizationappregistrations-class)\> |  |
-| **GetSPOServicePrioritizationAppRegistrationsByPolicy(Guid policyId)** | ClientResult\<[SPOServicePrioritizationAppRegistrations](#sposerviceprioritizationappregistrations-class)\> |  |
-| **GetSPOServicePrioritizationBillingPayload(string billingPolicyId, Guid azureSubscriptionId, string resourceGroup, string azureRegion, string friendlyName)** | ClientResult\<[SPOServicePrioritizationBillingPayload](#sposerviceprioritizationbillingpayload-class)\> |  |
-| **GetSPOServicePrioritizationBillingPolicies()** | IList\<[SPOServicePrioritizationPolicyFromTenantStore](#sposerviceprioritizationpolicyfromtenantstore-class)\> |  |
-| **GetSPOStructuralNavigationCacheSiteState(string siteUrl)** | ClientResult\<bool\> |  |
-| **GetSPOStructuralNavigationCacheWebState(string webUrl)** | ClientResult\<bool\> |  |
-| **GetSPOSyntexApplications()** | IList\<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)\> |  |
-| **GetSPOSyntexConsumingApplications(Guid owningApplicationId, Guid applicationId)** | ClientResult\<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)\> |  |
+| **GetSPOAppBillingPolicies()** | IList<[SPOAppBillingProperties](#spoappbillingproperties-class)> |  |
+| **GetSPOContainerByContainerId(string containerId)** | ClientResult<[SPContainerProperties](#spcontainerproperties-class)> |  |
+| **GetSPOContainerByContainerSiteUrl(string containerSiteUrl)** | ClientResult<[SPContainerProperties](#spcontainerproperties-class)> |  |
+| **GetSPOContainersByApplicationId(Guid owningApplicationId, bool paged, string pagingToken, [SPContainerArchiveStatusFilterProperties](#spcontainerarchivestatusfilterproperties-enum) archiveStatus)** | ClientResult<[SPContainerCollection](#spcontainercollection-class)> |  |
+| **GetSPOContainerTypeById(Guid containerTypeId, [SPContainerTypeTenantType](#spcontainertypetenanttype-enum) containerTenantType)** | ClientResult<[SPContainerTypeProperties](#spcontainertypeproperties-class)> |  |
+| **GetSPOContainerTypeConfigurationByContainerTypeId(Guid containerTypeId)** | ClientResult<[SPContainerTypeConfigurationProperties](#spcontainertypeconfigurationproperties-class)> |  |
+| **GetSPOContainerTypes([SPContainerTypeTenantType](#spcontainertypetenanttype-enum) containerTenantType)** | IList<[SPContainerTypeProperties](#spcontainertypeproperties-class)> |  |
+| **GetSPOCopilotPromoUsageStatistics()** | ClientResult<[SPOCopilotPromoUsage](#spocopilotpromousage-class)> |  |
+| **GetSPOCrossTenantContentMoveState(MnAWorkManagerContentType workManagerContentType, string partnerHostUrl, string sourceContentKey, Guid siteMoveId, int mnAMoveState, int mnAMoveDirection, uint limit, DateTime moveStartTime, DateTime moveEndTime, OrgRelationRole partnerRole)** | ClientResult<string> |  |
+| **GetSPOCrossTenantLongFilePathsForSiteRename(string oldUrl, string newUrl)** | IList<string> |  |
+| **GetSPODeletedContainers()** | IList<[SPDeletedContainerProperties](#spdeletedcontainerproperties-class)> |  |
+| **GetSPORestrictedSearchAllowedList()** | IList<string> |  |
+| **GetSPORestrictedSearchMode()** | ClientResult<[RestrictedSearchMode](#restrictedsearchmode-enum)> |  |
+| **GetSPOServicePrioritizationAppRegistrations()** | ClientResult<[SPOServicePrioritizationAppRegistrations](#sposerviceprioritizationappregistrations-class)> |  |
+| **GetSPOServicePrioritizationAppRegistrationsByPolicy(Guid policyId)** | ClientResult<[SPOServicePrioritizationAppRegistrations](#sposerviceprioritizationappregistrations-class)> |  |
+| **GetSPOServicePrioritizationBillingPayload(string billingPolicyId, Guid azureSubscriptionId, string resourceGroup, string azureRegion, string friendlyName)** | ClientResult<[SPOServicePrioritizationBillingPayload](#sposerviceprioritizationbillingpayload-class)> |  |
+| **GetSPOServicePrioritizationBillingPolicies()** | IList<[SPOServicePrioritizationPolicyFromTenantStore](#sposerviceprioritizationpolicyfromtenantstore-class)> |  |
+| **GetSPOStructuralNavigationCacheSiteState(string siteUrl)** | ClientResult<bool> |  |
+| **GetSPOStructuralNavigationCacheWebState(string webUrl)** | ClientResult<bool> |  |
+| **GetSPOSyntexApplications()** | IList<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)> |  |
+| **GetSPOSyntexConsumingApplications(Guid owningApplicationId, Guid applicationId)** | ClientResult<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)> |  |
 | **GetSPOTenantAllWebTemplates()** | [SPOTenantWebTemplateCollection](#spotenantwebtemplatecollection-class) |  |
-| **GetSPOTenantOrgRelationAll()** | ClientResult\<string\> |  |
-| **GetSPOTenantOrgRelationByPartner(string partnerMySiteHostUrl)** | ClientResult\<string\> |  |
-| **GetSPOTenantOrgRelationByScenario(OrgRelationScenario scenario, OrgRelationRole partnerRole)** | ClientResult\<string\> |  |
-| **GetSPOTenantSiteUserInvitations(string siteUrl, string emailAddress)** | ClientObjectList\<[SPOTenantSiteUserInvitation](#spotenantsiteuserinvitation-class)\> |  |
+| **GetSPOTenantOrgRelationAll()** | ClientResult<string> |  |
+| **GetSPOTenantOrgRelationByPartner(string partnerMySiteHostUrl)** | ClientResult<string> |  |
+| **GetSPOTenantOrgRelationByScenario(OrgRelationScenario scenario, OrgRelationRole partnerRole)** | ClientResult<string> |  |
+| **GetSPOTenantSiteUserInvitations(string siteUrl, string emailAddress)** | ClientObjectList<[SPOTenantSiteUserInvitation](#spotenantsiteuserinvitation-class)> |  |
 | **GetSPOTenantWebTemplates(uint localeId, int compatibilityLevel)** | [SPOTenantWebTemplateCollection](#spotenantwebtemplatecollection-class) |  |
 | **GetSPOWebTemplatesAllowedForArchiving()** | [SPOTenantWebTemplateCollection](#spotenantwebtemplatecollection-class) |  |
-| **GetSPSitePages(string siteUrl)** | IList\<[SPSitePage](#spsitepage-class)\> |  |
-| **GetTargetedSitesDetails()** | IList\<TargetedSiteDetails\> |  |
-| **GetTargetedSitesDetailsByUserId(string userId)** | IList\<TargetedSiteDetails\> |  |
-| **GetTenantApplyFileVersionPolicyJobProgress()** | ClientResult\<string\> |  |
-| **GetTenantCdnEnabled(SPOTenantCdnType cdnType)** | ClientResult\<bool\> |  |
-| **GetTenantCdnOrigins(SPOTenantCdnType cdnType)** | IList\<string\> |  |
-| **GetTenantCdnPolicies(SPOTenantCdnType cdnType)** | IList\<string\> |  |
-| **GetTenantGroupIdentityMappingItem(TenantIdentityMappingGroupField field, string value)** | ClientObjectList\<[SPOTenantGroupIdentityMapping](#spotenantgroupidentitymapping-class)\> |  |
-| **GetTenantInstances()** | ClientObjectList\<[SPOTenantInstance](#spotenantinstance-class)\> |  |
+| **GetSPSitePages(string siteUrl)** | IList<[SPSitePage](#spsitepage-class)> |  |
+| **GetTargetedSitesDetails()** | IList<TargetedSiteDetails> |  |
+| **GetTargetedSitesDetailsByUserId(string userId)** | IList<TargetedSiteDetails> |  |
+| **GetTenantApplyFileVersionPolicyJobProgress()** | ClientResult<string> |  |
+| **GetTenantCdnEnabled([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | ClientResult<bool> |  |
+| **GetTenantCdnOrigins([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | IList<string> |  |
+| **GetTenantCdnPolicies([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | IList<string> |  |
+| **GetTenantGroupIdentityMappingItem(TenantIdentityMappingGroupField field, string value)** | ClientObjectList<[SPOTenantGroupIdentityMapping](#spotenantgroupidentitymapping-class)> |  |
+| **GetTenantInstances()** | ClientObjectList<[SPOTenantInstance](#spotenantinstance-class)> |  |
 | **GetTenantTheme(string name)** | [ThemeProperties](#themeproperties-class) |  |
-| **GetTenantUserIdentityMappingItem(TenantIdentityMappingUserField field, string value)** | ClientObjectList\<[SPOTenantUserIdentityMapping](#spotenantuseridentitymapping-class)\> |  |
+| **GetTenantUserIdentityMappingItem(TenantIdentityMappingUserField field, string value)** | ClientObjectList<[SPOTenantUserIdentityMapping](#spotenantuseridentitymapping-class)> |  |
 | **GetUserMigrationProperties(string userPrincipalName)** | [UserMigrationProperties](#usermigrationproperties-class) |  |
-| **GetUserMigrationPropertiesByFilter(UserMigrationPropertiesEnumerableFilter userMigrationPropertiesEnumerableFilter)** | [UserMigrationPropertiesEnumerable](#usermigrationpropertiesenumerable-class) |  |
-| **GetVersionPolicyForDocLibsJobProgress(string siteUrl)** | ClientResult\<string\> |  |
-| **GetVersionPolicyImpact(SPOFileVersionPolicySettings versionPolicy)** | ClientResult\<[SPOTenantVersionPolicyImpact](#spotenantversionpolicyimpact-class)\> |  |
-| **GetVivaConnectionsLicense()** | ClientResult\<VivaConnectionsLicense\> |  |
-| **GrantHubSiteRights(string hubSiteUrl, string[] principals, SPOHubSiteUserRights grantedRights)** | [HubSiteProperties](#hubsiteproperties-class) |  |
-| **GrantHubSiteRightsById(Guid hubSiteId, string[] principals, SPOHubSiteUserRights grantedRights)** | [HubSiteProperties](#hubsiteproperties-class) |  |
-| **GrantSiteDesignRights(Guid id, string[] principalNames, TenantSiteDesignPrincipalRights grantedRights)** | void |  |
+| **GetUserMigrationPropertiesByFilter([UserMigrationPropertiesEnumerableFilter](#usermigrationpropertiesenumerablefilter-class) userMigrationPropertiesEnumerableFilter)** | [UserMigrationPropertiesEnumerable](#usermigrationpropertiesenumerable-class) |  |
+| **GetVersionPolicyForDocLibsJobProgress(string siteUrl)** | ClientResult<string> |  |
+| **GetVersionPolicyImpact([SPOFileVersionPolicySettings](#spofileversionpolicysettings-class) versionPolicy)** | ClientResult<[SPOTenantVersionPolicyImpact](#spotenantversionpolicyimpact-class)> |  |
+| **GetVivaConnectionsLicense()** | ClientResult<VivaConnectionsLicense> |  |
+| **GrantHubSiteRights(string hubSiteUrl, string[] principals, [SPOHubSiteUserRights](#spohubsiteuserrights-enum) grantedRights)** | [HubSiteProperties](#hubsiteproperties-class) |  |
+| **GrantHubSiteRightsById(Guid hubSiteId, string[] principals, [SPOHubSiteUserRights](#spohubsiteuserrights-enum) grantedRights)** | [HubSiteProperties](#hubsiteproperties-class) |  |
+| **GrantSiteDesignRights(Guid id, string[] principalNames, [TenantSiteDesignPrincipalRights](#tenantsitedesignprincipalrights-enum) grantedRights)** | void |  |
 | **IncrementCustomFontsMinorVersion(string libUrl)** | void |  |
-| **IsCustomFontsOAuthEnabled()** | ClientResult\<bool\> |  |
-| **IsDraftModeForCompanyPortalSiteEnabled()** | ClientResult\<bool\> |  |
-| **IsMnACmdletCorrectnessCheckEnabled()** | ClientResult\<bool\> |  |
-| **IsMnALicensingEnabledForTenant(MnALicenseType licenseType, string partnerMySiteHostUrl)** | ClientResult\<bool\> |  |
-| **IsMnALicensingEnabledForUser(string sourceUserUPN, string targetUserUPN, string partnerMySiteHostUrl)** | ClientResult\<MnAUserLicenseCheckResult\> |  |
-| **IsMnALicensingFlightEnabled()** | ClientResult\<bool\> |  |
-| **IsMnARefactoringFlightEnabled(MnAWorkManagerContentType workManagerContentType)** | ClientResult\<bool\> |  |
+| **IsCustomFontsOAuthEnabled()** | ClientResult<bool> |  |
+| **IsDraftModeForCompanyPortalSiteEnabled()** | ClientResult<bool> |  |
+| **IsMnACmdletCorrectnessCheckEnabled()** | ClientResult<bool> |  |
+| **IsMnALicensingEnabledForTenant(MnALicenseType licenseType, string partnerMySiteHostUrl)** | ClientResult<bool> |  |
+| **IsMnALicensingEnabledForUser(string sourceUserUPN, string targetUserUPN, string partnerMySiteHostUrl)** | ClientResult<MnAUserLicenseCheckResult> |  |
+| **IsMnALicensingFlightEnabled()** | ClientResult<bool> |  |
+| **IsMnARefactoringFlightEnabled(MnAWorkManagerContentType workManagerContentType)** | ClientResult<bool> |  |
 | **IsOfficeFontLibraryOrgAssetFlightEnabled(OrgAssetType orgAssetType)** | void |  |
-| **IsTenantReadyForIdentityChange()** | ClientResult\<bool\> |  |
-| **IsValidCommSite(string spSiteUrl)** | ClientResult\<bool\> |  |
-| **IsVivaConnectionsDefaultStartForCompanyPortalSiteEnabled()** | ClientResult\<bool\> |  |
+| **IsTenantReadyForIdentityChange()** | ClientResult<bool> |  |
+| **IsValidCommSite(string spSiteUrl)** | ClientResult<bool> |  |
+| **IsVivaConnectionsDefaultStartForCompanyPortalSiteEnabled()** | ClientResult<bool> |  |
 | **LogCustomFontsLargeUpload(int numCatalogs, int numFonts, int totalExpectedFiles)** | void |  |
-| **LogSharePointEmbeddedClientLog(SharePointEmbeddedClientLogProperties logProperties)** | void |  |
-| **MnAGroupConnectedPreValidation(string sourceGroupObjectId, string targetGroupAlias, string partnerMySiteHostUrl)** | ClientResult\<MnAGroupConnectedPreValidationCheckResult\> |  |
+| **LogSharePointEmbeddedClientLog([SharePointEmbeddedClientLogProperties](#sharepointembeddedclientlogproperties-class) logProperties)** | void |  |
+| **MnAGroupConnectedPreValidation(string sourceGroupObjectId, string targetGroupAlias, string partnerMySiteHostUrl)** | ClientResult<MnAGroupConnectedPreValidationCheckResult> |  |
 | **NewFileVersionBatchDeleteJob(string siteUrl, FileVersionBatchDeleteParameters batchDeleteParams)** | [SpoOperation](#spooperation-class) |  |
-| **NewFileVersionBatchDeleteJobForLibrary(string siteUrl, SPOListParameters listParams, FileVersionBatchDeleteParameters batchDeleteParams)** | [SpoOperation](#spooperation-class) |  |
+| **NewFileVersionBatchDeleteJobForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams, FileVersionBatchDeleteParameters batchDeleteParams)** | [SpoOperation](#spooperation-class) |  |
 | **NewFileVersionExpirationReportJob(string siteUrl, string reportUrl)** | [SpoOperation](#spooperation-class) |  |
-| **NewFileVersionExpirationReportJobForLibrary(string siteUrl, SPOListParameters listParams, string reportUrl)** | [SpoOperation](#spooperation-class) |  |
-| **NewSPOContainerType(SPContainerTypeProperties containerTypeProperties)** | ClientResult\<[SPContainerTypeProperties](#spcontainertypeproperties-class)\> |  |
+| **NewFileVersionExpirationReportJobForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams, string reportUrl)** | [SpoOperation](#spooperation-class) |  |
+| **NewSPOContainerType([SPContainerTypeProperties](#spcontainertypeproperties-class) containerTypeProperties)** | ClientResult<[SPContainerTypeProperties](#spcontainertypeproperties-class)> |  |
 | **NewSPOTenantOrgRelation(OrgRelationScenario scenario, OrgRelationRole partnerRole, string partnerMySiteHostUrl)** | void |  |
-| **NewTenantApplyFileVersionPolicyJob(IList\<TenantApplyFileVersionPolicyRequestAction\> tenantApplyFileVersionPolicyRequestActions)** | [SpoOperation](#spooperation-class) |  |
-| **PurgeSPODeletedContainerByContainerId(string containerId)** | ClientResult\<bool\> |  |
-| **PurgeSPODeletedContainerByContainerSiteUrl(string containerSiteUrl)** | ClientResult\<bool\> |  |
+| **NewTenantApplyFileVersionPolicyJob(IList<TenantApplyFileVersionPolicyRequestAction> tenantApplyFileVersionPolicyRequestActions)** | [SpoOperation](#spooperation-class) |  |
+| **PurgeSPODeletedContainerByContainerId(string containerId)** | ClientResult<bool> |  |
+| **PurgeSPODeletedContainerByContainerSiteUrl(string containerSiteUrl)** | ClientResult<bool> |  |
 | **RegisterHubSite(string siteUrl)** | [HubSiteProperties](#hubsiteproperties-class) |  |
 | **RegisterHubSiteWithCreationInformation(string siteUrl, HubSiteCreationInformation creationInformation)** | [HubSiteProperties](#hubsiteproperties-class) |  |
 | **RemoveBlockedPageCreationContentType(TemplateFileType contentType)** | void |  |
-| **RemoveBrandFontFile(string fileName)** | IList\<BrandFontFileDeleteResult\> |  |
+| **RemoveBrandFontFile(string fileName)** | IList<BrandFontFileDeleteResult> |  |
 | **RemoveBrandFontPackageById(Guid fontPackageID)** | void |  |
-| **RemoveContentEventsCustomEmails(ContentEventCategory category, IList\<string\> customEmails)** | void |  |
+| **RemoveContentEventsCustomEmails(ContentEventCategory category, IList<string> customEmails)** | void |  |
 | **RemoveDeletedSite(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
 | **RemoveDeletedSitePreferId(string siteUrl, Guid siteId)** | [SpoOperation](#spooperation-class) |  |
 | **RemoveFileArchivePolicy(Guid policyId)** | void |  |
 | **RemoveFileRequestBrandingProfile(BrandingProfileType profileType)** | void |  |
 | **RemoveFileTypeVersionPolicy(string[] fileTypes)** | void |  |
-| **RemoveFileTypeVersionPolicyForLibrary(string siteUrl, SPOListParameters listParams, string[] fileTypes)** | [SpoOperation](#spooperation-class) |  |
+| **RemoveFileTypeVersionPolicyForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams, string[] fileTypes)** | [SpoOperation](#spooperation-class) |  |
 | **RemoveFileVersionBatchDeleteJob(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
-| **RemoveFileVersionBatchDeleteJobForLibrary(string siteUrl, SPOListParameters listParams)** | [SpoOperation](#spooperation-class) |  |
+| **RemoveFileVersionBatchDeleteJobForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams)** | [SpoOperation](#spooperation-class) |  |
 | **RemoveFromOrgAssets(string libUrl, Guid listId)** | void |  |
-| **RemoveFromOrgAssetsAndCdn(bool remove, SPOTenantCdnType cdnType, string libUrl)** | void |  |
+| **RemoveFromOrgAssetsAndCdn(bool remove, [SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string libUrl)** | void |  |
 | **RemoveHomeSite(string homeSiteUrl)** | void |  |
-| **RemoveKnowledgeHubSite()** | ClientResult\<string\> |  |
+| **RemoveKnowledgeHubSite()** | ClientResult<string> |  |
 | **RemoveListDesign(Guid id)** | void |  |
-| **RemoveOrgNewsSite(string orgNewsSiteUrl)** | ClientResult\<string\> |  |
+| **RemoveOrgNewsSite(string orgNewsSiteUrl)** | ClientResult<string> |  |
 | **RemovePortalLaunchWaves(string siteUrl, bool deletionConfirmed)** | [SPOPortalLaunchValidationResult](#spoportallaunchvalidationresult-class) |  |
 | **RemovePreAuthAllowDenyListItemSetting(string itemId)** | void |  |
-| **RemovePreviousCustomFontUpload(IList\<string\> majVersions, string libUrl)** | void |  |
+| **RemovePreviousCustomFontUpload(IList<string> majVersions, string libUrl)** | void |  |
 | **RemovePublicCdnOrigin(string originId)** | void |  |
 | **RemoveResourceAsAuthoritative(Guid siteId)** | void |  |
 | **RemoveSdnProvider()** | void |  |
 | **RemoveSite(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
 | **RemoveSiteDesignTask(ClientRuntimeContext context, Guid taskId)** | void |  |
 | **RemoveSiteFromFileArchivePolicy(Guid policyId, string siteUrl)** | void |  |
-| **RemoveSiteSharingReportJobForTenantAdmin(string siteUrl)** | ClientResult\<string\> |  |
-| **RemoveSPHSite()** | ClientResult\<string\> |  |
+| **RemoveSiteSharingReportJobForTenantAdmin(string siteUrl)** | ClientResult<string> |  |
+| **RemoveSPHSite()** | ClientResult<string> |  |
 | **RemoveSPOContainerByContainerId(string containerId)** | void |  |
 | **RemoveSPOContainerByContainerSiteUrl(string containerSiteUrl)** | void |  |
 | **RemoveSPOContainerRole(string ContainerId, string loginName, string roleName)** | void |  |
-| **RemoveSPOContainerType(SPDeletedContainerTypeProperties spDeletedContainerTypeProperties)** | void |  |
-| **RemoveSPORestrictedSearchAllowedList(IList\<string\> siteUrls)** | void |  |
+| **RemoveSPOContainerType([SPDeletedContainerTypeProperties](#spdeletedcontainertypeproperties-class) spDeletedContainerTypeProperties)** | void |  |
+| **RemoveSPORestrictedSearchAllowedList(IList<string> siteUrls)** | void |  |
 | **RemoveSPOTenantOrgRelation(OrgRelationScenario scenario, OrgRelationRole partnerRole, string partnerMySiteHostUrl)** | void |  |
-| **RemoveSPOTenantSiteUserInvitations(string siteUrl, string emailAddress, bool countOnly)** | ClientResult\<int\> |  |
+| **RemoveSPOTenantSiteUserInvitations(string siteUrl, string emailAddress, bool countOnly)** | ClientResult<int> |  |
 | **RemoveTargetedSite(Guid siteId)** | void |  |
 | **RemoveTenantApplyFileVersionPolicyJob()** | [SpoOperation](#spooperation-class) |  |
-| **RemoveTenantCdnOrigin(SPOTenantCdnType cdnType, string originUrl)** | void |  |
+| **RemoveTenantCdnOrigin([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string originUrl)** | void |  |
 | **RemoveTenantGroupIdentityMappingItem(TenantIdentityMappingGroupField field, string value)** | void |  |
 | **RemoveTenantUserIdentityMappingItem(TenantIdentityMappingUserField field, string value)** | void |  |
 | **RemoveVersionPolicyForDocLibsJob(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
-| **ReorderTargetedSites(Guid[] siteIds)** | IList\<TargetedSiteDetails\> |  |
+| **ReorderTargetedSites(Guid[] siteIds)** | IList<TargetedSiteDetails> |  |
 | **RequestPersonalSites(string[] userIds)** | [SpoOperation](#spooperation-class) |  |
 | **RestoreDeletedSite(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
 | **RestoreDeletedSiteById(Guid siteId)** | [SpoOperation](#spooperation-class) |  |
 | **RestoreDeletedSitePreferId(string siteUrl, Guid siteId)** | [SpoOperation](#spooperation-class) |  |
-| **RestoreSPODeletedContainerByContainerId(string containerId)** | ClientResult\<bool\> |  |
-| **RestoreSPODeletedContainerByContainerSiteUrl(string containerSiteUrl)** | ClientResult\<bool\> |  |
+| **RestoreSPODeletedContainerByContainerId(string containerId)** | ClientResult<bool> |  |
+| **RestoreSPODeletedContainerByContainerSiteUrl(string containerSiteUrl)** | ClientResult<bool> |  |
 | **RevokeHubSiteRights(string hubSiteUrl, string[] principals)** | [HubSiteProperties](#hubsiteproperties-class) |  |
 | **RevokeHubSiteRightsById(Guid hubSiteId, string[] principals)** | [HubSiteProperties](#hubsiteproperties-class) |  |
 | **RevokeSiteDesignRights(ClientRuntimeContext context, Guid id, string[] principalNames)** | void |  |
 | **SaveFileRequestBrandingAssetConfig(string assetLibraryUrl, string logoFileUrl, string backgroundFileUrl, BrandingProfileType profileType)** | void |  |
 | **SavePortalLaunchWaves(string portalLaunchWaveSetupString, bool isTesting, bool changeConfirmed)** | [SPOPortalLaunchValidationResult](#spoportallaunchvalidationresult-class) |  |
-| **SetBaselineSecurityModePreAuthSettings(bool isDisabled, IList\<string\> allowList)** | void |  |
+| **SetBaselineSecurityModePreAuthSettings(bool isDisabled, IList<string> allowList)** | void |  |
 | **SetBlockDownloadFileTypePolicyData(bool blockDownloadFileTypePolicy, SPBlockDownloadFileTypeId[] typeId, Guid[] excludedBlockDownloadGroupIds)** | void |  |
 | **SetBlockDownloadFileTypePolicyExclusionList(Guid[] excludedBlockDownloadGroupIds)** | void |  |
 | **SetBuiltInDesignPackageVisibility(ClientRuntimeContext context, DesignPackageType designPackageType, bool isVisible)** | void |  |
 | **SetCopilotPromoOptInStatus(bool copilotPromoOptInEnabled)** | void |  |
-| **SetFileArchivePolicy(Guid policyId, string policyName, string policyType, bool shouldUpdateLastAccessCriteria, int monthsSinceLastAccessCriteria, string[] fileTypeCriteria, bool shouldUpdateWhatIfMode, bool isWhatIfMode, string state, string[] fileTypeExclusionCriteria)** | ClientResult\<[SPOFileArchivePolicyInfo](#spofilearchivepolicyinfo-class)\> |  |
+| **SetFileArchivePolicy(Guid policyId, string policyName, string policyType, bool shouldUpdateLastAccessCriteria, int monthsSinceLastAccessCriteria, string[] fileTypeCriteria, bool shouldUpdateWhatIfMode, bool isWhatIfMode, string state, string[] fileTypeExclusionCriteria)** | ClientResult<[SPOFileArchivePolicyInfo](#spofilearchivepolicyinfo-class)> |  |
 | **SetFileTypeVersionPolicy(string[] fileTypes, bool isAutoTrimEnabled, int majorVersionLimit, int expireVersionsAfterDays)** | void |  |
 | **SetFileVersionPolicy(bool isAutoTrimEnabled, int majorVersionLimit, int expireVersionsAfterDays)** | void |  |
-| **SetFileVersionPolicyForLibrary(string siteUrl, SPOListParameters listParams, SPOFileVersionPolicySettings versionPolicyParams)** | [SpoOperation](#spooperation-class) |  |
+| **SetFileVersionPolicyForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams, [SPOFileVersionPolicySettings](#spofileversionpolicysettings-class) versionPolicyParams)** | [SpoOperation](#spooperation-class) |  |
 | **SetHideOutOfBoxFontPackages(bool value)** | void |  |
-| **SetIdleSessionSignOutForUnmanagedDevices(bool enabled, TimeSpan warnAfter, TimeSpan signOutAfter)** | ClientResult\<bool\> |  |
-| **SetKnowledgeHubSite(string knowledgeHubSiteUrl)** | ClientResult\<string\> |  |
+| **SetIdleSessionSignOutForUnmanagedDevices(bool enabled, TimeSpan warnAfter, TimeSpan signOutAfter)** | ClientResult<bool> |  |
+| **SetKnowledgeHubSite(string knowledgeHubSiteUrl)** | ClientResult<string> |  |
 | **SetOrgAssets(string libUrl, string thumbnailUrl)** | void |  |
 | **SetOrgAssetsWithConfig(string libUrl, string thumbnailUrl, OrgAssetType orgAssetType, OrgAssetsLibraryConfigParam configParam)** | void |  |
 | **SetOrgAssetsWithType(string libUrl, string thumbnailUrl, OrgAssetType orgAssetType)** | void |  |
-| **SetOrgNewsSite(string orgNewsSiteUrl)** | ClientResult\<string\> |  |
+| **SetOrgNewsSite(string orgNewsSiteUrl)** | ClientResult<string> |  |
 | **SetPortalLaunchWaves(string siteUrl, string status, bool walkBack, bool isWhatIf, bool updateConfirmed)** | [SPOPortalLaunchValidationResult](#spoportallaunchvalidationresult-class) |  |
 | **SetPreAuthIsDisabledSetting(bool isDisabled)** | void |  |
-| **SetResourceAsAuthoritative(Guid siteId)** | ClientResult\<AuthoritativeResourceProperties\> |  |
-| **SetRestrictedSiteCreation(bool shouldUpdateEnabled, bool enabled, bool shouldUpdateMode, RestrictedSiteCreationMode mode, bool shouldUpdateSiteType, RestrictedSiteCreationSiteType siteType, IList\<Guid\> groupIds)** | void |  |
+| **SetResourceAsAuthoritative(Guid siteId)** | ClientResult<AuthoritativeResourceProperties> |  |
+| **SetRestrictedSiteCreation(bool shouldUpdateEnabled, bool enabled, bool shouldUpdateMode, RestrictedSiteCreationMode mode, bool shouldUpdateSiteType, RestrictedSiteCreationSiteType siteType, IList<Guid> groupIds)** | void |  |
 | **SetRestrictedSiteCreationAuditOnly(bool auditOnly)** | void |  |
-| **SetRestrictedSiteCreationForApps(bool shouldUpdateEnabled, bool enabled, bool shouldUpdateMode, RestrictedSiteCreationMode mode, bool shouldUpdateSiteType, RestrictedSiteCreationSiteType siteType, IList\<Guid\> appIds)** | void |  |
+| **SetRestrictedSiteCreationForApps(bool shouldUpdateEnabled, bool enabled, bool shouldUpdateMode, RestrictedSiteCreationMode mode, bool shouldUpdateSiteType, RestrictedSiteCreationSiteType siteType, IList<Guid> appIds)** | void |  |
 | **SetRestrictedSiteCreationForAppsAuditOnly(bool auditOnly)** | void |  |
 | **SetSiteAdmin(string siteUrl, string loginName, bool isSiteAdmin)** | User |  |
-| **SetSPEmbeddedApplicationPermissions(SPSyntexApplicationProperties spSyntexApplicationProperties)** | ClientResult\<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)\> |  |
-| **SetSPEmbeddedApplicationProperties(SPSyntexApplicationProperties spSyntexApplicationProperties)** | ClientResult\<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)\> |  |
-| **SetSPHSite(string sphSiteUrl)** | ClientResult\<string\> |  |
-| **SetSPHSiteWithConfiguration(string sphSiteUrl, HomeSiteConfigurationParam configuration)** | ClientResult\<string\> |  |
-| **SetSPHSiteWithConfigurations(string sphSiteUrl, bool vivaConnectionsDefaultStart)** | ClientResult\<string\> |  |
-| **SetSPOContainerProperties(SPContainerProperties spContainerProperties)** | void |  |
+| **SetSPEmbeddedApplicationPermissions([SPSyntexApplicationProperties](#spsyntexapplicationproperties-class) spSyntexApplicationProperties)** | ClientResult<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)> |  |
+| **SetSPEmbeddedApplicationProperties([SPSyntexApplicationProperties](#spsyntexapplicationproperties-class) spSyntexApplicationProperties)** | ClientResult<[SPSyntexApplicationProperties](#spsyntexapplicationproperties-class)> |  |
+| **SetSPHSite(string sphSiteUrl)** | ClientResult<string> |  |
+| **SetSPHSiteWithConfiguration(string sphSiteUrl, HomeSiteConfigurationParam configuration)** | ClientResult<string> |  |
+| **SetSPHSiteWithConfigurations(string sphSiteUrl, bool vivaConnectionsDefaultStart)** | ClientResult<string> |  |
+| **SetSPOContainerProperties([SPContainerProperties](#spcontainerproperties-class) spContainerProperties)** | void |  |
 | **SetSPOContainerRole(string ContainerId, string loginName, string roleName)** | void |  |
-| **SetSPOContainerType(SPContainerTypeProperties containerTypeProperties)** | ClientResult\<[SPContainerTypeProperties](#spcontainertypeproperties-class)\> |  |
-| **SetSPOContainerTypeConfiguration(SPContainerTypeConfigurationProperties spContainerTypeConfigurationProperties)** | ClientResult\<[SPContainerTypeConfigurationProperties](#spcontainertypeconfigurationproperties-class)\> |  |
+| **SetSPOContainerType([SPContainerTypeProperties](#spcontainertypeproperties-class) containerTypeProperties)** | ClientResult<[SPContainerTypeProperties](#spcontainertypeproperties-class)> |  |
+| **SetSPOContainerTypeConfiguration([SPContainerTypeConfigurationProperties](#spcontainertypeconfigurationproperties-class) spContainerTypeConfigurationProperties)** | ClientResult<[SPContainerTypeConfigurationProperties](#spcontainertypeconfigurationproperties-class)> |  |
 | **SetSPOCrossTenantQuota()** | void |  |
-| **SetSPORestrictedSearchMode(RestrictedSearchMode mode)** | void |  |
+| **SetSPORestrictedSearchMode([RestrictedSearchMode](#restrictedsearchmode-enum) mode)** | void |  |
 | **SetSPOServicePrioritizationAppRegistration(Guid appId, bool enabled, bool enabledHasValue, int quotaMultiplier, bool quotaMultiplierHasValue)** | void |  |
 | **SetSPOStructuralNavigationCacheSiteState(string siteUrl, bool isEnabled)** | void |  |
 | **SetSPOStructuralNavigationCacheWebState(string webUrl, bool isEnabled)** | void |  |
 | **SetSPOSyntexApplicationsClearOverrideSharingCapability(Guid owningApplicationId)** | void |  |
-| **SetSPOSyntexApplicationsSharingCapability(Guid owningApplicationId, SharingCapabilities sharingCapability, bool overrideTenantSharingCapability)** | void |  |
-| **SetTenantCdnEnabled(SPOTenantCdnType cdnType, bool isEnabled)** | void |  |
-| **SetTenantCdnPolicy(SPOTenantCdnType cdnType, SPOTenantCdnPolicyType policyType, string policyValue)** | void |  |
+| **SetSPOSyntexApplicationsSharingCapability(Guid owningApplicationId, [SharingCapabilities](#sharingcapabilities-enum) sharingCapability, bool overrideTenantSharingCapability)** | void |  |
+| **SetTenantCdnEnabled([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, bool isEnabled)** | void |  |
+| **SetTenantCdnPolicy([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, [SPOTenantCdnPolicyType](#spotenantcdnpolicytype-enum) policyType, string policyValue)** | void |  |
 | **SetTenantIdentityMigrationState(TenantIdentityMigrationState state)** | void |  |
-| **SetTenantOutOfBoxSiteTemplateSettings(TenantOutOfBoxSiteTemplateSettings updateInfo)** | ClientResult\<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)\> |  |
-| **SetWebTheme(string themeName, string webUrl)** | ClientResult\<string\> |  |
+| **SetTenantOutOfBoxSiteTemplateSettings([TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class) updateInfo)** | ClientResult<[TenantOutOfBoxSiteTemplateSettings](#tenantoutofboxsitetemplatesettings-class)> |  |
+| **SetWebTheme(string themeName, string webUrl)** | ClientResult<string> |  |
 | **SetWorkflows2013Enabled(bool enabled)** | void |  |
-| **StartSPOCrossTenantContentMove(MnAWorkManagerContentType workManagerContentType, string sourceContentKey, string targetContentKey, string targetCrossTenantHostUrl, DateTime preferredMoveBeginDate, DateTime preferredMoveEndDate, bool validationOnly, bool force)** | ClientResult\<string\> |  |
-| **StopSPOCrossTenantContentMove(MnAWorkManagerContentType workManagerContentType, string moveJobKey)** | ClientResult\<string\> |  |
+| **StartSPOCrossTenantContentMove(MnAWorkManagerContentType workManagerContentType, string sourceContentKey, string targetContentKey, string targetCrossTenantHostUrl, DateTime preferredMoveBeginDate, DateTime preferredMoveEndDate, bool validationOnly, bool force)** | ClientResult<string> |  |
+| **StopSPOCrossTenantContentMove(MnAWorkManagerContentType workManagerContentType, string moveJobKey)** | ClientResult<string> |  |
 | **SwapSite(string sourceUrl, string targetUrl, string archiveUrl)** | [SpoOperation](#spooperation-class) |  |
 | **SwapSiteWithSmartGestureOption(string sourceUrl, string targetUrl, string archiveUrl, bool includeSmartGestures)** | [SpoOperation](#spooperation-class) |  |
 | **SwapSiteWithSmartGestureOptionForce(string sourceUrl, string targetUrl, string archiveUrl, bool includeSmartGestures, bool force)** | [SpoOperation](#spooperation-class) |  |
 | **SwitchFileRequestBrandingProfiles()** | void |  |
 | **SyncAadB2BManagementPolicy()** | void |  |
-| **SyncVersionPolicyForLibrary(string siteUrl, SPOListParameters listParams, string[] fileTypes, bool excludeDefaultPolicy)** | [SpoOperation](#spooperation-class) |  |
+| **SyncVersionPolicyForLibrary(string siteUrl, [SPOListParameters](#spolistparameters-class) listParams, string[] fileTypes, bool excludeDefaultPolicy)** | [SpoOperation](#spooperation-class) |  |
 | **UnarchiveOdbById(Guid siteId, DateTime keepUnarchivedUntil)** | void |  |
 | **UnarchiveSiteById(Guid siteId)** | [SpoOperation](#spooperation-class) |  |
 | **UnarchiveSiteByUrl(string siteUrl)** | [SpoOperation](#spooperation-class) |  |
@@ -5497,28 +5712,29 @@ Base class: ClientObject
 | **UnregisterHubSiteById(Guid hubSiteId)** | void |  |
 | **Update()** | void |  |
 | **UpdatePortalLaunchWaves(string siteUrl, string status, bool walkBack)** | [SPOPortalLaunchValidationResult](#spoportallaunchvalidationresult-class) |  |
-| **UpdateSiteDesign(TenantSiteDesign updateInfo)** | [TenantSiteDesign](#tenantsitedesign-class) |  |
-| **UpdateSiteScript(TenantSiteScript updateInfo)** | [TenantSiteScript](#tenantsitescript-class) |  |
-| **UpdateSiteScriptPackage(TenantSiteScript updateInfo)** | [TenantSiteScript](#tenantsitescript-class) |  |
-| **UpdateTargetedSite(string siteUrl, HomeSiteConfigurationParam configurationParam)** | ClientResult\<TargetedSiteDetails\> |  |
-| **UpdateTenantTheme(string name, string themeJson)** | ClientResult\<bool\> |  |
-| **UpdateTenantThemeAdvanced(string name, string themeJson, bool shouldParseColorPair)** | ClientResult\<bool\> |  |
+| **UpdateSiteDesign([TenantSiteDesign](#tenantsitedesign-class) updateInfo)** | [TenantSiteDesign](#tenantsitedesign-class) |  |
+| **UpdateSiteScript([TenantSiteScript](#tenantsitescript-class) updateInfo)** | [TenantSiteScript](#tenantsitescript-class) |  |
+| **UpdateSiteScriptPackage([TenantSiteScript](#tenantsitescript-class) updateInfo)** | [TenantSiteScript](#tenantsitescript-class) |  |
+| **UpdateTargetedSite(string siteUrl, HomeSiteConfigurationParam configurationParam)** | ClientResult<TargetedSiteDetails> |  |
+| **UpdateTenantTheme(string name, string themeJson)** | ClientResult<bool> |  |
+| **UpdateTenantThemeAdvanced(string name, string themeJson, bool shouldParseColorPair)** | ClientResult<bool> |  |
 | **UpdateUnlicensedOdbActiveStorageDateById(Guid siteId, DateTime keepUnarchivedUntil)** | void |  |
 | **UpdateUserTypeFromAzureAD(string siteUrl, string loginName)** | User |  |
 | **UpdateUserTypeFromAzureADForAllSites(string loginName)** | [SPOSitePropertiesEnumerable](#spositepropertiesenumerable-class) |  |
-| **UpdateUserTypesFromAzureADForSite(string siteUrl)** | ClientObjectList\<User\> |  |
-| **UploadCustomFontsAndCatalog(IList\<CustomFontsResource\> customFontFiles, string libUrl)** | ClientResult\<bool\> |  |
+| **UpdateUserTypesFromAzureADForSite(string siteUrl)** | ClientObjectList<User> |  |
+| **UploadCustomFontsAndCatalog(IList<CustomFontsResource> customFontFiles, string libUrl)** | ClientResult<bool> |  |
 | **ValidateHomeSite(ValidationActionType validationActionType, string siteUrl)** | void |  |
 | **ValidateMultipleHomeSitesParameterExists(bool hasParameters)** | void |  |
 | **ValidateVivaHomeGAParametersExists(bool hasParameters)** | void |  |
 | **ValidateVivaHomeParameterExists(bool hasParameters)** | void |  |
-| **VerifySPOTenantOrgRelation(OrgRelationScenario scenario, OrgRelationRole partnerRole, string partnerMySiteHostUrl)** | ClientResult\<OrgRelationVerificationStatus\> |  |
-# TenantBrowseUserInfoPolicyValue Enum
+| **VerifySPOTenantOrgRelation(OrgRelationScenario scenario, OrgRelationRole partnerRole, string partnerMySiteHostUrl)** | ClientResult<OrgRelationVerificationStatus> |  |
+## TenantBrowseUserInfoPolicyValue Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -5526,14 +5742,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ApplyToGuestAndExternalUsers** |  |
 | **ApplyToInternalUsers** |  |
 | **ApplyToAllUsers** |  |
-# TenantFontPackage Class
+## TenantFontPackage Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5551,19 +5768,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantFontPackage(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantFontPackageCreationParameters Class
+## TenantFontPackageCreationParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5571,17 +5789,18 @@ Base class: ClientValueObject
 | **PackageJson** | string |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantFontPackagePropertyNames Class
+## TenantFontPackagePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5590,14 +5809,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **IsValid** | string |  |
 | **PackageJson** | string |  |
 | **Title** | string |  |
-# TenantListDesign Class
+## TenantListDesign Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5621,17 +5841,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantListDesign(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantListDesignColor Enum
+## TenantListDesignColor Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -5647,14 +5868,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **DarkBlue** |  |
 | **Lavendar** |  |
 | **Pink** |  |
-# TenantListDesignCreationInfo Class
+## TenantListDesignCreationInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5666,17 +5888,18 @@ Base class: ClientValueObject
 | **ThumbnailUrl** | string |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantListDesignIcon Enum
+## TenantListDesignIcon Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -5692,12 +5915,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **TestBeakerSolid** |  |
 | **Robot** |  |
 | **Savings** |  |
-# TenantListDesignPropertyNames Class
+## TenantListDesignPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5712,14 +5936,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **ThumbnailUrl** | string |  |
 | **Title** | string |  |
 | **Version** | string |  |
-# TenantLog Class
+## TenantLog Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5733,28 +5958,29 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantLog(ClientRuntimeContext context)** |  |
 | **TenantLog(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetEntries(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows)** | ClientObjectList\<[TenantLogEntry](#tenantlogentry-class)\> |  |
-| **GetEntriesByCorrelationId(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows, Guid correlationId)** | ClientObjectList\<[TenantLogEntry](#tenantlogentry-class)\> |  |
-| **GetEntriesBySource(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows, int source)** | ClientObjectList\<[TenantLogEntry](#tenantlogentry-class)\> |  |
-| **GetEntriesByUser(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows, string user)** | ClientObjectList\<[TenantLogEntry](#tenantlogentry-class)\> |  |
-# TenantLogEntry Class
+| **GetEntries(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows)** | ClientObjectList<[TenantLogEntry](#tenantlogentry-class)> |  |
+| **GetEntriesByCorrelationId(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows, Guid correlationId)** | ClientObjectList<[TenantLogEntry](#tenantlogentry-class)> |  |
+| **GetEntriesBySource(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows, int source)** | ClientObjectList<[TenantLogEntry](#tenantlogentry-class)> |  |
+| **GetEntriesByUser(DateTime beginDateTimeUtc, DateTime endDateTimeUtc, uint nRows, string user)** | ClientObjectList<[TenantLogEntry](#tenantlogentry-class)> |  |
+## TenantLogEntry Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5773,17 +5999,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantLogEntry(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantLogEntryPropertyNames Class
+## TenantLogEntryPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -5793,51 +6020,55 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Source** | string |  |
 | **TimestampUtc** | string |  |
 | **User** | string |  |
-# TenantLogPropertyNames Class
+## TenantLogPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **LastAvailableTimeInUtc** | string |  |
-# TenantObjectPropertyNames Class
+## TenantObjectPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **TenantDataLossPreventionQuarantineSettings** | string |  |
-# TenantOutOfBoxSiteTemplateSettings Class
+## TenantOutOfBoxSiteTemplateSettings Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | Guid |  |
 | **IsHidden** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantPropertyNames Class
+## TenantPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6204,14 +6435,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **WhoCanShareAllowListInTenantByPrincipalIdentity** | string |  |
 | **Workflow2010Disabled** | string |  |
 | **Workflows2013State** | string |  |
-# TenantSiteDesign Class
+## TenantSiteDesign Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6236,19 +6468,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteDesign(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteDesignCreationInfo Class
+## TenantSiteDesignCreationInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6262,19 +6495,20 @@ Base class: ClientValueObject
 | **Title** | string |  |
 | **WebTemplate** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantSiteDesignPrincipal Class
+## TenantSiteDesignPrincipal Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6290,40 +6524,43 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteDesignPrincipal(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteDesignPrincipalPropertyNames Class
+## TenantSiteDesignPrincipalPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **DisplayName** | string |  |
 | **PrincipalName** | string |  |
 | **Rights** | string |  |
-# TenantSiteDesignPrincipalRights Enum
+## TenantSiteDesignPrincipalRights Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **View** |  |
-# TenantSiteDesignPropertyNames Class
+## TenantSiteDesignPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6339,14 +6576,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Title** | string |  |
 | **Version** | string |  |
 | **WebTemplate** | string |  |
-# TenantSiteDesignRun Class
+## TenantSiteDesignRun Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6365,17 +6603,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteDesignRun(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteDesignRunPropertyNames Class
+## TenantSiteDesignRunPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6385,14 +6624,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SiteDesignVersion** | string |  |
 | **SiteId** | string |  |
 | **WebId** | string |  |
-# TenantSiteDesignTask Class
+## TenantSiteDesignTask Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6410,17 +6650,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteDesignTask(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteDesignTaskPropertyNames Class
+## TenantSiteDesignTaskPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6429,14 +6670,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SiteDesignId** | string |  |
 | **SiteId** | string |  |
 | **WebId** | string |  |
-# TenantSiteScript Class
+## TenantSiteScript Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6456,17 +6698,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteScript(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteScriptActionOutcome Enum
+## TenantSiteScriptActionOutcome Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -6474,14 +6717,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **Failure** |  |
 | **NoOp** |  |
 | **SucceededWithException** |  |
-# TenantSiteScriptActionResult Class
+## TenantSiteScriptActionResult Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6497,31 +6741,33 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteScriptActionResult(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteScriptActionResultPropertyNames Class
+## TenantSiteScriptActionResultPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Outcome** | string |  |
 | **OutcomeText** | string |  |
 | **Title** | string |  |
-# TenantSiteScriptActionStatus Class
+## TenantSiteScriptActionStatus Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6543,17 +6789,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantSiteScriptActionStatus(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantSiteScriptActionStatusPropertyNames Class
+## TenantSiteScriptActionStatusPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6566,14 +6813,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SiteScriptID** | string |  |
 | **SiteScriptIndex** | string |  |
 | **SiteScriptTitle** | string |  |
-# TenantSiteScriptCreationInfo Class
+## TenantSiteScriptCreationInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6582,17 +6830,18 @@ Base class: ClientValueObject
 | **Description** | string |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantSiteScriptPropertyNames Class
+## TenantSiteScriptPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6603,14 +6852,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **IsSiteScriptPackage** | string |  |
 | **Title** | string |  |
 | **Version** | string |  |
-# TenantSiteScriptSerializationInfo Class
+## TenantSiteScriptSerializationInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6622,19 +6872,20 @@ Base class: ClientValueObject
 | **IncludeSiteExternalSharingCapability** | bool |  |
 | **IncludeTheme** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantSiteScriptSerializationResult Class
+## TenantSiteScriptSerializationResult Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6642,49 +6893,52 @@ Base class: ClientValueObject
 | **PackageStream** | Stream |  |
 | **Warnings** | string[] |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TenantTemplateDesignType Enum
+## TenantTemplateDesignType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Site** |  |
 | **List** |  |
-# UpdateGroupSitePropertiesParameters Class
+## UpdateGroupSitePropertiesParameters Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **storageMaximumLevel** | long |  |
 | **storageWarningLevel** | long |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# UserInfo Class
+## UserInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6693,19 +6947,20 @@ Base class: ClientValueObject
 | **name** | string |  |
 | **userPrincipalName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# UserMigrationProperties Class
+## UserMigrationProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6723,19 +6978,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **UserMigrationProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# UserMigrationPropertiesEnumerable Class
+## UserMigrationPropertiesEnumerable Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientObjectCollection<[UserMigrationProperties](#usermigrationproperties-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6746,7 +7002,7 @@ Base class: ClientObjectCollection<[UserMigrationProperties](#usermigrationprope
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6756,46 +7012,49 @@ Base class: ClientObjectCollection<[UserMigrationProperties](#usermigrationprope
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **UserMigrationPropertiesEnumerable(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# UserMigrationPropertiesEnumerableFilter Class
+## UserMigrationPropertiesEnumerableFilter Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **BatchId** | string |  |
 | **StartToken** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# UserMigrationPropertiesEnumerablePropertyNames Class
+## UserMigrationPropertiesEnumerablePropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **NextStartToken** | string |  |
-# UserMigrationPropertiesPropertyNames Class
+## UserMigrationPropertiesPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6804,25 +7063,27 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration
 | **SourceUpn** | string |  |
 | **TargetPuid** | string |  |
 | **TargetUpn** | string |  |
-# WorkloadEnum Enum
+## WorkloadEnum Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **SharePoint** |  |
 | **OneDriveForBusiness** |  |
-# SPO3rdPartyAADPermissionGrant Class
+## SPO3rdPartyAADPermissionGrant Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6842,19 +7103,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPO3rdPartyAADPermissionGrant(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPO3rdPartyAADPermissionGrantManager Class
+## SPO3rdPartyAADPermissionGrantManager Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObjectCollection<[SPO3rdPartyAADPermissionGrant](#spo3rdpartyaadpermissiongrant-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6864,7 +7126,7 @@ Base class: ClientObjectCollection<[SPO3rdPartyAADPermissionGrant](#spo3rdpartya
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6874,23 +7136,24 @@ Base class: ClientObjectCollection<[SPO3rdPartyAADPermissionGrant](#spo3rdpartya
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPO3rdPartyAADPermissionGrantManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(string servicePrincipalId, string resource, string scope)** | void |  |
 | **Remove(string servicePrincipalId, string resource, string scope)** | void |  |
-# SPO3rdPartyAADPermissionGrantPropertyNames Class
+## SPO3rdPartyAADPermissionGrantPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6901,26 +7164,27 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 | **PackageName** | string |  |
 | **Resource** | string |  |
 | **Scope** | string |  |
-# SPOWebAppServicePrincipal Class
+## SPOWebAppServicePrincipal Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **AccountEnabled** | bool |  |
 | **AppHelperId** | string |  |
 | **AppId** | string |  |
-| **AppsToDelete** | IList\<string\> |  |
+| **AppsToDelete** | IList<string> |  |
 | **GrantManager** | [SPO3rdPartyAADPermissionGrantManager](#spo3rdpartyaadpermissiongrantmanager-class) |  |
 | **PermissionGrants** | [SPOWebAppServicePrincipalPermissionGrantCollection](#spowebappserviceprincipalpermissiongrantcollection-class) |  |
 | **PermissionRequests** | [SPOWebAppServicePrincipalPermissionRequestCollection](#spowebappserviceprincipalpermissionrequestcollection-class) |  |
-| **ReplyUrls** | IEnumerable\<string\> |  |
-| **ServicePrincipalObjectIds** | IList\<Guid\> |  |
+| **ReplyUrls** | IEnumerable<string> |  |
+| **ServicePrincipalObjectIds** | IList<Guid> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -6930,43 +7194,45 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOWebAppServicePrincipal(ClientRuntimeContext context)** |  |
 | **SPOWebAppServicePrincipal(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetIsolatedAppDomainsByAppId(IList\<string\> appIds)** | ClientResult\<IDictionary\<string, string\>\> |  |
-| **RemoveAppsToDelete(IList\<string\> domainsToDelete)** | void |  |
+| **GetIsolatedAppDomainsByAppId(IList<string> appIds)** | ClientResult<IDictionary<string, string>> |  |
+| **RemoveAppsToDelete(IList<string> domainsToDelete)** | void |  |
 | **Update()** | void |  |
 | **UpdateSpfxClientSecret(string secretValue)** | void |  |
 | **UpdateSpfxThirdPartyAppId(string appId)** | void |  |
 | **UpdateSpfxThirdPartyIsolatedComponentFields(string catalogItemId, string apAppObjectId, string spObjectId, string appId)** | void |  |
 | **UpdateSpfxThirdPartyIsolatedSecret(string servicePrincipalId, string secretValue)** | void |  |
-# SPOWebAppServicePrincipalObjectPropertyNames Class
+## SPOWebAppServicePrincipalObjectPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **GrantManager** | string |  |
 | **PermissionGrants** | string |  |
 | **PermissionRequests** | string |  |
-# SPOWebAppServicePrincipalPermissionGrant Class
+## SPOWebAppServicePrincipalPermissionGrant Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -6987,24 +7253,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOWebAppServicePrincipalPermissionGrant(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-# SPOWebAppServicePrincipalPermissionGrantCollection Class
+## SPOWebAppServicePrincipalPermissionGrantCollection Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObjectCollection<[SPOWebAppServicePrincipalPermissionGrant](#spowebappserviceprincipalpermissiongrant-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7014,7 +7281,7 @@ Base class: ClientObjectCollection<[SPOWebAppServicePrincipalPermissionGrant](#s
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7024,22 +7291,23 @@ Base class: ClientObjectCollection<[SPOWebAppServicePrincipalPermissionGrant](#s
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOWebAppServicePrincipalPermissionGrantCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByObjectId(string objectId)** | [SPOWebAppServicePrincipalPermissionGrant](#spowebappserviceprincipalpermissiongrant-class) |  |
-# SPOWebAppServicePrincipalPermissionGrantPropertyNames Class
+## SPOWebAppServicePrincipalPermissionGrantPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7051,14 +7319,15 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 | **Resource** | string |  |
 | **ResourceId** | string |  |
 | **Scope** | string |  |
-# SPOWebAppServicePrincipalPermissionRequest Class
+## SPOWebAppServicePrincipalPermissionRequest Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7085,25 +7354,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOWebAppServicePrincipalPermissionRequest(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Approve()** | [SPOWebAppServicePrincipalPermissionGrant](#spowebappserviceprincipalpermissiongrant-class) |  |
 | **Deny()** | void |  |
-# SPOWebAppServicePrincipalPermissionRequestCollection Class
+## SPOWebAppServicePrincipalPermissionRequestCollection Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 Base class: ClientObjectCollection<[SPOWebAppServicePrincipalPermissionRequest](#spowebappserviceprincipalpermissionrequest-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7113,7 +7383,7 @@ Base class: ClientObjectCollection<[SPOWebAppServicePrincipalPermissionRequest](
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7123,23 +7393,24 @@ Base class: ClientObjectCollection<[SPOWebAppServicePrincipalPermissionRequest](
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOWebAppServicePrincipalPermissionRequestCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Approve(string resource, string scope)** | [SPOWebAppServicePrincipalPermissionGrant](#spowebappserviceprincipalpermissiongrant-class) |  |
 | **GetById(Guid id)** | [SPOWebAppServicePrincipalPermissionRequest](#spowebappserviceprincipalpermissionrequest-class) |  |
-# SPOWebAppServicePrincipalPermissionRequestPropertyNames Class
+## SPOWebAppServicePrincipalPermissionRequestPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7157,12 +7428,13 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 | **ResourceId** | string |  |
 | **Scope** | string |  |
 | **TimeRequested** | string |  |
-# SPOWebAppServicePrincipalPropertyNames Class
+## SPOWebAppServicePrincipalPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7172,25 +7444,27 @@ Namespace: Microsoft.Online.SharePoint.TenantAdministration.Internal
 | **AppsToDelete** | string |  |
 | **ReplyUrls** | string |  |
 | **ServicePrincipalObjectIds** | string |  |
-# BlockDownloadLinksFileTypes Enum
+## BlockDownloadLinksFileTypes Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **WebPreviewableFiles** |  |
 | **ServerRenderedFilesOnly** |  |
-# ExternalUser Class
+## ExternalUser Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7212,19 +7486,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ExternalUser(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ExternalUserCollection Class
+## ExternalUserCollection Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObjectCollection<[ExternalUser](#externaluser-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7234,7 +7509,7 @@ Base class: ClientObjectCollection<[ExternalUser](#externaluser-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7244,22 +7519,23 @@ Base class: ClientObjectCollection<[ExternalUser](#externaluser-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ExternalUserCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(string uniqueId)** | [ExternalUser](#externaluser-class) |  |
-# ExternalUserPropertyNames Class
+## ExternalUserPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7272,14 +7548,15 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **UniqueId** | string |  |
 | **UserId** | string |  |
 | **WhenCreated** | string |  |
-# GetExternalUsersResults Class
+## GetExternalUsersResults Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7295,40 +7572,43 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **GetExternalUsersResults(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# GetExternalUsersResultsObjectPropertyNames Class
+## GetExternalUsersResultsObjectPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ExternalUserCollection** | string |  |
-# GetExternalUsersResultsPropertyNames Class
+## GetExternalUsersResultsPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **TotalUserCount** | string |  |
 | **UserCollectionPosition** | string |  |
-# GroupCreationParams Class
+## GroupCreationParams Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7345,18 +7625,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **GroupCreationParams(ClientRuntimeContext context)** |  |
 | **GroupCreationParams(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# GroupCreationParamsPropertyNames Class
+## GroupCreationParamsPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7364,24 +7645,26 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **CreationOptions** | string |  |
 | **Description** | string |  |
 | **Owners** | string |  |
-# ImageTaggingChoice Enum
+## ImageTaggingChoice Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Disabled** |  |
 | **Basic** |  |
 | **Enhanced** |  |
-# ImportProfilePropertiesJobError Enum
+## ImportProfilePropertiesJobError Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -7392,14 +7675,15 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **DataFileTooBig** |  |
 | **InvalidDataFile** |  |
 | **ImportCompleteWithError** |  |
-# ImportProfilePropertiesJobInfo Class
+## ImportProfilePropertiesJobInfo Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7418,17 +7702,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ImportProfilePropertiesJobInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ImportProfilePropertiesJobInfoPropertyNames Class
+## ImportProfilePropertiesJobInfoPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7438,12 +7723,13 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **LogFolderUri** | string |  |
 | **SourceUri** | string |  |
 | **State** | string |  |
-# ImportProfilePropertiesJobState Enum
+## ImportProfilePropertiesJobState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -7453,14 +7739,15 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **Queued** |  |
 | **Succeeded** |  |
 | **Error** |  |
-# ImportProfilePropertiesJobStatusCollection Class
+## ImportProfilePropertiesJobStatusCollection Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObjectCollection<[ImportProfilePropertiesJobInfo](#importprofilepropertiesjobinfo-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7470,7 +7757,7 @@ Base class: ClientObjectCollection<[ImportProfilePropertiesJobInfo](#importprofi
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -7480,53 +7767,57 @@ Base class: ClientObjectCollection<[ImportProfilePropertiesJobInfo](#importprofi
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ImportProfilePropertiesJobStatusCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ImportProfilePropertiesUserIdType Enum
+## ImportProfilePropertiesUserIdType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Email** |  |
 | **CloudId** |  |
 | **PrincipalName** |  |
-# MediaTranscriptionAutomaticFeaturesPolicyType Enum
+## MediaTranscriptionAutomaticFeaturesPolicyType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Enabled** |  |
 | **Disabled** |  |
-# MediaTranscriptionPolicyType Enum
+## MediaTranscriptionPolicyType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Enabled** |  |
 | **Disabled** |  |
-# Office365Tenant Class
+## Office365Tenant Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7534,15 +7825,15 @@ Base class: ClientObject
 | **AllowAnonymousMeetingParticipantsToAccessWhiteboards** | SharingState |  |
 | **AllowCommentsTextOnEmailEnabled** | bool |  |
 | **AllowDownloadingNonWebViewableFiles** | bool |  |
-| **AllowedDomainListForSyncClient** | IList\<Guid\> |  |
+| **AllowedDomainListForSyncClient** | IList<Guid> |  |
 | **AllowEditing** | bool |  |
 | **AllowEveryoneExceptExternalUsersClaimInPrivateSite** | bool |  |
 | **AllowGuestUserShareToUsersNotInSiteCollection** | bool |  |
 | **AllowLegacyBrowserAuthProtocolsEnabledSetting** | bool |  |
 | **AllowLimitedAccessOnUnmanagedDevices** | bool |  |
 | **AllowOverrideForBlockUserInfoVisibility** | bool |  |
-| **AllowSelectSecurityGroupsInSPSitesList** | IList\<string\> |  |
-| **AllowSelectSGsInODBList** | IList\<string\> |  |
+| **AllowSelectSecurityGroupsInSPSitesList** | IList<string> |  |
+| **AllowSelectSGsInODBList** | IList<string> |  |
 | **AllowSharingOutsideRestrictedAccessControlGroups** | bool |  |
 | **AllowWebPropertyBagUpdateWhenDenyAddAndCustomizePagesIsEnabled** | bool |  |
 | **AnyoneLinkTrackUsers** | bool |  |
@@ -7572,7 +7863,7 @@ Base class: ClientObject
 | **CommentsOnSitePagesDisabled** | bool |  |
 | **ConditionalAccessPolicy** | [SPOConditionalAccessPolicyType](#spoconditionalaccesspolicytype-enum) |  |
 | **ConditionalAccessPolicyErrorHelpLink** | string |  |
-| **ContentTypeSyncSiteTemplatesList** | IEnumerable\<string\> |  |
+| **ContentTypeSyncSiteTemplatesList** | IEnumerable<string> |  |
 | **CoreBlockGuestsAsSiteAdmin** | SharingState |  |
 | **CoreDefaultLinkToExistingAccess** | bool |  |
 | **CoreDefaultShareLinkRole** | Role |  |
@@ -7587,8 +7878,8 @@ Base class: ClientObject
 | **DefaultLinkPermission** | [SharingPermissionType](#sharingpermissiontype-enum) |  |
 | **DefaultODBMode** | string |  |
 | **DefaultSharingLinkType** | [SharingLinkType](#sharinglinktype-enum) |  |
-| **DenySelectSecurityGroupsInSPSitesList** | IList\<string\> |  |
-| **DenySelectSGsInODBList** | IList\<string\> |  |
+| **DenySelectSecurityGroupsInSPSitesList** | IList<string> |  |
+| **DenySelectSGsInODBList** | IList<string> |  |
 | **DisableAddToOneDrive** | bool |  |
 | **DisableBackToClassic** | bool |  |
 | **DisableCustomAppAuthentication** | bool |  |
@@ -7607,16 +7898,16 @@ Base class: ClientObject
 | **EnableGuestSignInAcceleration** | bool |  |
 | **EnablePromotedFileHandlers** | bool |  |
 | **EnableRestrictedAccessControl** | bool |  |
-| **ESignatureAppList** | IEnumerable\<string\> |  |
+| **ESignatureAppList** | IEnumerable<string> |  |
 | **ESignatureEnabled** | bool |  |
-| **ESignatureSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **ESignatureSiteList** | IEnumerable\<Guid\> |  |
+| **ESignatureSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **ESignatureSiteList** | IEnumerable<Guid> |  |
 | **ESignatureSiteListFileName** | string |  |
-| **ESignatureThirdPartyProviderInfoList** | IEnumerable\<string\> |  |
-| **ESignatureThirdPartyProviderList** | IEnumerable\<string\> |  |
+| **ESignatureThirdPartyProviderInfoList** | IEnumerable<string> |  |
+| **ESignatureThirdPartyProviderList** | IEnumerable<string> |  |
 | **ESignatureThirdPartyProviderListFileName** | string |  |
 | **ExcludedBlockDownloadGroupIds** | Guid[] |  |
-| **ExcludedFileExtensionsForSyncClient** | IList\<string\> |  |
+| **ExcludedFileExtensionsForSyncClient** | IList<string> |  |
 | **ExemptNativeUsersFromTenantLevelRestricedAccessControl** | bool |  |
 | **ExpireVersionsAfterDays** | int |  |
 | **ExternalServicesEnabled** | bool |  |
@@ -7633,8 +7924,8 @@ Base class: ClientObject
 | **HideSyncButtonOnODB** | bool |  |
 | **IBImplicitGroupBased** | bool |  |
 | **ImageTaggingOption** | [ImageTaggingChoice](#imagetaggingchoice-enum) |  |
-| **ImageTaggingSiteInfoList** | IEnumerable\<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)\> |  |
-| **ImageTaggingSiteList** | IEnumerable\<Guid\> |  |
+| **ImageTaggingSiteInfoList** | IEnumerable<[SiteInfoForSitePicker](#siteinfoforsitepicker-class)> |  |
+| **ImageTaggingSiteList** | IEnumerable<Guid> |  |
 | **ImageTaggingSiteListFileName** | string |  |
 | **IncludeAtAGlanceInShareEmails** | bool |  |
 | **InformationBarriersSuspension** | bool |  |
@@ -7678,7 +7969,7 @@ Base class: ClientObject
 | **ProvisionSharedWithEveryoneFolder** | bool |  |
 | **PublicCdnAllowedFileTypes** | string |  |
 | **PublicCdnEnabled** | bool |  |
-| **PublicCdnOrigins** | IList\<string\> |  |
+| **PublicCdnOrigins** | IList<string> |  |
 | **RecycleBinRetentionPeriod** | int |  |
 | **ReduceTempTokenLifetimeEnabled** | bool |  |
 | **ReduceTempTokenLifetimeValue** | int |  |
@@ -7710,9 +8001,9 @@ Base class: ClientObject
 | **StreamLaunchConfigUpdateCount** | int |  |
 | **SyncPrivacyProfileProperties** | bool |  |
 | **SyntexBillingSubscriptionSettings** | [SyntexBillingContext](#syntexbillingcontext-class) |  |
-| **SyntexInternalFeatureFlags** | IDictionary\<string, bool\> |  |
+| **SyntexInternalFeatureFlags** | IDictionary<string, bool> |  |
 | **SyntexMediaAnalyticsSettings** | [SyntexPremiumFeatureSettings](#syntexpremiumfeaturesettings-class) |  |
-| **SyntexPaygFeatureActivations** | IDictionary\<string, string\> |  |
+| **SyntexPaygFeatureActivations** | IDictionary<string, string> |  |
 | **SyntexPlaybackTranscriptTranslationSettings** | [SyntexPremiumFeatureSettings](#syntexpremiumfeaturesettings-class) |  |
 | **SyntexPowerAppsEnvironmentsContext** | [SyntexPowerAppsEnvironmentsContext](#syntexpowerappsenvironmentscontext-class) |  |
 | **TlsTokenBindingPolicyValue** | [SPOTlsTokenBindingPolicyValue](#spotlstokenbindingpolicyvalue-enum) |  |
@@ -7732,72 +8023,73 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Office365Tenant(ClientRuntimeContext context)** |  |
 | **Office365Tenant(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddPublicCdnOrigin(string origin)** | void |  |
 | **AddSdnProvider(string identifier, string license)** | void |  |
-| **AddTenantCdnOrigin(SPOTenantCdnType cdnType, string originUrl)** | void |  |
-| **AddTenantTheme(string name, string themeJson)** | ClientResult\<bool\> |  |
-| **AddToOrgAssetsLibAndCdn(SPOTenantCdnType cdnType, ResourcePath libUrl, ResourcePath thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded)** | void |  |
-| **AddToOrgAssetsWithConfig(SPOTenantCdnType cdnType, ResourcePath libUrl, ResourcePath thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded, OrgAssetsLibraryConfigParam configParam)** | void |  |
-| **CreateGroupForSite(string siteUrl, string displayName, string alias, bool isPublic, GroupCreationParams optionalParams)** | void |  |
-| **CreateTenantCdnDefaultOrigins(SPOTenantCdnType cdnType)** | void |  |
-| **DeleteImportProfilePropertiesJob(Guid jobId)** | ClientResult\<bool\> |  |
+| **AddTenantCdnOrigin([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string originUrl)** | void |  |
+| **AddTenantTheme(string name, string themeJson)** | ClientResult<bool> |  |
+| **AddToOrgAssetsLibAndCdn([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, ResourcePath libUrl, ResourcePath thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded)** | void |  |
+| **AddToOrgAssetsWithConfig([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, ResourcePath libUrl, ResourcePath thumbnailUrl, OrgAssetType orgAssetType, bool defaultOriginAdded, OrgAssetsLibraryConfigParam configParam)** | void |  |
+| **CreateGroupForSite(string siteUrl, string displayName, string alias, bool isPublic, [GroupCreationParams](#groupcreationparams-class) optionalParams)** | void |  |
+| **CreateTenantCdnDefaultOrigins([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | void |  |
+| **DeleteImportProfilePropertiesJob(Guid jobId)** | ClientResult<bool> |  |
 | **DeleteTenantTheme(string name)** | void |  |
 | **DisableSharingForNonOwnersOfSite(string siteUrl)** | void |  |
-| **GetAllTenantThemes()** | ClientObjectList\<[ThemeProperties](#themeproperties-class)\> |  |
-| **GetCustomFontsMinorVersion(ResourcePath libUrl)** | ClientResult\<int\> |  |
-| **GetExternalUsers(int position, int pageSize, string filter, SortOrder sortOrder)** | [GetExternalUsersResults](#getexternalusersresults-class) |  |
-| **GetExternalUsersForSite(string siteUrl, int position, int pageSize, string filter, SortOrder sortOrder)** | [GetExternalUsersResults](#getexternalusersresults-class) |  |
-| **GetExternalUsersWithSortBy(int position, int pageSize, string filter, string sortPropertyName, SortOrder sortOrder)** | [GetExternalUsersResults](#getexternalusersresults-class) |  |
-| **GetHideDefaultThemes()** | ClientResult\<bool\> |  |
-| **GetIdleSessionSignOutForUnmanagedDevices()** | ClientResult\<string\> |  |
+| **GetAllTenantThemes()** | ClientObjectList<[ThemeProperties](#themeproperties-class)> |  |
+| **GetCustomFontsMinorVersion(ResourcePath libUrl)** | ClientResult<int> |  |
+| **GetExternalUsers(int position, int pageSize, string filter, [SortOrder](#sortorder-enum) sortOrder)** | [GetExternalUsersResults](#getexternalusersresults-class) |  |
+| **GetExternalUsersForSite(string siteUrl, int position, int pageSize, string filter, [SortOrder](#sortorder-enum) sortOrder)** | [GetExternalUsersResults](#getexternalusersresults-class) |  |
+| **GetExternalUsersWithSortBy(int position, int pageSize, string filter, string sortPropertyName, [SortOrder](#sortorder-enum) sortOrder)** | [GetExternalUsersResults](#getexternalusersresults-class) |  |
+| **GetHideDefaultThemes()** | ClientResult<bool> |  |
+| **GetIdleSessionSignOutForUnmanagedDevices()** | ClientResult<string> |  |
 | **GetImportProfilePropertyJob(Guid jobId)** | [ImportProfilePropertiesJobInfo](#importprofilepropertiesjobinfo-class) |  |
 | **GetImportProfilePropertyJobs()** | [ImportProfilePropertiesJobStatusCollection](#importprofilepropertiesjobstatuscollection-class) |  |
-| **GetPowerAppsEnvironmentList(Site rootSite)** | IEnumerable\<[PowerAppsEnvironment](#powerappsenvironment-class)\> |  |
-| **GetTenantCdnEnabled(SPOTenantCdnType cdnType)** | ClientResult\<bool\> |  |
-| **GetTenantCdnOrigins(SPOTenantCdnType cdnType)** | IList\<string\> |  |
-| **GetTenantCdnPolicies(SPOTenantCdnType cdnType)** | IList\<string\> |  |
+| **GetPowerAppsEnvironmentList(Site rootSite)** | IEnumerable<[PowerAppsEnvironment](#powerappsenvironment-class)> |  |
+| **GetTenantCdnEnabled([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | ClientResult<bool> |  |
+| **GetTenantCdnOrigins([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | IList<string> |  |
+| **GetTenantCdnPolicies([SPOTenantCdnType](#spotenantcdntype-enum) cdnType)** | IList<string> |  |
 | **GetTenantTheme(string name)** | [ThemeProperties](#themeproperties-class) |  |
 | **IncrementCustomFontsMinorVersion(ResourcePath libUrl)** | void |  |
-| **IsSharingDisabledForNonOwnersOfSite(string siteUrl)** | ClientResult\<bool\> |  |
+| **IsSharingDisabledForNonOwnersOfSite(string siteUrl)** | ClientResult<bool> |  |
 | **LogCustomFontsLargeUpload(int numCatalogs, int numFonts, int totalExpectedFiles)** | void |  |
-| **QueueImportProfileProperties(ImportProfilePropertiesUserIdType idType, string sourceDataIdProperty, IDictionary\<string, string\> propertyMap, string sourceUri)** | ClientResult\<Guid\> |  |
+| **QueueImportProfileProperties([ImportProfilePropertiesUserIdType](#importprofilepropertiesuseridtype-enum) idType, string sourceDataIdProperty, IDictionary<string, string> propertyMap, string sourceUri)** | ClientResult<Guid> |  |
 | **RemoveExternalUsers(string[] uniqueIds)** | [RemoveExternalUsersResults](#removeexternalusersresults-class) |  |
 | **RemoveFromOrgAssets(ResourcePath libUrl, Guid listId)** | void |  |
-| **RemoveFromOrgAssetsAndCdn(bool remove, SPOTenantCdnType cdnType, ResourcePath libUrl)** | void |  |
-| **RemovePreviousCustomFontUpload(IList\<string\> majVersions, ResourcePath libUrl)** | void |  |
+| **RemoveFromOrgAssetsAndCdn(bool remove, [SPOTenantCdnType](#spotenantcdntype-enum) cdnType, ResourcePath libUrl)** | void |  |
+| **RemovePreviousCustomFontUpload(IList<string> majVersions, ResourcePath libUrl)** | void |  |
 | **RemovePublicCdnOrigin(string originId)** | void |  |
 | **RemoveSdnProvider()** | void |  |
-| **RemoveTenantCdnOrigin(SPOTenantCdnType cdnType, string originUrl)** | void |  |
+| **RemoveTenantCdnOrigin([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, string originUrl)** | void |  |
 | **RevokeAllUserSessions(string userName)** | [SPOUserSessionRevocationResult](#spousersessionrevocationresult-class) |  |
-| **RevokeAllUserSessionsByPuid(IList\<string\> puidList)** | ClientObjectList\<[SPOUserSessionRevocationResult](#spousersessionrevocationresult-class)\> |  |
+| **RevokeAllUserSessionsByPuid(IList<string> puidList)** | ClientObjectList<[SPOUserSessionRevocationResult](#spousersessionrevocationresult-class)> |  |
 | **SetBlockDownloadFileTypePolicyData(bool blockDownloadFileTypePolicy, SPBlockDownloadFileTypeId[] fileTypeIds, Guid[] excludedBlockDownloadGroupIds)** | void |  |
 | **SetBlockDownloadFileTypePolicyExclusionList(Guid[] excludedBlockDownloadGroupIds)** | void |  |
-| **SetHideDefaultThemes(bool hideDefaultThemes)** | ClientResult\<bool\> |  |
-| **SetIdleSessionSignOutForUnmanagedDevices(bool enabled, TimeSpan warnAfter, TimeSpan signOutAfter)** | ClientResult\<bool\> |  |
+| **SetHideDefaultThemes(bool hideDefaultThemes)** | ClientResult<bool> |  |
+| **SetIdleSessionSignOutForUnmanagedDevices(bool enabled, TimeSpan warnAfter, TimeSpan signOutAfter)** | ClientResult<bool> |  |
 | **SetJitDlpPolicyData(bool markAllFilesAsSensitiveByDefault, ushort odbSensitivityRefreshWindowInHours, JITDlpExecutionMode executionMode)** | void |  |
 | **SetOrgAssetsLib(ResourcePath libUrl, ResourcePath thumbnailUrl, OrgAssetType orgAssetType)** | void |  |
 | **SetOrgAssetsLibWithConfig(ResourcePath libUrl, ResourcePath thumbnailUrl, OrgAssetType orgAssetType, OrgAssetsLibraryConfigParam configParam)** | void |  |
-| **SetTenantCdnEnabled(SPOTenantCdnType cdnType, bool isEnabled)** | void |  |
-| **SetTenantCdnPolicy(SPOTenantCdnType cdnType, SPOTenantCdnPolicyType policy, string policyValue)** | void |  |
+| **SetTenantCdnEnabled([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, bool isEnabled)** | void |  |
+| **SetTenantCdnPolicy([SPOTenantCdnType](#spotenantcdntype-enum) cdnType, [SPOTenantCdnPolicyType](#spotenantcdnpolicytype-enum) policy, string policyValue)** | void |  |
 | **SyncAadB2BManagementPolicy()** | void |  |
-| **UpdateTenantTheme(string name, string themeJson)** | ClientResult\<bool\> |  |
-| **UploadCustomFontsAndCatalogLib(IList\<CustomFontsResource\> customFontFiles, ResourcePath libUrl)** | ClientResult\<bool\> |  |
-# Office365TenantPropertyNames Class
+| **UpdateTenantTheme(string name, string themeJson)** | ClientResult<bool> |  |
+| **UploadCustomFontsAndCatalogLib(IList<CustomFontsResource> customFontFiles, ResourcePath libUrl)** | ClientResult<bool> |  |
+## Office365TenantPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -7994,14 +8286,15 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **WhoCanShareAllowList** | string |  |
 | **Workflow2010Disabled** | string |  |
 | **Workflows2013State** | string |  |
-# RemoveExternalUsersResults Class
+## RemoveExternalUsersResults Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8016,39 +8309,42 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **RemoveExternalUsersResults(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# RemoveExternalUsersResultsPropertyNames Class
+## RemoveExternalUsersResultsPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **RemoveFailed** | string |  |
 | **RemoveSucceeded** | string |  |
-# SensitiveByDefaultState Enum
+## SensitiveByDefaultState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **AllowExternalSharing** |  |
 | **BlockExternalSharing** |  |
-# SharingCapabilities Enum
+## SharingCapabilities Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8056,24 +8352,26 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **ExternalUserSharingOnly** |  |
 | **ExternalUserAndGuestSharing** |  |
 | **ExistingExternalUserSharingOnly** |  |
-# SharingDomainRestrictionModes Enum
+## SharingDomainRestrictionModes Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **AllowList** |  |
 | **BlockList** |  |
-# SharingLinkType Enum
+## SharingLinkType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8081,24 +8379,26 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **Direct** |  |
 | **Internal** |  |
 | **AnonymousAccess** |  |
-# SharingPermissionType Enum
+## SharingPermissionType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **View** |  |
 | **Edit** |  |
-# SharingRole Enum
+## SharingRole Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8107,46 +8407,50 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **Edit** |  |
 | **Review** |  |
 | **RestrictedView** |  |
-# SortOrder Enum
+## SortOrder Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Ascending** |  |
 | **Descending** |  |
-# SpecialCharactersState Enum
+## SpecialCharactersState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **NoPreference** |  |
 | **Allowed** |  |
 | **Disallowed** |  |
-# SPOAuthenticationContextPolicyAccessType Enum
+## SPOAuthenticationContextPolicyAccessType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **AllowLimitedAccess** |  |
 | **BlockAccess** |  |
-# SPOConditionalAccessPolicyType Enum
+## SPOConditionalAccessPolicyType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8154,24 +8458,26 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **AllowLimitedAccess** |  |
 | **BlockAccess** |  |
 | **AuthenticationContext** |  |
-# SPOLimitedAccessFileType Enum
+## SPOLimitedAccessFileType Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **OfficeOnlineFilesOnly** |  |
 | **WebPreviewableFiles** |  |
 | **OtherFiles** |  |
-# SPOTlsTokenBindingPolicyValue Enum
+## SPOTlsTokenBindingPolicyValue Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8179,14 +8485,15 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **Audit** |  |
 | **PassiveEnforcement** |  |
 | **StrictEnforcement** |  |
-# SPOUserSessionRevocationResult Class
+## SPOUserSessionRevocationResult Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8200,27 +8507,29 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPOUserSessionRevocationResult(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SPOUserSessionRevocationResultPropertyNames Class
+## SPOUserSessionRevocationResultPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **State** | string |  |
-# SPOUserSessionRevocationState Enum
+## SPOUserSessionRevocationState Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8229,12 +8538,13 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **Failure** |  |
 | **NonInstantaneousSuccess** |  |
 | **InstantaneousSuccess** |  |
-# StreamLaunchConfigValues Enum
+## StreamLaunchConfigValues Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -8242,14 +8552,15 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **LetMSDecide** |  |
 | **NewTenant** |  |
 | **StreamOnSharepoint** |  |
-# ThemeProperties Class
+## ThemeProperties Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8257,7 +8568,7 @@ Base class: ClientObject
 | **Editable** | bool |  |
 | **IsInverted** | bool |  |
 | **Name** | string |  |
-| **Palette** | IDictionary\<string, string\> |  |
+| **Palette** | IDictionary<string, string> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -8267,17 +8578,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ThemeProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ThemePropertiesPropertyNames Class
+## ThemePropertiesPropertyNames Class
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -8286,12 +8598,13 @@ Namespace: Microsoft.Online.SharePoint.TenantManagement
 | **IsInverted** | string |  |
 | **Name** | string |  |
 | **Palette** | string |  |
-# Workflows2013State Enum
+## Workflows2013State Enum
 
 Namespace: Microsoft.Online.SharePoint.TenantManagement
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|

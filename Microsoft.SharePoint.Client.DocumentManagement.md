@@ -1,28 +1,28 @@
-# Microsoft.SharePoint.Client.DocumentManagement.dll v.16.1.0.0 API documentation
+# Microsoft.SharePoint.Client.DocumentManagement v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [DocumentId Class](#documentid-class) | [DocumentSetObjectPropertyNames Class](#documentsetobjectpropertynames-class) | [DocumentSetVersionPropertyNames Class](#documentsetversionpropertynames-class) |
-| [MetadataDefaults Class](#metadatadefaults-class) | [DocumentSetTemplate Class](#documentsettemplate-class) | [SharedFieldCollection Class](#sharedfieldcollection-class) |
-| [ScriptTypeFactory Class](#scripttypefactory-class) | [DocumentSetTemplateObjectPropertyNames Class](#documentsettemplateobjectpropertynames-class) | [WelcomePageFieldCollection Class](#welcomepagefieldcollection-class) |
-| [AllowedContentTypeCollection Class](#allowedcontenttypecollection-class) | [DocumentSetVersion Class](#documentsetversion-class) | [ConfiguredMetadataNavigationItem Class](#configuredmetadatanavigationitem-class) |
-| [DefaultDocument Class](#defaultdocument-class) | [DocumentSetVersionCollection Class](#documentsetversioncollection-class) | [ConfiguredMetadataNavigationItemCollection Class](#configuredmetadatanavigationitemcollection-class) |
-| [DefaultDocumentCollection Class](#defaultdocumentcollection-class) | [DocumentSetVersionField Class](#documentsetversionfield-class) | [MetadataNavigationSettings Class](#metadatanavigationsettings-class) |
-| [DefaultDocumentPropertyNames Class](#defaultdocumentpropertynames-class) | [DocumentSetVersionItem Class](#documentsetversionitem-class) | [EmbedCodeConfiguration Class](#embedcodeconfiguration-class) |
-| [DocumentSet Class](#documentset-class) | [DocumentSetVersionObjectPropertyNames Class](#documentsetversionobjectpropertynames-class) | [VideoSet Class](#videoset-class) |
-# DocumentId Class
+| [DocumentId Class](#documentid-class) | [MetadataDefaults Class](#metadatadefaults-class) | [ScriptTypeFactory Class](#scripttypefactory-class) |
+| [AllowedContentTypeCollection Class](#allowedcontenttypecollection-class) | [DefaultDocument Class](#defaultdocument-class) | [DefaultDocumentCollection Class](#defaultdocumentcollection-class) |
+| [DefaultDocumentPropertyNames Class](#defaultdocumentpropertynames-class) | [DocumentSet Class](#documentset-class) | [DocumentSetObjectPropertyNames Class](#documentsetobjectpropertynames-class) |
+| [DocumentSetTemplate Class](#documentsettemplate-class) | [DocumentSetTemplateObjectPropertyNames Class](#documentsettemplateobjectpropertynames-class) | [DocumentSetVersion Class](#documentsetversion-class) |
+| [DocumentSetVersionCollection Class](#documentsetversioncollection-class) | [DocumentSetVersionField Class](#documentsetversionfield-class) | [DocumentSetVersionItem Class](#documentsetversionitem-class) |
+| [DocumentSetVersionObjectPropertyNames Class](#documentsetversionobjectpropertynames-class) | [DocumentSetVersionPropertyNames Class](#documentsetversionpropertynames-class) | [SharedFieldCollection Class](#sharedfieldcollection-class) |
+| [WelcomePageFieldCollection Class](#welcomepagefieldcollection-class) | [ConfiguredMetadataNavigationItem Class](#configuredmetadatanavigationitem-class) | [ConfiguredMetadataNavigationItemCollection Class](#configuredmetadatanavigationitemcollection-class) |
+| [MetadataNavigationSettings Class](#metadatanavigationsettings-class) | [EmbedCodeConfiguration Class](#embedcodeconfiguration-class) | [VideoSet Class](#videoset-class) |
+## DocumentId Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -35,25 +35,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DocumentId(ClientRuntimeContext context)** |  |
 | **DocumentId(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **SetDocIdSitePrefix(string prefix, bool scheduleAssignment, bool overwriteExistingIds)** | void |  |
-# MetadataDefaults Class
+## MetadataDefaults Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentManagement
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -66,36 +67,38 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MetadataDefaults(ClientRuntimeContext context, List list)** |  |
 | **MetadataDefaults(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **SetFieldDefault(Folder folder, string fieldName, string value)** | ClientResult\<bool\> |  |
+| **SetFieldDefault(Folder folder, string fieldName, string value)** | ClientResult<bool> |  |
 | **Update()** | void |  |
-# ScriptTypeFactory Class
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentManagement
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | IFromJson |  |
-# AllowedContentTypeCollection Class
+## AllowedContentTypeCollection Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObjectCollection<ContentTypeId>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -105,7 +108,7 @@ Base class: ClientObjectCollection<ContentTypeId>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -115,25 +118,26 @@ Base class: ClientObjectCollection<ContentTypeId>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **AllowedContentTypeCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(ContentTypeId ctId)** | void |  |
 | **Remove(ContentTypeId ctId)** | void |  |
-# DefaultDocument Class
+## DefaultDocument Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -149,19 +153,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DefaultDocument(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# DefaultDocumentCollection Class
+## DefaultDocumentCollection Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObjectCollection<[DefaultDocument](#defaultdocument-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -171,7 +176,7 @@ Base class: ClientObjectCollection<[DefaultDocument](#defaultdocument-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -181,38 +186,40 @@ Base class: ClientObjectCollection<[DefaultDocument](#defaultdocument-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DefaultDocumentCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(string name, ContentTypeId ctId, byte[] content)** | [DefaultDocument](#defaultdocument-class) |  |
-| **ChangeContentTypeForDocument(string name, ContentTypeId contentTypeId)** | ClientResult\<bool\> |  |
+| **ChangeContentTypeForDocument(string name, ContentTypeId contentTypeId)** | ClientResult<bool> |  |
 | **Remove(string name)** | void |  |
-# DefaultDocumentPropertyNames Class
+## DefaultDocumentPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ContentTypeId** | string |  |
 | **DocumentPath** | string |  |
 | **Name** | string |  |
-# DocumentSet Class
+## DocumentSet Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -226,37 +233,39 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DocumentSet(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Create(ClientRuntimeContext context, Folder parentFolder, string name, ContentTypeId ctid)** | ClientResult\<string\> |  |
-| **ExportDocumentSet()** | ClientResult\<Stream\> |  |
+| **Create(ClientRuntimeContext context, Folder parentFolder, string name, ContentTypeId ctid)** | ClientResult<string> |  |
+| **ExportDocumentSet()** | ClientResult<Stream> |  |
 | **GetDocumentSet(ClientRuntimeContext context, Folder folder)** | [DocumentSet](#documentset-class) |  |
 | **ImportDocumentSet(ClientRuntimeContext context, Stream archiveStream, string archiveName, Folder parentFolder, ContentTypeId docsetContentTypeId)** | [DocumentSet](#documentset-class) |  |
-# DocumentSetObjectPropertyNames Class
+## DocumentSetObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **VersionCollection** | string |  |
-# DocumentSetTemplate Class
+## DocumentSetTemplate Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -273,25 +282,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DocumentSetTemplate(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetContentTypeId(ClientRuntimeContext context)** | ClientResult\<ContentTypeId\> |  |
+| **GetContentTypeId(ClientRuntimeContext context)** | ClientResult<ContentTypeId> |  |
 | **GetDocumentSetTemplate(ClientRuntimeContext context, ContentType ct)** | [DocumentSetTemplate](#documentsettemplate-class) |  |
-| **IsChildOfDocumentSetContentType(ClientRuntimeContext context, ContentType ct)** | ClientResult\<bool\> |  |
+| **IsChildOfDocumentSetContentType(ClientRuntimeContext context, ContentType ct)** | ClientResult<bool> |  |
 | **Update(bool bPushDown)** | void |  |
-# DocumentSetTemplateObjectPropertyNames Class
+## DocumentSetTemplateObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -299,14 +309,15 @@ Namespace: Microsoft.SharePoint.Client.DocumentSet
 | **DefaultDocuments** | string |  |
 | **SharedFields** | string |  |
 | **WelcomePageFields** | string |  |
-# DocumentSetVersion Class
+## DocumentSetVersion Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -324,25 +335,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DocumentSetVersion(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetDisplayContents()** | IList\<[DocumentSetVersionItem](#documentsetversionitem-class)\> |  |
-| **GetDisplayFields()** | IList\<[DocumentSetVersionField](#documentsetversionfield-class)\> |  |
-# DocumentSetVersionCollection Class
+| **GetDisplayContents()** | IList<[DocumentSetVersionItem](#documentsetversionitem-class)> |  |
+| **GetDisplayFields()** | IList<[DocumentSetVersionField](#documentsetversionfield-class)> |  |
+## DocumentSetVersionCollection Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObjectCollection<[DocumentSetVersion](#documentsetversion-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -352,7 +364,7 @@ Base class: ClientObjectCollection<[DocumentSetVersion](#documentsetversion-clas
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -362,24 +374,25 @@ Base class: ClientObjectCollection<[DocumentSetVersion](#documentsetversion-clas
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DocumentSetVersionCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(bool isLastMajor, string comments)** | void |  |
-# DocumentSetVersionField Class
+## DocumentSetVersionField Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -388,19 +401,20 @@ Base class: ClientValueObject
 | **IsFieldFound** | bool |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# DocumentSetVersionItem Class
+## DocumentSetVersionItem Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -411,27 +425,29 @@ Base class: ClientValueObject
 | **Title** | string |  |
 | **VersionLabel** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# DocumentSetVersionObjectPropertyNames Class
+## DocumentSetVersionObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ParentCollection** | string |  |
-# DocumentSetVersionPropertyNames Class
+## DocumentSetVersionPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -439,14 +455,15 @@ Namespace: Microsoft.SharePoint.Client.DocumentSet
 | **Created** | string |  |
 | **CreatedBy** | string |  |
 | **VersionLabel** | string |  |
-# SharedFieldCollection Class
+## SharedFieldCollection Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObjectCollection<Field>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -456,7 +473,7 @@ Base class: ClientObjectCollection<Field>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -466,25 +483,26 @@ Base class: ClientObjectCollection<Field>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SharedFieldCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(Field fld)** | void |  |
 | **Remove(Field fld)** | void |  |
-# WelcomePageFieldCollection Class
+## WelcomePageFieldCollection Class
 
 Namespace: Microsoft.SharePoint.Client.DocumentSet
 
 Base class: ClientObjectCollection<Field>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -494,7 +512,7 @@ Base class: ClientObjectCollection<Field>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -504,25 +522,26 @@ Base class: ClientObjectCollection<Field>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **WelcomePageFieldCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(Field fld)** | void |  |
 | **Remove(Guid fieldId)** | void |  |
-# ConfiguredMetadataNavigationItem Class
+## ConfiguredMetadataNavigationItem Class
 
 Namespace: Microsoft.SharePoint.Client.MetadataNavigation
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -535,19 +554,20 @@ Base class: ClientValueObject
 | **IsMultiValueLookup** | bool |  |
 | **IsTaxonomyField** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ConfiguredMetadataNavigationItemCollection Class
+## ConfiguredMetadataNavigationItemCollection Class
 
 Namespace: Microsoft.SharePoint.Client.MetadataNavigation
 
 Base class: ClientValueObjectCollection<[ConfiguredMetadataNavigationItem](#configuredmetadatanavigationitem-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -555,19 +575,20 @@ Base class: ClientValueObjectCollection<[ConfiguredMetadataNavigationItem](#conf
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [ConfiguredMetadataNavigationItem](#configuredmetadatanavigationitem-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MetadataNavigationSettings Class
+## MetadataNavigationSettings Class
 
 Namespace: Microsoft.SharePoint.Client.MetadataNavigation
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -580,24 +601,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MetadataNavigationSettings(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetConfiguredSettings(ClientRuntimeContext context, ResourcePath listPath)** | ClientResult\<[ConfiguredMetadataNavigationItemCollection](#configuredmetadatanavigationitemcollection-class)\> |  |
-# EmbedCodeConfiguration Class
+| **GetConfiguredSettings(ClientRuntimeContext context, ResourcePath listPath)** | ClientResult<[ConfiguredMetadataNavigationItemCollection](#configuredmetadatanavigationitemcollection-class)> |  |
+## EmbedCodeConfiguration Class
 
 Namespace: Microsoft.SharePoint.Client.Video
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -611,19 +633,20 @@ Base class: ClientValueObject
 | **PreviewImagePath** | string |  |
 | **StartTime** | uint |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# VideoSet Class
+## VideoSet Class
 
 Namespace: Microsoft.SharePoint.Client.Video
 
 Base class: [DocumentSet](#documentset-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -637,16 +660,16 @@ Base class: [DocumentSet](#documentset-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **VideoSet(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateVideo(ClientRuntimeContext context, Folder parentFolder, string name, ContentTypeId ctid)** | ClientResult\<string\> |  |
-| **GetEmbedCode(ClientRuntimeContext context, string videoPath, EmbedCodeConfiguration properties)** | ClientResult\<string\> |  |
+| **CreateVideo(ClientRuntimeContext context, Folder parentFolder, string name, ContentTypeId ctid)** | ClientResult<string> |  |
+| **GetEmbedCode(ClientRuntimeContext context, string videoPath, [EmbedCodeConfiguration](#embedcodeconfiguration-class) properties)** | ClientResult<string> |  |
 | **MigrateVideo(ClientRuntimeContext context, File videoFile)** | ListItem |  |
-| **UploadVideo(ClientRuntimeContext context, List list, string fileName, Stream file, bool overwriteIfExists, string parentFolderPath)** | ClientResult\<string\> |  |
+| **UploadVideo(ClientRuntimeContext context, List list, string fileName, Stream file, bool overwriteIfExists, string parentFolderPath)** | ClientResult<string> |  |

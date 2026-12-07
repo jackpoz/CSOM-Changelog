@@ -1,48 +1,48 @@
-# Microsoft.SharePoint.Client.Search.dll v.16.1.0.0 API documentation
+# Microsoft.SharePoint.Client.Search v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [SearchTenantSettings Class](#searchtenantsettings-class) | [ReportTopQueriesData Class](#reporttopqueriesdata-class) | [Query Class](#query-class) |
-| [TenantClassification Class](#tenantclassification-class) | [ReportTopQueriesItem Class](#reporttopqueriesitem-class) | [QueryAutoCompletion Class](#queryautocompletion-class) |
-| [TenantRoutingSettings Class](#tenantroutingsettings-class) | [ScsEndpoint Class](#scsendpoint-class) | [QueryAutoCompletionMatch Class](#queryautocompletionmatch-class) |
-| [ContextCondition Class](#contextcondition-class) | [SearchEndpoints Class](#searchendpoints-class) | [QueryAutoCompletionResults Class](#queryautocompletionresults-class) |
-| [DrainingState Enum](#drainingstate-enum) | [SearchObjectOwnerResult Class](#searchobjectownerresult-class) | [QueryObjectPropertyNames Class](#queryobjectpropertynames-class) |
-| [ExpandedQueryParameters Class](#expandedqueryparameters-class) | [ControlMessage Class](#controlmessage-class) | [QueryPersonalizationData Class](#querypersonalizationdata-class) |
-| [PromotedResultQueryRule Class](#promotedresultqueryrule-class) | [MessageLevel Enum](#messagelevel-enum) | [QueryPropertyNames Class](#querypropertynames-class) |
-| [PromotedResults Class](#promotedresults-class) | [DocumentCrawlLog Class](#documentcrawllog-class) | [QueryPropertyValue Class](#querypropertyvalue-class) |
-| [PromotedResultsOperationsResult Class](#promotedresultsoperationsresult-class) | [SearchObjectLevel Enum](#searchobjectlevel-enum) | [QueryPropertyValueType Enum](#querypropertyvaluetype-enum) |
-| [QueryCondition Class](#querycondition-class) | [SearchObjectOwner Class](#searchobjectowner-class) | [QuerySuggestionQuery Class](#querysuggestionquery-class) |
-| [QueryConfiguration Class](#queryconfiguration-class) | [SiteContentProcessingInfoProvider Class](#sitecontentprocessinginfoprovider-class) | [QuerySuggestionRange Class](#querysuggestionrange-class) |
-| [QueryContext Class](#querycontext-class) | [TenantCrawlVersionsInfoProvider Class](#tenantcrawlversionsinfoprovider-class) | [QuerySuggestionResults Class](#querysuggestionresults-class) |
-| [QueryRoutingInfo Class](#queryroutinginfo-class) | [TenantRecycleBinInfoProvider Class](#tenantrecyclebininfoprovider-class) | [QueryUtility Class](#queryutility-class) |
-| [QueryState Enum](#querystate-enum) | [CertificateService Class](#certificateservice-class) | [RankingLabeling Class](#rankinglabeling-class) |
-| [ReportAbandonedQueries Class](#reportabandonedqueries-class) | [PushTenantManager Class](#pushtenantmanager-class) | [ReorderingRule Class](#reorderingrule-class) |
-| [ReportAbandonedQueriesData Class](#reportabandonedqueriesdata-class) | [PushTenantServiceInfo Class](#pushtenantserviceinfo-class) | [ReorderingRuleCollection Class](#reorderingrulecollection-class) |
-| [ReportAbandonedQueriesItem Class](#reportabandonedqueriesitem-class) | [PushTenantServiceInfoPropertyNames Class](#pushtenantserviceinfopropertynames-class) | [ReorderingRuleMatchType Enum](#reorderingrulematchtype-enum) |
-| [ReportBase Class](#reportbase-class) | [SearchConfigurationPortability Class](#searchconfigurationportability-class) | [ResultTable Class](#resulttable-class) |
-| [ReportNoResultData Class](#reportnoresultdata-class) | [SearchConfigurationPortabilityPropertyNames Class](#searchconfigurationportabilitypropertynames-class) | [ResultTableCollection Class](#resulttablecollection-class) |
-| [ReportNoResultItem Class](#reportnoresultitem-class) | [CustomQuerySuggestions Class](#customquerysuggestions-class) | [ScriptTypeFactory Class](#scripttypefactory-class) |
-| [ReportNoResultQueries Class](#reportnoresultqueries-class) | [KeywordQuery Class](#keywordquery-class) | [SearchExecutor Class](#searchexecutor-class) |
-| [ReportNumberOfQueries Class](#reportnumberofqueries-class) | [KeywordQueryObjectPropertyNames Class](#keywordqueryobjectpropertynames-class) | [Sort Class](#sort-class) |
-| [ReportNumberOfQueriesData Class](#reportnumberofqueriesdata-class) | [KeywordQueryProperties Class](#keywordqueryproperties-class) | [SortCollection Class](#sortcollection-class) |
-| [ReportNumberOfQueriesItem Class](#reportnumberofqueriesitem-class) | [KeywordQueryPropertyNames Class](#keywordquerypropertynames-class) | [SortDirection Enum](#sortdirection-enum) |
-| [ReportQueryRules Class](#reportqueryrules-class) | [KnownTableTypes Class](#knowntabletypes-class) | [StringCollection Class](#stringcollection-class) |
-| [ReportQueryRulesData Class](#reportqueryrulesdata-class) | [PersonalResultSuggestion Class](#personalresultsuggestion-class) | [TenantCustomQuerySuggestions Class](#tenantcustomquerysuggestions-class) |
-| [ReportQueryRulesItem Class](#reportqueryrulesitem-class) | [PopularQuery Class](#popularquery-class) |   |
-| [ReportTopQueries Class](#reporttopqueries-class) | [PopularTenantQuery Class](#populartenantquery-class) |   |
-# SearchTenantSettings Class
+| [SearchTenantSettings Class](#searchtenantsettings-class) | [TenantClassification Class](#tenantclassification-class) | [TenantRoutingSettings Class](#tenantroutingsettings-class) |
+| [ContextCondition Class](#contextcondition-class) | [DrainingState Enum](#drainingstate-enum) | [ExpandedQueryParameters Class](#expandedqueryparameters-class) |
+| [PromotedResultQueryRule Class](#promotedresultqueryrule-class) | [PromotedResults Class](#promotedresults-class) | [PromotedResultsOperationsResult Class](#promotedresultsoperationsresult-class) |
+| [QueryCondition Class](#querycondition-class) | [QueryConfiguration Class](#queryconfiguration-class) | [QueryContext Class](#querycontext-class) |
+| [QueryRoutingInfo Class](#queryroutinginfo-class) | [QueryState Enum](#querystate-enum) | [ReportAbandonedQueries Class](#reportabandonedqueries-class) |
+| [ReportAbandonedQueriesData Class](#reportabandonedqueriesdata-class) | [ReportAbandonedQueriesItem Class](#reportabandonedqueriesitem-class) | [ReportBase Class](#reportbase-class) |
+| [ReportNoResultData Class](#reportnoresultdata-class) | [ReportNoResultItem Class](#reportnoresultitem-class) | [ReportNoResultQueries Class](#reportnoresultqueries-class) |
+| [ReportNumberOfQueries Class](#reportnumberofqueries-class) | [ReportNumberOfQueriesData Class](#reportnumberofqueriesdata-class) | [ReportNumberOfQueriesItem Class](#reportnumberofqueriesitem-class) |
+| [ReportQueryRules Class](#reportqueryrules-class) | [ReportQueryRulesData Class](#reportqueryrulesdata-class) | [ReportQueryRulesItem Class](#reportqueryrulesitem-class) |
+| [ReportTopQueries Class](#reporttopqueries-class) | [ReportTopQueriesData Class](#reporttopqueriesdata-class) | [ReportTopQueriesItem Class](#reporttopqueriesitem-class) |
+| [ScsEndpoint Class](#scsendpoint-class) | [SearchEndpoints Class](#searchendpoints-class) | [SearchObjectOwnerResult Class](#searchobjectownerresult-class) |
+| [ControlMessage Class](#controlmessage-class) | [MessageLevel Enum](#messagelevel-enum) | [DocumentCrawlLog Class](#documentcrawllog-class) |
+| [SearchObjectLevel Enum](#searchobjectlevel-enum) | [SearchObjectOwner Class](#searchobjectowner-class) | [SiteContentProcessingInfoProvider Class](#sitecontentprocessinginfoprovider-class) |
+| [TenantCrawlVersionsInfoProvider Class](#tenantcrawlversionsinfoprovider-class) | [TenantRecycleBinInfoProvider Class](#tenantrecyclebininfoprovider-class) | [CertificateService Class](#certificateservice-class) |
+| [PushTenantManager Class](#pushtenantmanager-class) | [PushTenantServiceInfo Class](#pushtenantserviceinfo-class) | [PushTenantServiceInfoPropertyNames Class](#pushtenantserviceinfopropertynames-class) |
+| [SearchConfigurationPortability Class](#searchconfigurationportability-class) | [SearchConfigurationPortabilityPropertyNames Class](#searchconfigurationportabilitypropertynames-class) | [CustomQuerySuggestions Class](#customquerysuggestions-class) |
+| [KeywordQuery Class](#keywordquery-class) | [KeywordQueryObjectPropertyNames Class](#keywordqueryobjectpropertynames-class) | [KeywordQueryProperties Class](#keywordqueryproperties-class) |
+| [KeywordQueryPropertyNames Class](#keywordquerypropertynames-class) | [KnownTableTypes Class](#knowntabletypes-class) | [PersonalResultSuggestion Class](#personalresultsuggestion-class) |
+| [PopularQuery Class](#popularquery-class) | [PopularTenantQuery Class](#populartenantquery-class) | [Query Class](#query-class) |
+| [QueryAutoCompletion Class](#queryautocompletion-class) | [QueryAutoCompletionMatch Class](#queryautocompletionmatch-class) | [QueryAutoCompletionResults Class](#queryautocompletionresults-class) |
+| [QueryObjectPropertyNames Class](#queryobjectpropertynames-class) | [QueryPersonalizationData Class](#querypersonalizationdata-class) | [QueryPropertyNames Class](#querypropertynames-class) |
+| [QueryPropertyValue Class](#querypropertyvalue-class) | [QueryPropertyValueType Enum](#querypropertyvaluetype-enum) | [QuerySuggestionQuery Class](#querysuggestionquery-class) |
+| [QuerySuggestionRange Class](#querysuggestionrange-class) | [QuerySuggestionResults Class](#querysuggestionresults-class) | [QueryUtility Class](#queryutility-class) |
+| [RankingLabeling Class](#rankinglabeling-class) | [ReorderingRule Class](#reorderingrule-class) | [ReorderingRuleCollection Class](#reorderingrulecollection-class) |
+| [ReorderingRuleMatchType Enum](#reorderingrulematchtype-enum) | [ResultTable Class](#resulttable-class) | [ResultTableCollection Class](#resulttablecollection-class) |
+| [ScriptTypeFactory Class](#scripttypefactory-class) | [SearchExecutor Class](#searchexecutor-class) | [Sort Class](#sort-class) |
+| [SortCollection Class](#sortcollection-class) | [SortDirection Enum](#sortdirection-enum) | [StringCollection Class](#stringcollection-class) |
+| [TenantCustomQuerySuggestions Class](#tenantcustomquerysuggestions-class) |   |   |
+## SearchTenantSettings Class
 
 Namespace: Microsoft.Office.Server.Search.lib.OM.SearchSubscriptionSettings
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -55,19 +55,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SearchTenantSettings(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantClassification Class
+## TenantClassification Class
 
 Namespace: Microsoft.Office.Server.Search.lib.OM.SearchSubscriptionSettings
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -80,19 +81,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantClassification(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# TenantRoutingSettings Class
+## TenantRoutingSettings Class
 
 Namespace: Microsoft.Office.Server.Search.lib.OM.SearchSubscriptionSettings
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -105,96 +107,101 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantRoutingSettings(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ContextCondition Class
+## ContextCondition Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ContextConditionType** | string |  |
 | **SourceId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# DrainingState Enum
+## DrainingState Enum
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **PrivateOneDrive** |  |
 | **PublicOneDrive** |  |
-# ExpandedQueryParameters Class
+## ExpandedQueryParameters Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Properties** | IDictionary\<string, Object\> |  |
+| **Properties** | IDictionary<string, Object> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PromotedResultQueryRule Class
+## PromotedResultQueryRule Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Contact** | string |  |
-| **ContextConditions** | IList\<[ContextCondition](#contextcondition-class)\> |  |
+| **ContextConditions** | IList<[ContextCondition](#contextcondition-class)> |  |
 | **CreationDate** | DateTime |  |
 | **DisplayName** | string |  |
 | **EndDate** | DateTime |  |
 | **IsPromotedResultsOnly** | bool |  |
 | **LastModifiedDate** | DateTime |  |
-| **PromotedResults** | IList\<[PromotedResults](#promotedresults-class)\> |  |
-| **QueryConditions** | IList\<[QueryCondition](#querycondition-class)\> |  |
+| **PromotedResults** | IList<[PromotedResults](#promotedresults-class)> |  |
+| **QueryConditions** | IList<[QueryCondition](#querycondition-class)> |  |
 | **ReviewDate** | DateTime |  |
 | **StartDate** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PromotedResults Class
+## PromotedResults Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -204,38 +211,40 @@ Base class: ClientValueObject
 | **Title** | string |  |
 | **Url** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PromotedResultsOperationsResult Class
+## PromotedResultsOperationsResult Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Result** | IList\<[PromotedResultQueryRule](#promotedresultqueryrule-class)\> |  |
+| **Result** | IList<[PromotedResultQueryRule](#promotedresultqueryrule-class)> |  |
 | **SearchObjectOwner** | [SearchObjectOwnerResult](#searchobjectownerresult-class) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryCondition Class
+## QueryCondition Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -243,21 +252,22 @@ Base class: ClientValueObject
 | **MatchingOptions** | string |  |
 | **QueryConditionType** | string |  |
 | **SubjectTermsOrigin** | string |  |
-| **Terms** | IList\<string\> |  |
+| **Terms** | IList<string> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryConfiguration Class
+## QueryConfiguration Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -266,59 +276,62 @@ Base class: ClientValueObject
 | **QueryRoutingInfo** | [QueryRoutingInfo](#queryroutinginfo-class) |  |
 | **SearchEndpoints** | [SearchEndpoints](#searchendpoints-class) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryContext Class
+## QueryContext Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **GroupObjectIds** | IList\<Guid\> |  |
+| **GroupObjectIds** | IList<Guid> |  |
 | **PortalUrl** | string |  |
-| **RoleIds** | IList\<Guid\> |  |
+| **RoleIds** | IList<Guid> |  |
 | **SpSiteId** | Guid |  |
 | **SpWebId** | Guid |  |
 | **TenantInstanceId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryRoutingInfo Class
+## QueryRoutingInfo Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **QueryState** | [QueryState](#querystate-enum) |  |
-| **SearchEndpoints** | IList\<[SearchEndpoints](#searchendpoints-class)\> |  |
+| **SearchEndpoints** | IList<[SearchEndpoints](#searchendpoints-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryState Enum
+## QueryState Enum
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -329,33 +342,35 @@ Namespace: Microsoft.Office.Server.Search.REST
 | **SharePointSharedLssOdbMerged** |  |
 | **SubstrateOnly** |  |
 | **TSSIsPrimary** |  |
-# ReportAbandonedQueries Class
+## ReportAbandonedQueries Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: [ReportBase](#reportbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Reports** | IList\<[ReportAbandonedQueriesItem](#reportabandonedqueriesitem-class)\> |  |
+| **Reports** | IList<[ReportAbandonedQueriesItem](#reportabandonedqueriesitem-class)> |  |
 | **TypeId** | string |  |
 | **FarmId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportAbandonedQueriesData Class
+## ReportAbandonedQueriesData Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -364,56 +379,59 @@ Base class: ClientValueObject
 | **ResultSource** | string |  |
 | **Total** | long |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportAbandonedQueriesItem Class
+## ReportAbandonedQueriesItem Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Date** | string |  |
-| **Report** | IList\<[ReportAbandonedQueriesData](#reportabandonedqueriesdata-class)\> |  |
+| **Report** | IList<[ReportAbandonedQueriesData](#reportabandonedqueriesdata-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportBase Class
+## ReportBase Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **FarmId** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportNoResultData Class
+## ReportNoResultData Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -422,76 +440,80 @@ Base class: ClientValueObject
 | **ResultSource** | string |  |
 | **Total** | long |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportNoResultItem Class
+## ReportNoResultItem Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Date** | string |  |
-| **Report** | IList\<[ReportNoResultData](#reportnoresultdata-class)\> |  |
+| **Report** | IList<[ReportNoResultData](#reportnoresultdata-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportNoResultQueries Class
+## ReportNoResultQueries Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: [ReportBase](#reportbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Reports** | IList\<[ReportNoResultItem](#reportnoresultitem-class)\> |  |
+| **Reports** | IList<[ReportNoResultItem](#reportnoresultitem-class)> |  |
 | **TypeId** | string |  |
 | **FarmId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportNumberOfQueries Class
+## ReportNumberOfQueries Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: [ReportBase](#reportbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Reports** | IList\<[ReportNumberOfQueriesItem](#reportnumberofqueriesitem-class)\> |  |
+| **Reports** | IList<[ReportNumberOfQueriesItem](#reportnumberofqueriesitem-class)> |  |
 | **TypeId** | string |  |
 | **FarmId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportNumberOfQueriesData Class
+## ReportNumberOfQueriesData Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -499,57 +521,60 @@ Base class: ClientValueObject
 | **ResultSource** | string |  |
 | **TotalQueries** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportNumberOfQueriesItem Class
+## ReportNumberOfQueriesItem Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Date** | string |  |
-| **Report** | IList\<[ReportNumberOfQueriesData](#reportnumberofqueriesdata-class)\> |  |
+| **Report** | IList<[ReportNumberOfQueriesData](#reportnumberofqueriesdata-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportQueryRules Class
+## ReportQueryRules Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: [ReportBase](#reportbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Reports** | IList\<[ReportQueryRulesItem](#reportqueryrulesitem-class)\> |  |
+| **Reports** | IList<[ReportQueryRulesItem](#reportqueryrulesitem-class)> |  |
 | **TypeId** | string |  |
 | **FarmId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportQueryRulesData Class
+## ReportQueryRulesData Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -565,57 +590,60 @@ Base class: ClientValueObject
 | **ResultSource** | string |  |
 | **TimesFired** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportQueryRulesItem Class
+## ReportQueryRulesItem Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Date** | string |  |
-| **Report** | IList\<[ReportQueryRulesData](#reportqueryrulesdata-class)\> |  |
+| **Report** | IList<[ReportQueryRulesData](#reportqueryrulesdata-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportTopQueries Class
+## ReportTopQueries Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: [ReportBase](#reportbase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Reports** | IList\<[ReportTopQueriesItem](#reporttopqueriesitem-class)\> |  |
+| **Reports** | IList<[ReportTopQueriesItem](#reporttopqueriesitem-class)> |  |
 | **TypeId** | string |  |
 | **FarmId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportTopQueriesData Class
+## ReportTopQueriesData Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -624,57 +652,60 @@ Base class: ClientValueObject
 | **ResultSource** | string |  |
 | **Total** | long |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReportTopQueriesItem Class
+## ReportTopQueriesItem Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Date** | string |  |
-| **Report** | IList\<[ReportTopQueriesData](#reporttopqueriesdata-class)\> |  |
+| **Report** | IList<[ReportTopQueriesData](#reporttopqueriesdata-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ScsEndpoint Class
+## ScsEndpoint Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **FarmLabel** | string |  |
 | **PushServiceLocation** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SearchEndpoints Class
+## SearchEndpoints Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -684,19 +715,20 @@ Base class: ClientValueObject
 | **QueryContext** | [QueryContext](#querycontext-class) |  |
 | **QueryEndpoint** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SearchObjectOwnerResult Class
+## SearchObjectOwnerResult Class
 
 Namespace: Microsoft.Office.Server.Search.REST
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -704,19 +736,20 @@ Base class: ClientValueObject
 | **SiteId** | string |  |
 | **TenantId** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ControlMessage Class
+## ControlMessage Class
 
 Namespace: Microsoft.Office.Server.Search.WebControls
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -733,31 +766,33 @@ Base class: ClientValueObject
 | **stackTrace** | string |  |
 | **type** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MessageLevel Enum
+## MessageLevel Enum
 
 Namespace: Microsoft.Office.Server.Search.WebControls
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Information** |  |
 | **Warning** |  |
 | **Error** |  |
-# DocumentCrawlLog Class
+## DocumentCrawlLog Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Administration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -770,24 +805,25 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DocumentCrawlLog(ClientRuntimeContext context, Site site)** |  |
 | **DocumentCrawlLog(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetCrawledUrls(bool getCountOnly, long maxRows, string queryString, bool isLike, int contentSourceID, int errorLevel, int errorID, DateTime startDateTime, DateTime endDateTime)** | ClientResult\<SimpleDataTable\> |  |
-| **GetUnsuccesfulCrawledUrls(string displayUrl, DateTime startDateTime, DateTime endDateTime)** | ClientResult\<SimpleDataTable\> |  |
-# SearchObjectLevel Enum
+| **GetCrawledUrls(bool getCountOnly, long maxRows, string queryString, bool isLike, int contentSourceID, int errorLevel, int errorID, DateTime startDateTime, DateTime endDateTime)** | ClientResult<SimpleDataTable> |  |
+| **GetUnsuccesfulCrawledUrls(string displayUrl, DateTime startDateTime, DateTime endDateTime)** | ClientResult<SimpleDataTable> |  |
+## SearchObjectLevel Enum
 
 Namespace: Microsoft.SharePoint.Client.Search.Administration
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -795,14 +831,15 @@ Namespace: Microsoft.SharePoint.Client.Search.Administration
 | **SPSite** |  |
 | **SPSiteSubscription** |  |
 | **Ssa** |  |
-# SearchObjectOwner Class
+## SearchObjectOwner Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Administration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -815,20 +852,21 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **SearchObjectOwner(ClientRuntimeContext context, SearchObjectLevel lowestCurrentLevelToUse)** |  |
+| **SearchObjectOwner(ClientRuntimeContext context, [SearchObjectLevel](#searchobjectlevel-enum) lowestCurrentLevelToUse)** |  |
 | **SearchObjectOwner(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SiteContentProcessingInfoProvider Class
+## SiteContentProcessingInfoProvider Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Administration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -841,28 +879,29 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SiteContentProcessingInfoProvider(ClientRuntimeContext context, Site site)** |  |
 | **SiteContentProcessingInfoProvider(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Create(ClientRuntimeContext context)** | [SiteContentProcessingInfoProvider](#sitecontentprocessinginfoprovider-class) |  |
-| **GetAzureContainerToken()** | ClientResult\<string\> |  |
-| **NotifyContentProcessingStatus(Guid webId, Guid listId, Guid uniqueId, IDictionary\<string, string\> properties)** | void |  |
+| **GetAzureContainerToken()** | ClientResult<string> |  |
+| **NotifyContentProcessingStatus(Guid webId, Guid listId, Guid uniqueId, IDictionary<string, string> properties)** | void |  |
 | **ReportContentProcessingStatus(Guid webId, Guid listId, Guid uniqueId, string azureContainerTokenUri, byte[] encryptionKey, int priority, long errorCode, string errorDescription)** | void |  |
-# TenantCrawlVersionsInfoProvider Class
+## TenantCrawlVersionsInfoProvider Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Administration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -875,31 +914,32 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantCrawlVersionsInfoProvider(ClientRuntimeContext context, Site site)** |  |
 | **TenantCrawlVersionsInfoProvider(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DisableCrawlVersions(Guid siteId)** | ClientResult\<bool\> |  |
-| **DisableCrawlVersionsForTenant()** | ClientResult\<bool\> |  |
-| **EnableCrawlVersions(Guid siteId)** | ClientResult\<bool\> |  |
-| **EnableCrawlVersionsForTenant()** | ClientResult\<bool\> |  |
-| **GetSiteCrawlVersionStatus(Guid siteId)** | ClientResult\<IDictionary\<string, string\>\> |  |
-| **IsCrawlVersionsEnabled(Guid siteId)** | ClientResult\<bool\> |  |
-| **IsCrawlVersionsEnabledForTenant()** | ClientResult\<bool\> |  |
-# TenantRecycleBinInfoProvider Class
+| **DisableCrawlVersions(Guid siteId)** | ClientResult<bool> |  |
+| **DisableCrawlVersionsForTenant()** | ClientResult<bool> |  |
+| **EnableCrawlVersions(Guid siteId)** | ClientResult<bool> |  |
+| **EnableCrawlVersionsForTenant()** | ClientResult<bool> |  |
+| **GetSiteCrawlVersionStatus(Guid siteId)** | ClientResult<IDictionary<string, string>> |  |
+| **IsCrawlVersionsEnabled(Guid siteId)** | ClientResult<bool> |  |
+| **IsCrawlVersionsEnabledForTenant()** | ClientResult<bool> |  |
+## TenantRecycleBinInfoProvider Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Administration
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -912,27 +952,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TenantRecycleBinInfoProvider(ClientRuntimeContext context, Site site)** |  |
 | **TenantRecycleBinInfoProvider(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DisableRecycleBinDiscoverabilityForTenant()** | ClientResult\<bool\> |  |
-| **EnableRecycleBinDiscoverabilityForTenant()** | ClientResult\<bool\> |  |
-| **IsRecycleBinDiscoverabilityEnabledForTenant()** | ClientResult\<bool\> |  |
-# CertificateService Class
+| **DisableRecycleBinDiscoverabilityForTenant()** | ClientResult<bool> |  |
+| **EnableRecycleBinDiscoverabilityForTenant()** | ClientResult<bool> |  |
+| **IsRecycleBinDiscoverabilityEnabledForTenant()** | ClientResult<bool> |  |
+## CertificateService Class
 
 Namespace: Microsoft.SharePoint.Client.Search.ContentPush
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -945,26 +986,27 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CertificateService(ClientRuntimeContext context)** |  |
 | **CertificateService(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CertificateSettings()** | ClientResult\<IDictionary\<string, Object\>\> |  |
-| **ValidContentEncryptionCertificates()** | IEnumerable\<byte[]\> |  |
-# PushTenantManager Class
+| **CertificateSettings()** | ClientResult<IDictionary<string, Object>> |  |
+| **ValidContentEncryptionCertificates()** | IEnumerable<byte[]> |  |
+## PushTenantManager Class
 
 Namespace: Microsoft.SharePoint.Client.Search.ContentPush
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -977,37 +1019,38 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PushTenantManager(ClientRuntimeContext context)** |  |
 | **PushTenantManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DeleteAllCloudHybridSearchContent()** | ClientResult\<long\> |  |
+| **DeleteAllCloudHybridSearchContent()** | ClientResult<long> |  |
 | **GetPushServiceInfo()** | [PushTenantServiceInfo](#pushtenantserviceinfo-class) |  |
 | **GetSPOTenantInfo()** | [PushTenantServiceInfo](#pushtenantserviceinfo-class) |  |
 | **GetTenantInfo()** | [PushTenantServiceInfo](#pushtenantserviceinfo-class) |  |
 | **PreparePushTenant()** | void |  |
-# PushTenantServiceInfo Class
+## PushTenantServiceInfo Class
 
 Namespace: Microsoft.SharePoint.Client.Search.ContentPush
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **AuthenticationRealm** | string |  |
 | **EndpointAddress** | string |  |
-| **ServiceProperties** | IDictionary\<string, Object\> |  |
+| **ServiceProperties** | IDictionary<string, Object> |  |
 | **TenantId** | string |  |
-| **ValidContentEncryptionCertificates** | IEnumerable\<byte[]\> |  |
+| **ValidContentEncryptionCertificates** | IEnumerable<byte[]> |  |
 | **ValidUntil** | DateTime |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
@@ -1018,17 +1061,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PushTenantServiceInfo(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# PushTenantServiceInfoPropertyNames Class
+## PushTenantServiceInfoPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.ContentPush
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1038,14 +1082,15 @@ Namespace: Microsoft.SharePoint.Client.Search.ContentPush
 | **TenantId** | string |  |
 | **ValidContentEncryptionCertificates** | string |  |
 | **ValidUntil** | string |  |
-# SearchConfigurationPortability Class
+## SearchConfigurationPortability Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Portability
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1059,56 +1104,59 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SearchConfigurationPortability(ClientRuntimeContext context)** |  |
 | **SearchConfigurationPortability(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DeleteSearchConfiguration(SearchObjectOwner owningScope, string searchConfiguration)** | void |  |
-| **ExportSearchConfiguration(SearchObjectOwner owningScope)** | ClientResult\<string\> |  |
-| **ImportSearchConfiguration(SearchObjectOwner owningScope, string searchConfiguration)** | void |  |
-# SearchConfigurationPortabilityPropertyNames Class
+| **DeleteSearchConfiguration([SearchObjectOwner](#searchobjectowner-class) owningScope, string searchConfiguration)** | void |  |
+| **ExportSearchConfiguration([SearchObjectOwner](#searchobjectowner-class) owningScope)** | ClientResult<string> |  |
+| **ImportSearchConfiguration([SearchObjectOwner](#searchobjectowner-class) owningScope, string searchConfiguration)** | void |  |
+## SearchConfigurationPortabilityPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Portability
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ImportWarnings** | string |  |
-# CustomQuerySuggestions Class
+## CustomQuerySuggestions Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **LCID** | int |  |
-| **Queries** | IList\<string\> |  |
+| **Queries** | IList<string> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# KeywordQuery Class
+## KeywordQuery Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: [Query](#query-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1148,7 +1196,7 @@ Base class: [Query](#query-class)
 | **PropertiesToGenerateAcronyms** | [StringCollection](#stringcollection-class) |  |
 | **QueryTag** | string |  |
 | **QueryTemplate** | string |  |
-| **QueryTemplateParameters** | IDictionary\<string, bool\> |  |
+| **QueryTemplateParameters** | IDictionary<string, bool> |  |
 | **QueryText** | string |  |
 | **RankingModelId** | string |  |
 | **ResultsUrl** | string |  |
@@ -1172,18 +1220,19 @@ Base class: [Query](#query-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **KeywordQuery(ClientRuntimeContext context)** |  |
 | **KeywordQuery(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# KeywordQueryObjectPropertyNames Class
+## KeywordQueryObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1192,14 +1241,15 @@ Namespace: Microsoft.SharePoint.Client.Search.Query
 | **ReorderingRules** | string |  |
 | **SelectProperties** | string |  |
 | **SortList** | string |  |
-# KeywordQueryProperties Class
+## KeywordQueryProperties Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1213,23 +1263,24 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **KeywordQueryProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetQueryPropertyValue(string name)** | ClientResult\<[QueryPropertyValue](#querypropertyvalue-class)\> |  |
-| **SetQueryPropertyValue(string name, QueryPropertyValue val)** | void |  |
-# KeywordQueryPropertyNames Class
+| **GetQueryPropertyValue(string name)** | ClientResult<[QueryPropertyValue](#querypropertyvalue-class)> |  |
+| **SetQueryPropertyValue(string name, [QueryPropertyValue](#querypropertyvalue-class) val)** | void |  |
+## KeywordQueryPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1241,17 +1292,18 @@ Namespace: Microsoft.SharePoint.Client.Search.Query
 | **TimeZoneId** | string |  |
 | **TrimDuplicatesIncludeId** | string |  |
 | **UseOLSQuery** | string |  |
-# KnownTableTypes Class
+## KnownTableTypes Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **IsKnownTableType(string tableType)** | bool |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1261,14 +1313,15 @@ Namespace: Microsoft.SharePoint.Client.Search.Query
 | **RefinementResults** | string |  |
 | **InterleavingInformation** | string |  |
 | **PersonalFavoriteResults** | string |  |
-# PersonalResultSuggestion Class
+## PersonalResultSuggestion Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1277,19 +1330,20 @@ Base class: ClientValueObject
 | **Title** | string |  |
 | **Url** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PopularQuery Class
+## PopularQuery Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1298,19 +1352,20 @@ Base class: ClientValueObject
 | **QueryCount** | int |  |
 | **QueryText** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PopularTenantQuery Class
+## PopularTenantQuery Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1323,19 +1378,20 @@ Base class: ClientValueObject
 | **SourceId** | Guid |  |
 | **WebId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# Query Class
+## Query Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1362,7 +1418,7 @@ Base class: ClientObject
 | **PropertiesToGenerateAcronyms** | [StringCollection](#stringcollection-class) |  |
 | **QueryTag** | string |  |
 | **QueryTemplate** | string |  |
-| **QueryTemplateParameters** | IDictionary\<string, bool\> |  |
+| **QueryTemplateParameters** | IDictionary<string, bool> |  |
 | **QueryText** | string |  |
 | **RankingModelId** | string |  |
 | **ResultsUrl** | string |  |
@@ -1386,50 +1442,52 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Query(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **ExportQueryLogs(string userName, DateTime startTime)** | ClientResult\<string\> |  |
-| **GetQueryCompletions(int numberOfCompletions, string selectedSources, int cursorPosition)** | ClientResult\<[QueryAutoCompletionResults](#queryautocompletionresults-class)\> |  |
-| **GetQuerySuggestionsWithPopularResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, int iNumberOfPopularResultSuggestions, bool fPreQuerySuggestions, bool fHitHighlighting, bool fCapitalizeFirstLetters, bool fPrefixMatchAllTerms)** | ClientResult\<[QuerySuggestionResults](#querysuggestionresults-class)\> |  |
-| **GetQuerySuggestionsWithResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, bool fPreQuerySuggestions, bool fHitHighlighting, bool fCapitalizeFirstLetters, bool fPrefixMatchAllTerms)** | ClientResult\<[QuerySuggestionResults](#querysuggestionresults-class)\> |  |
-| **GetZeroTermsQuerySuggestionsWithPopularResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, int iNumberOfPopularResultSuggestions, bool fCapitalizeFirstLetters)** | ClientResult\<[QuerySuggestionResults](#querysuggestionresults-class)\> |  |
-| **GetZeroTermsQuerySuggestionsWithResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, bool fCapitalizeFirstLetters)** | ClientResult\<[QuerySuggestionResults](#querysuggestionresults-class)\> |  |
-# QueryAutoCompletion Class
+| **ExportQueryLogs(string userName, DateTime startTime)** | ClientResult<string> |  |
+| **GetQueryCompletions(int numberOfCompletions, string selectedSources, int cursorPosition)** | ClientResult<[QueryAutoCompletionResults](#queryautocompletionresults-class)> |  |
+| **GetQuerySuggestionsWithPopularResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, int iNumberOfPopularResultSuggestions, bool fPreQuerySuggestions, bool fHitHighlighting, bool fCapitalizeFirstLetters, bool fPrefixMatchAllTerms)** | ClientResult<[QuerySuggestionResults](#querysuggestionresults-class)> |  |
+| **GetQuerySuggestionsWithResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, bool fPreQuerySuggestions, bool fHitHighlighting, bool fCapitalizeFirstLetters, bool fPrefixMatchAllTerms)** | ClientResult<[QuerySuggestionResults](#querysuggestionresults-class)> |  |
+| **GetZeroTermsQuerySuggestionsWithPopularResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, int iNumberOfPopularResultSuggestions, bool fCapitalizeFirstLetters)** | ClientResult<[QuerySuggestionResults](#querysuggestionresults-class)> |  |
+| **GetZeroTermsQuerySuggestionsWithResults(int iNumberOfQuerySuggestions, int iNumberOfResultSuggestions, bool fCapitalizeFirstLetters)** | ClientResult<[QuerySuggestionResults](#querysuggestionresults-class)> |  |
+## QueryAutoCompletion Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Matches** | IEnumerable\<[QueryAutoCompletionMatch](#queryautocompletionmatch-class)\> |  |
+| **Matches** | IEnumerable<[QueryAutoCompletionMatch](#queryautocompletionmatch-class)> |  |
 | **Query** | string |  |
 | **Score** | double |  |
 | **Source** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryAutoCompletionMatch Class
+## QueryAutoCompletionMatch Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1442,51 +1500,54 @@ Base class: ClientValueObject
 | **Start** | long |  |
 | **Value** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryAutoCompletionResults Class
+## QueryAutoCompletionResults Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **CoreExecutionTimeMs** | long |  |
 | **CorrelationId** | string |  |
-| **Queries** | IEnumerable\<[QueryAutoCompletion](#queryautocompletion-class)\> |  |
+| **Queries** | IEnumerable<[QueryAutoCompletion](#queryautocompletion-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryObjectPropertyNames Class
+## QueryObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **HitHighlightedProperties** | string |  |
 | **PersonalizationData** | string |  |
 | **PropertiesToGenerateAcronyms** | string |  |
-# QueryPersonalizationData Class
+## QueryPersonalizationData Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1499,18 +1560,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **QueryPersonalizationData(ClientRuntimeContext context, string guidUserIdString)** |  |
 | **QueryPersonalizationData(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# QueryPropertyNames Class
+## QueryPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1549,14 +1611,15 @@ Namespace: Microsoft.SharePoint.Client.Search.Query
 | **TotalRowsExactMinimum** | string |  |
 | **TrimDuplicates** | string |  |
 | **UILanguage** | string |  |
-# QueryPropertyValue Class
+## QueryPropertyValue Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1566,17 +1629,18 @@ Base class: ClientValueObject
 | **StrArray** | string[] |  |
 | **StrVal** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryPropertyValueType Enum
+## QueryPropertyValueType Enum
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1586,52 +1650,55 @@ Namespace: Microsoft.SharePoint.Client.Search.Query
 | **BooleanType** |  |
 | **StringArrayType** |  |
 | **UnSupportedType** |  |
-# QuerySuggestionQuery Class
+## QuerySuggestionQuery Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsPersonal** | bool |  |
 | **Query** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QuerySuggestionRange Class
+## QuerySuggestionRange Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Length** | int |  |
 | **Start** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QuerySuggestionResults Class
+## QuerySuggestionResults Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1640,31 +1707,33 @@ Base class: ClientValueObject
 | **PopularResults** | [PersonalResultSuggestion](#personalresultsuggestion-class)[] |  |
 | **Queries** | [QuerySuggestionQuery](#querysuggestionquery-class)[] |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# QueryUtility Class
+## QueryUtility Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Create(string name, Object val)** | [QueryPropertyValue](#querypropertyvalue-class) |  |
-| **GetQueryPropertyValueType(QueryPropertyValue val)** | [QueryPropertyValueType](#querypropertyvaluetype-enum) |  |
-| **QueryPropertyValueToObject(QueryPropertyValue val)** | Object |  |
-# RankingLabeling Class
+| **GetQueryPropertyValueType([QueryPropertyValue](#querypropertyvalue-class) val)** | [QueryPropertyValueType](#querypropertyvaluetype-enum) |  |
+| **QueryPropertyValueToObject([QueryPropertyValue](#querypropertyvalue-class) val)** | Object |  |
+## RankingLabeling Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1677,27 +1746,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **RankingLabeling(ClientRuntimeContext context)** |  |
 | **RankingLabeling(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddJudgment(string userQuery, string url, short labelId)** | void |  |
-| **GetJudgementsForQuery(string query)** | ClientResult\<IDictionary\<string, int\>\> |  |
-| **NormalizeResultUrl(string url)** | ClientResult\<string\> |  |
-# ReorderingRule Class
+| **GetJudgementsForQuery(string query)** | ClientResult<IDictionary<string, int>> |  |
+| **NormalizeResultUrl(string url)** | ClientResult<string> |  |
+## ReorderingRule Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1705,19 +1775,20 @@ Base class: ClientValueObject
 | **MatchType** | [ReorderingRuleMatchType](#reorderingrulematchtype-enum) |  |
 | **MatchValue** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ReorderingRuleCollection Class
+## ReorderingRuleCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObjectCollection<[ReorderingRule](#reorderingrule-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1727,7 +1798,7 @@ Base class: ClientObjectCollection<[ReorderingRule](#reorderingrule-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1737,23 +1808,24 @@ Base class: ClientObjectCollection<[ReorderingRule](#reorderingrule-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ReorderingRuleCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(ReorderingRuleMatchType matchType, string matchValue, int boost)** | void |  |
+| **Add([ReorderingRuleMatchType](#reorderingrulematchtype-enum) matchType, string matchValue, int boost)** | void |  |
 | **Clear()** | void |  |
-# ReorderingRuleMatchType Enum
+## ReorderingRuleMatchType Enum
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1766,23 +1838,24 @@ Namespace: Microsoft.SharePoint.Client.Search.Query
 | **FileExtensionMatches** |  |
 | **ResultHasTag** |  |
 | **ManualCondition** |  |
-# ResultTable Class
+## ResultTable Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **GroupTemplateId** | string |  |
 | **ItemTemplateId** | string |  |
-| **Properties** | IDictionary\<string, Object\> |  |
+| **Properties** | IDictionary<string, Object> |  |
 | **QueryId** | string |  |
 | **QueryRuleId** | string |  |
-| **ResultRows** | IEnumerable\<IDictionary\<string, Object\>\> |  |
+| **ResultRows** | IEnumerable<IDictionary<string, Object>> |  |
 | **ResultTitle** | string |  |
 | **ResultTitleUrl** | string |  |
 | **RowCount** | int |  |
@@ -1790,55 +1863,58 @@ Base class: ClientValueObject
 | **TotalRows** | int |  |
 | **TotalRowsIncludingDuplicates** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ResultTableCollection Class
+## ResultTableCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObjectCollection<[ResultTable](#resulttable-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ElapsedTime** | int |  |
-| **Properties** | IDictionary\<string, Object\> |  |
-| **QueryErrors** | IDictionary\<string, [ControlMessage](#controlmessage-class)\> |  |
+| **Properties** | IDictionary<string, Object> |  |
+| **QueryErrors** | IDictionary<string, [ControlMessage](#controlmessage-class)> |  |
 | **QueryId** | string |  |
 | **SpellingSuggestion** | string |  |
-| **TriggeredRules** | IList\<Guid\> |  |
+| **TriggeredRules** | IList<Guid> |  |
 | **TypeId** | string |  |
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [ResultTable](#resulttable-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ScriptTypeFactory Class
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | IFromJson |  |
-# SearchExecutor Class
+## SearchExecutor Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1851,52 +1927,54 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SearchExecutor(ClientRuntimeContext context)** |  |
 | **SearchExecutor(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **ExecuteQueries(string[] queryIds, Query[] queries, bool handleExceptions)** | ClientResult\<IDictionary\<string, [ResultTableCollection](#resulttablecollection-class)\>\> |  |
-| **ExecuteQuery(Query query)** | ClientResult\<[ResultTableCollection](#resulttablecollection-class)\> |  |
-| **ExportPopularQueries(Web web, Guid sourceId)** | IList\<[PopularQuery](#popularquery-class)\> |  |
-| **GetPromotedResults(bool siteCollectionLevel, int offset, int numberOfRules)** | ClientResult\<[PromotedResultsOperationsResult](#promotedresultsoperationsresult-class)\> |  |
-| **GetQueryConfiguration(bool callLocalSearchFarmsOnly, bool skipGroupObjectIds, bool throwOnRemoteApiCheck)** | ClientResult\<[QueryConfiguration](#queryconfiguration-class)\> |  |
-| **GetReportInfo(string tenantIdStr, string reportType, string interval, string startDate, string endDate, string siteCollectionId)** | ClientResult\<[ReportBase](#reportbase-class)\> |  |
-| **GetScsPartialUpdateEndPointInfo()** | ClientResult\<[ScsEndpoint](#scsendpoint-class)\> |  |
-| **GetSsaId()** | ClientResult\<string\> |  |
+| **ExecuteQueries(string[] queryIds, [Query](#query-class)[] queries, bool handleExceptions)** | ClientResult<IDictionary<string, [ResultTableCollection](#resulttablecollection-class)>> |  |
+| **ExecuteQuery([Query](#query-class) query)** | ClientResult<[ResultTableCollection](#resulttablecollection-class)> |  |
+| **ExportPopularQueries(Web web, Guid sourceId)** | IList<[PopularQuery](#popularquery-class)> |  |
+| **GetPromotedResults(bool siteCollectionLevel, int offset, int numberOfRules)** | ClientResult<[PromotedResultsOperationsResult](#promotedresultsoperationsresult-class)> |  |
+| **GetQueryConfiguration(bool callLocalSearchFarmsOnly, bool skipGroupObjectIds, bool throwOnRemoteApiCheck)** | ClientResult<[QueryConfiguration](#queryconfiguration-class)> |  |
+| **GetReportInfo(string tenantIdStr, string reportType, string interval, string startDate, string endDate, string siteCollectionId)** | ClientResult<[ReportBase](#reportbase-class)> |  |
+| **GetScsPartialUpdateEndPointInfo()** | ClientResult<[ScsEndpoint](#scsendpoint-class)> |  |
+| **GetSsaId()** | ClientResult<string> |  |
 | **RecordPageClick(string pageInfo, string clickType, int blockType, string clickedResultId, int subResultIndex, string immediacySourceId, string immediacyQueryString, string immediacyTitle, string immediacyUrl)** | void |  |
-# Sort Class
+## Sort Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Direction** | [SortDirection](#sortdirection-enum) |  |
 | **Property** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SortCollection Class
+## SortCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObjectCollection<[Sort](#sort-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1906,7 +1984,7 @@ Base class: ClientObjectCollection<[Sort](#sort-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1916,37 +1994,39 @@ Base class: ClientObjectCollection<[Sort](#sort-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SortCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(string strProperty, SortDirection direction)** | void |  |
+| **Add(string strProperty, [SortDirection](#sortdirection-enum) direction)** | void |  |
 | **Clear()** | void |  |
-# SortDirection Enum
+## SortDirection Enum
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Ascending** |  |
 | **Descending** |  |
 | **FQLFormula** |  |
-# StringCollection Class
+## StringCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientObjectCollection<string>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1956,7 +2036,7 @@ Base class: ClientObjectCollection<string>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1966,33 +2046,34 @@ Base class: ClientObjectCollection<string>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StringCollection(ClientRuntimeContext context)** |  |
 | **StringCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(string property)** | void |  |
 | **Clear()** | void |  |
-# TenantCustomQuerySuggestions Class
+## TenantCustomQuerySuggestions Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Query
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **AlwaysSuggest** | IList\<[CustomQuerySuggestions](#customquerysuggestions-class)\> |  |
-| **NeverSuggest** | IList\<[CustomQuerySuggestions](#customquerysuggestions-class)\> |  |
+| **AlwaysSuggest** | IList<[CustomQuerySuggestions](#customquerysuggestions-class)> |  |
+| **NeverSuggest** | IList<[CustomQuerySuggestions](#customquerysuggestions-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|

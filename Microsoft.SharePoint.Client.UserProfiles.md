@@ -1,85 +1,87 @@
-# Microsoft.SharePoint.Client.UserProfiles.dll v.16.1.0.0 API documentation
+# Microsoft.SharePoint.Client.UserProfiles v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [Reputation Class](#reputation-class) | [SocialActorType Enum](#socialactortype-enum) | [SocialThread Class](#socialthread-class) |
-| [IdentifierEncoding Enum](#identifierencoding-enum) | [SocialActorTypes Enum](#socialactortypes-enum) | [SocialThreadAttributes Enum](#socialthreadattributes-enum) |
-| [MicroBlogEntity Class](#microblogentity-class) | [SocialAnnouncementManager Class](#socialannouncementmanager-class) | [SocialThreadType Enum](#socialthreadtype-enum) |
-| [MicroBlogEntityCollection Class](#microblogentitycollection-class) | [SocialAttachment Class](#socialattachment-class) | [ChangeTypes Enum](#changetypes-enum) |
-| [MicroBlogEntityType Enum](#microblogentitytype-enum) | [SocialAttachmentAction Class](#socialattachmentaction-class) | [CrossGeoSync Class](#crossgeosync-class) |
-| [MicroBlogType Enum](#microblogtype-enum) | [SocialAttachmentActionKind Enum](#socialattachmentactionkind-enum) | [CrossGeoSyncUserDataBatch Class](#crossgeosyncuserdatabatch-class) |
-| [MicrofeedAttachmentStore Class](#microfeedattachmentstore-class) | [SocialAttachmentKind Enum](#socialattachmentkind-enum) | [CrossGeoSyncUserProperty Class](#crossgeosyncuserproperty-class) |
-| [MicrofeedContentFormattingOptions Enum](#microfeedcontentformattingoptions-enum) | [SocialDataItem Class](#socialdataitem-class) | [FollowedContent Class](#followedcontent-class) |
-| [MicrofeedData Class](#microfeeddata-class) | [SocialDataItemType Enum](#socialdataitemtype-enum) | [FollowedContentExceptionCode Enum](#followedcontentexceptioncode-enum) |
-| [MicrofeedDataCollection Class](#microfeeddatacollection-class) | [SocialDataOverlay Class](#socialdataoverlay-class) | [FollowedContentPropertyNames Class](#followedcontentpropertynames-class) |
-| [MicrofeedDataCollectionPropertyNames Class](#microfeeddatacollectionpropertynames-class) | [SocialDataOverlayType Enum](#socialdataoverlaytype-enum) | [FollowedContentQueryOptions Enum](#followedcontentqueryoptions-enum) |
-| [MicrofeedDataLink Class](#microfeeddatalink-class) | [SocialExceptionDetails Class](#socialexceptiondetails-class) | [FollowedItem Class](#followeditem-class) |
-| [MicrofeedDataLinkCollection Class](#microfeeddatalinkcollection-class) | [SocialFeed Class](#socialfeed-class) | [FollowedItemData Class](#followeditemdata-class) |
-| [MicrofeedDataLinkType Enum](#microfeeddatalinktype-enum) | [SocialFeedAttributes Enum](#socialfeedattributes-enum) | [FollowedItemDataPropertyNames Class](#followeditemdatapropertynames-class) |
-| [MicrofeedDataPropertyNames Class](#microfeeddatapropertynames-class) | [SocialFeedManager Class](#socialfeedmanager-class) | [FollowedItemType Enum](#followeditemtype-enum) |
-| [MicrofeedDataQuery Class](#microfeeddataquery-class) | [SocialFeedManagerPropertyNames Class](#socialfeedmanagerpropertynames-class) | [FollowedStatus Enum](#followedstatus-enum) |
-| [MicrofeedLink Class](#microfeedlink-class) | [SocialFeedOptions Class](#socialfeedoptions-class) | [FollowResult Class](#followresult-class) |
-| [MicrofeedLinkAction Class](#microfeedlinkaction-class) | [SocialFeedSortOrder Enum](#socialfeedsortorder-enum) | [FollowResultType Enum](#followresulttype-enum) |
-| [MicrofeedLinkActionKind Enum](#microfeedlinkactionkind-enum) | [SocialFeedType Enum](#socialfeedtype-enum) | [HashTag Class](#hashtag-class) |
-| [MicrofeedLinkType Enum](#microfeedlinktype-enum) | [SocialFollowingManager Class](#socialfollowingmanager-class) | [HashTagCollection Class](#hashtagcollection-class) |
-| [MicrofeedManager Class](#microfeedmanager-class) | [SocialFollowingManagerPropertyNames Class](#socialfollowingmanagerpropertynames-class) | [ObjectTypes Enum](#objecttypes-enum) |
-| [MicrofeedManagerPropertyNames Class](#microfeedmanagerpropertynames-class) | [SocialFollowResult Enum](#socialfollowresult-enum) | [PeopleManager Class](#peoplemanager-class) |
-| [MicrofeedPost Class](#microfeedpost-class) | [SocialLink Class](#sociallink-class) | [PeopleManagerPropertyNames Class](#peoplemanagerpropertynames-class) |
-| [MicrofeedPostAttributes Enum](#microfeedpostattributes-enum) | [SocialPost Class](#socialpost-class) | [PersonalCache Class](#personalcache-class) |
-| [MicrofeedPostCollection Class](#microfeedpostcollection-class) | [SocialPostActorInfo Class](#socialpostactorinfo-class) | [PersonalCacheExceptionCode Enum](#personalcacheexceptioncode-enum) |
-| [MicrofeedPostDefinition Class](#microfeedpostdefinition-class) | [SocialPostAttributes Enum](#socialpostattributes-enum) | [PersonalCacheItem Class](#personalcacheitem-class) |
-| [MicrofeedPostDefinitionManager Class](#microfeedpostdefinitionmanager-class) | [SocialPostCreationData Class](#socialpostcreationdata-class) | [PersonalCachePropertyNames Class](#personalcachepropertynames-class) |
-| [MicrofeedPostDefinitionNameCollection Class](#microfeedpostdefinitionnamecollection-class) | [SocialPostDefinitionData Class](#socialpostdefinitiondata-class) | [PersonalSiteCapabilities Enum](#personalsitecapabilities-enum) |
-| [MicrofeedPostDefinitionNames Class](#microfeedpostdefinitionnames-class) | [SocialPostDefinitionDataItem Class](#socialpostdefinitiondataitem-class) | [PersonalSiteCreationPriority Enum](#personalsitecreationpriority-enum) |
-| [MicrofeedPostOptionCollection Class](#microfeedpostoptioncollection-class) | [SocialPostDefinitionDataItemType Enum](#socialpostdefinitiondataitemtype-enum) | [PersonalSiteInstantiationState Enum](#personalsiteinstantiationstate-enum) |
-| [MicrofeedPostOptions Class](#microfeedpostoptions-class) | [SocialPostReference Class](#socialpostreference-class) | [PersonProperties Class](#personproperties-class) |
-| [MicrofeedPostSecurityAttributes Enum](#microfeedpostsecurityattributes-enum) | [SocialPostType Enum](#socialposttype-enum) | [PersonPropertiesPropertyNames Class](#personpropertiespropertynames-class) |
-| [MicrofeedPublishedFeedType Enum](#microfeedpublishedfeedtype-enum) | [SocialRestActor Class](#socialrestactor-class) | [ProfileImageStore Class](#profileimagestore-class) |
-| [MicrofeedRetrievalOptions Class](#microfeedretrievaloptions-class) | [SocialRestActorPropertyNames Class](#socialrestactorpropertynames-class) | [ProfileLoader Class](#profileloader-class) |
-| [MicrofeedSortOrder Enum](#microfeedsortorder-enum) | [SocialRestFeed Class](#socialrestfeed-class) | [ScriptTypeFactory Class](#scripttypefactory-class) |
-| [MicrofeedStatusCode Enum](#microfeedstatuscode-enum) | [SocialRestFeedManager Class](#socialrestfeedmanager-class) | [SocialDataStoreExceptionCode Enum](#socialdatastoreexceptioncode-enum) |
-| [MicrofeedStore Class](#microfeedstore-class) | [SocialRestFeedPropertyNames Class](#socialrestfeedpropertynames-class) | [UserProfile Class](#userprofile-class) |
-| [MicrofeedThread Class](#microfeedthread-class) | [SocialRestFollowingManager Class](#socialrestfollowingmanager-class) | [UserProfileObjectPropertyNames Class](#userprofileobjectpropertynames-class) |
-| [MicrofeedThreadCollection Class](#microfeedthreadcollection-class) | [SocialRestFollowingManagerPropertyNames Class](#socialrestfollowingmanagerpropertynames-class) | [UserProfilePropertiesForUser Class](#userprofilepropertiesforuser-class) |
-| [MicrofeedUserPostCollection Class](#microfeeduserpostcollection-class) | [SocialRestPostCreationData Class](#socialrestpostcreationdata-class) | [UserProfilePropertiesForUserPropertyNames Class](#userprofilepropertiesforuserpropertynames-class) |
-| [MicrofeedUserPosts Class](#microfeeduserposts-class) | [SocialRestThread Class](#socialrestthread-class) | [UserProfilePropertyNames Class](#userprofilepropertynames-class) |
-| [SocialActor Class](#socialactor-class) | [SocialRestThreadPropertyNames Class](#socialrestthreadpropertynames-class) |   |
-| [SocialActorInfo Class](#socialactorinfo-class) | [SocialStatusCode Enum](#socialstatuscode-enum) |   |
-# Reputation Class
+| [Reputation Class](#reputation-class) | [IdentifierEncoding Enum](#identifierencoding-enum) | [MicroBlogEntity Class](#microblogentity-class) |
+| [MicroBlogEntityCollection Class](#microblogentitycollection-class) | [MicroBlogEntityType Enum](#microblogentitytype-enum) | [MicroBlogType Enum](#microblogtype-enum) |
+| [MicrofeedAttachmentStore Class](#microfeedattachmentstore-class) | [MicrofeedContentFormattingOptions Enum](#microfeedcontentformattingoptions-enum) | [MicrofeedData Class](#microfeeddata-class) |
+| [MicrofeedDataCollection Class](#microfeeddatacollection-class) | [MicrofeedDataCollectionPropertyNames Class](#microfeeddatacollectionpropertynames-class) | [MicrofeedDataLink Class](#microfeeddatalink-class) |
+| [MicrofeedDataLinkCollection Class](#microfeeddatalinkcollection-class) | [MicrofeedDataLinkType Enum](#microfeeddatalinktype-enum) | [MicrofeedDataPropertyNames Class](#microfeeddatapropertynames-class) |
+| [MicrofeedDataQuery Class](#microfeeddataquery-class) | [MicrofeedLink Class](#microfeedlink-class) | [MicrofeedLinkAction Class](#microfeedlinkaction-class) |
+| [MicrofeedLinkActionKind Enum](#microfeedlinkactionkind-enum) | [MicrofeedLinkType Enum](#microfeedlinktype-enum) | [MicrofeedManager Class](#microfeedmanager-class) |
+| [MicrofeedManagerPropertyNames Class](#microfeedmanagerpropertynames-class) | [MicrofeedPost Class](#microfeedpost-class) | [MicrofeedPostAttributes Enum](#microfeedpostattributes-enum) |
+| [MicrofeedPostCollection Class](#microfeedpostcollection-class) | [MicrofeedPostDefinition Class](#microfeedpostdefinition-class) | [MicrofeedPostDefinitionManager Class](#microfeedpostdefinitionmanager-class) |
+| [MicrofeedPostDefinitionNameCollection Class](#microfeedpostdefinitionnamecollection-class) | [MicrofeedPostDefinitionNames Class](#microfeedpostdefinitionnames-class) | [MicrofeedPostOptionCollection Class](#microfeedpostoptioncollection-class) |
+| [MicrofeedPostOptions Class](#microfeedpostoptions-class) | [MicrofeedPostSecurityAttributes Enum](#microfeedpostsecurityattributes-enum) | [MicrofeedPublishedFeedType Enum](#microfeedpublishedfeedtype-enum) |
+| [MicrofeedRetrievalOptions Class](#microfeedretrievaloptions-class) | [MicrofeedSortOrder Enum](#microfeedsortorder-enum) | [MicrofeedStatusCode Enum](#microfeedstatuscode-enum) |
+| [MicrofeedStore Class](#microfeedstore-class) | [MicrofeedThread Class](#microfeedthread-class) | [MicrofeedThreadCollection Class](#microfeedthreadcollection-class) |
+| [MicrofeedUserPostCollection Class](#microfeeduserpostcollection-class) | [MicrofeedUserPosts Class](#microfeeduserposts-class) | [SocialActor Class](#socialactor-class) |
+| [SocialActorInfo Class](#socialactorinfo-class) | [SocialActorType Enum](#socialactortype-enum) | [SocialActorTypes Enum](#socialactortypes-enum) |
+| [SocialAnnouncementManager Class](#socialannouncementmanager-class) | [SocialAttachment Class](#socialattachment-class) | [SocialAttachmentAction Class](#socialattachmentaction-class) |
+| [SocialAttachmentActionKind Enum](#socialattachmentactionkind-enum) | [SocialAttachmentKind Enum](#socialattachmentkind-enum) | [SocialDataItem Class](#socialdataitem-class) |
+| [SocialDataItemType Enum](#socialdataitemtype-enum) | [SocialDataOverlay Class](#socialdataoverlay-class) | [SocialDataOverlayType Enum](#socialdataoverlaytype-enum) |
+| [SocialExceptionDetails Class](#socialexceptiondetails-class) | [SocialFeed Class](#socialfeed-class) | [SocialFeedAttributes Enum](#socialfeedattributes-enum) |
+| [SocialFeedManager Class](#socialfeedmanager-class) | [SocialFeedManagerPropertyNames Class](#socialfeedmanagerpropertynames-class) | [SocialFeedOptions Class](#socialfeedoptions-class) |
+| [SocialFeedSortOrder Enum](#socialfeedsortorder-enum) | [SocialFeedType Enum](#socialfeedtype-enum) | [SocialFollowingManager Class](#socialfollowingmanager-class) |
+| [SocialFollowingManagerPropertyNames Class](#socialfollowingmanagerpropertynames-class) | [SocialFollowResult Enum](#socialfollowresult-enum) | [SocialLink Class](#sociallink-class) |
+| [SocialPost Class](#socialpost-class) | [SocialPostActorInfo Class](#socialpostactorinfo-class) | [SocialPostAttributes Enum](#socialpostattributes-enum) |
+| [SocialPostCreationData Class](#socialpostcreationdata-class) | [SocialPostDefinitionData Class](#socialpostdefinitiondata-class) | [SocialPostDefinitionDataItem Class](#socialpostdefinitiondataitem-class) |
+| [SocialPostDefinitionDataItemType Enum](#socialpostdefinitiondataitemtype-enum) | [SocialPostReference Class](#socialpostreference-class) | [SocialPostType Enum](#socialposttype-enum) |
+| [SocialRestActor Class](#socialrestactor-class) | [SocialRestActorPropertyNames Class](#socialrestactorpropertynames-class) | [SocialRestFeed Class](#socialrestfeed-class) |
+| [SocialRestFeedManager Class](#socialrestfeedmanager-class) | [SocialRestFeedPropertyNames Class](#socialrestfeedpropertynames-class) | [SocialRestFollowingManager Class](#socialrestfollowingmanager-class) |
+| [SocialRestFollowingManagerPropertyNames Class](#socialrestfollowingmanagerpropertynames-class) | [SocialRestPostCreationData Class](#socialrestpostcreationdata-class) | [SocialRestThread Class](#socialrestthread-class) |
+| [SocialRestThreadPropertyNames Class](#socialrestthreadpropertynames-class) | [SocialStatusCode Enum](#socialstatuscode-enum) | [SocialThread Class](#socialthread-class) |
+| [SocialThreadAttributes Enum](#socialthreadattributes-enum) | [SocialThreadType Enum](#socialthreadtype-enum) | [ChangeTypes Enum](#changetypes-enum) |
+| [CrossGeoSync Class](#crossgeosync-class) | [CrossGeoSyncUserDataBatch Class](#crossgeosyncuserdatabatch-class) | [CrossGeoSyncUserProperty Class](#crossgeosyncuserproperty-class) |
+| [FollowedContent Class](#followedcontent-class) | [FollowedContentExceptionCode Enum](#followedcontentexceptioncode-enum) | [FollowedContentPropertyNames Class](#followedcontentpropertynames-class) |
+| [FollowedContentQueryOptions Enum](#followedcontentqueryoptions-enum) | [FollowedItem Class](#followeditem-class) | [FollowedItemData Class](#followeditemdata-class) |
+| [FollowedItemDataPropertyNames Class](#followeditemdatapropertynames-class) | [FollowedItemType Enum](#followeditemtype-enum) | [FollowedStatus Enum](#followedstatus-enum) |
+| [FollowResult Class](#followresult-class) | [FollowResultType Enum](#followresulttype-enum) | [HashTag Class](#hashtag-class) |
+| [HashTagCollection Class](#hashtagcollection-class) | [ObjectTypes Enum](#objecttypes-enum) | [PeopleManager Class](#peoplemanager-class) |
+| [PeopleManagerPropertyNames Class](#peoplemanagerpropertynames-class) | [PersonalCache Class](#personalcache-class) | [PersonalCacheExceptionCode Enum](#personalcacheexceptioncode-enum) |
+| [PersonalCacheItem Class](#personalcacheitem-class) | [PersonalCachePropertyNames Class](#personalcachepropertynames-class) | [PersonalSiteCapabilities Enum](#personalsitecapabilities-enum) |
+| [PersonalSiteCreationPriority Enum](#personalsitecreationpriority-enum) | [PersonalSiteInstantiationState Enum](#personalsiteinstantiationstate-enum) | [PersonProperties Class](#personproperties-class) |
+| [PersonPropertiesPropertyNames Class](#personpropertiespropertynames-class) | [ProfileImageStore Class](#profileimagestore-class) | [ProfileLoader Class](#profileloader-class) |
+| [ScriptTypeFactory Class](#scripttypefactory-class) | [SocialDataStoreExceptionCode Enum](#socialdatastoreexceptioncode-enum) | [UserProfile Class](#userprofile-class) |
+| [UserProfileObjectPropertyNames Class](#userprofileobjectpropertynames-class) | [UserProfilePropertiesForUser Class](#userprofilepropertiesforuser-class) | [UserProfilePropertiesForUserPropertyNames Class](#userprofilepropertiesforuserpropertynames-class) |
+| [UserProfilePropertyNames Class](#userprofilepropertynames-class) |   |   |
+## Reputation Class
 
 Namespace: Microsoft.Office.Server.ReputationModel
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **SetLike(ClientRuntimeContext context, string listID, int itemID, bool like)** | ClientResult\<int\> |  |
-| **SetRating(ClientRuntimeContext context, string listID, int itemID, int rating)** | ClientResult\<double\> |  |
-# IdentifierEncoding Enum
+| **SetLike(ClientRuntimeContext context, string listID, int itemID, bool like)** | ClientResult<int> |  |
+| **SetRating(ClientRuntimeContext context, string listID, int itemID, int rating)** | ClientResult<double> |  |
+## IdentifierEncoding Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **CacheEncoding** |  |
 | **UserEncoding** |  |
-# MicroBlogEntity Class
+## MicroBlogEntity Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -101,19 +103,20 @@ Base class: ClientValueObject
 | **Status** | [MicrofeedStatusCode](#microfeedstatuscode-enum) |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicroBlogEntityCollection Class
+## MicroBlogEntityCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObjectCollection<[MicroBlogEntity](#microblogentity-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -121,17 +124,18 @@ Base class: ClientValueObjectCollection<[MicroBlogEntity](#microblogentity-class
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [MicroBlogEntity](#microblogentity-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicroBlogEntityType Enum
+## MicroBlogEntityType Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -140,12 +144,13 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **Document** |  |
 | **Site** |  |
 | **Tag** |  |
-# MicroBlogType Enum
+## MicroBlogType Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -166,14 +171,15 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **MyRootPosts** |  |
 | **MyAllPosts** |  |
 | **All** |  |
-# MicrofeedAttachmentStore Class
+## MicrofeedAttachmentStore Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -186,27 +192,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedAttachmentStore(ClientRuntimeContext context)** |  |
 | **MicrofeedAttachmentStore(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeletePreProcessedAttachment(string attachmentUri)** | void |  |
-| **GetImage(string imageUrl, string key, string iv)** | ClientResult\<Stream\> |  |
-| **PreProcessAttachment(MicrofeedLink link)** | ClientResult\<[MicrofeedLink](#microfeedlink-class)\> |  |
-| **PutFile(string originalFileName, Stream fileData)** | ClientArrayResult\<string\> |  |
-| **PutImage(Stream imageData)** | ClientArrayResult\<string\> |  |
-# MicrofeedContentFormattingOptions Enum
+| **GetImage(string imageUrl, string key, string iv)** | ClientResult<Stream> |  |
+| **PreProcessAttachment([MicrofeedLink](#microfeedlink-class) link)** | ClientResult<[MicrofeedLink](#microfeedlink-class)> |  |
+| **PutFile(string originalFileName, Stream fileData)** | ClientArrayResult<string> |  |
+| **PutImage(Stream imageData)** | ClientArrayResult<string> |  |
+## MicrofeedContentFormattingOptions Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -214,19 +221,20 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **None** |  |
 | **ReplaceTemplateVariablesWithValues** |  |
 | **ReplaceTemplateVariablesWithValues_NoHrefs** |  |
-# MicrofeedData Class
+## MicrofeedData Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Created** | DateTime |  |
-| **Data** | IDictionary\<string, Object\> |  |
+| **Data** | IDictionary<string, Object> |  |
 | **DefinitionId** | int |  |
 | **ItemType** | [MicroBlogType](#microblogtype-enum) |  |
 | **Modified** | DateTime |  |
@@ -241,27 +249,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedData(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-| **MicrofeedData(ClientRuntimeContext context, MicrofeedStore store, IDictionary\<string, Object\> props)** |  |
-## Methods
+| **MicrofeedData(ClientRuntimeContext context, [MicrofeedStore](#microfeedstore-class) store, IDictionary<string, Object> props)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddAttachment(string name, byte[] bytes)** | void |  |
 | **SystemUpdate()** | void |  |
 | **Update()** | void |  |
-# MicrofeedDataCollection Class
+## MicrofeedDataCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObjectCollection<[MicrofeedData](#microfeeddata-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -272,7 +281,7 @@ Base class: ClientObjectCollection<[MicrofeedData](#microfeeddata-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -282,34 +291,36 @@ Base class: ClientObjectCollection<[MicrofeedData](#microfeeddata-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedDataCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteAll()** | void |  |
-# MicrofeedDataCollectionPropertyNames Class
+## MicrofeedDataCollectionPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **LastItemDeletedDate** | string |  |
-# MicrofeedDataLink Class
+## MicrofeedDataLink Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -321,19 +332,20 @@ Base class: ClientValueObject
 | **UniqueId** | Guid |  |
 | **UriValue** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedDataLinkCollection Class
+## MicrofeedDataLinkCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObjectCollection<[MicrofeedDataLink](#microfeeddatalink-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -341,17 +353,18 @@ Base class: ClientValueObjectCollection<[MicrofeedDataLink](#microfeeddatalink-c
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [MicrofeedDataLink](#microfeeddatalink-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedDataLinkType Enum
+## MicrofeedDataLinkType Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -366,12 +379,13 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **Tag** |  |
 | **Interest** |  |
 | **User** |  |
-# MicrofeedDataPropertyNames Class
+## MicrofeedDataPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -382,14 +396,15 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **Modified** | string |  |
 | **TargetIdentifier** | string |  |
 | **Version** | string |  |
-# MicrofeedDataQuery Class
+## MicrofeedDataQuery Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -398,19 +413,20 @@ Base class: ClientValueObject
 | **ViewFields** | string[] |  |
 | **ViewFieldsOnly** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedLink Class
+## MicrofeedLink Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -428,19 +444,20 @@ Base class: ClientValueObject
 | **Status** | [MicrofeedStatusCode](#microfeedstatuscode-enum) |  |
 | **Width** | uint |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedLinkAction Class
+## MicrofeedLinkAction Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -449,28 +466,30 @@ Base class: ClientValueObject
 | **Kind** | [MicrofeedLinkActionKind](#microfeedlinkactionkind-enum) |  |
 | **Width** | uint |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedLinkActionKind Enum
+## MicrofeedLinkActionKind Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Navigate** |  |
 | **AdHocAction** |  |
-# MicrofeedLinkType Enum
+## MicrofeedLinkType Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -481,14 +500,15 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **Audio** |  |
 | **CustomAction** |  |
 | **Document** |  |
-# MicrofeedManager Class
+## MicrofeedManager Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -504,54 +524,56 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedManager(ClientRuntimeContext context)** |  |
 | **MicrofeedManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **AddUserToPostPeopleList(string postIdentifier, string UserLoginName)** | ClientResult\<[MicrofeedStatusCode](#microfeedstatuscode-enum)\> |  |
-| **ClearUnreadMentionsCount()** | ClientResult\<[MicrofeedStatusCode](#microfeedstatuscode-enum)\> |  |
-| **DeleteById(string postIdentifier)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **DeleteUserFromPostPeopleList(string postIdentifier, string UserLoginName)** | ClientResult\<[MicrofeedStatusCode](#microfeedstatuscode-enum)\> |  |
-| **GetMyCategoricalFeed(MicrofeedRetrievalOptions feedOptions)** | ClientResult\<[MicrofeedThreadCollection](#microfeedthreadcollection-class)\> |  |
-| **GetMyConsolidatedFeed(MicrofeedRetrievalOptions feedOptions)** | ClientResult\<[MicrofeedThreadCollection](#microfeedthreadcollection-class)\> |  |
-| **GetMyPublishedFeed(MicrofeedRetrievalOptions feedOptions, MicrofeedPublishedFeedType typeOfPubFeed, bool ShowPublicView)** | ClientResult\<[MicrofeedThreadCollection](#microfeedthreadcollection-class)\> |  |
-| **GetPublishedFeed(string feedOwner, MicrofeedRetrievalOptions feedOptions, MicrofeedPublishedFeedType typeOfPubFeed)** | ClientResult\<[MicrofeedThreadCollection](#microfeedthreadcollection-class)\> |  |
-| **GetThread(string postIdentifier)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **GetUnreadMentionsCount()** | ClientResult\<int\> |  |
-| **Like(string postIdentifier)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **LockThreadById(string threadIdentifier)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **Post(MicrofeedPostOptions postOptions)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **PostReply(string postIdentifier, MicrofeedPostOptions postReplyOptions)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **RepopulateLMT(DateTime timeStamp, string secureHash)** | ClientResult\<[MicrofeedStatusCode](#microfeedstatuscode-enum)\> |  |
-| **UnLike(string postIdentifier)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
-| **UnLockThreadById(string threadIdentifier)** | ClientResult\<[MicrofeedThread](#microfeedthread-class)\> |  |
+| **AddUserToPostPeopleList(string postIdentifier, string UserLoginName)** | ClientResult<[MicrofeedStatusCode](#microfeedstatuscode-enum)> |  |
+| **ClearUnreadMentionsCount()** | ClientResult<[MicrofeedStatusCode](#microfeedstatuscode-enum)> |  |
+| **DeleteById(string postIdentifier)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **DeleteUserFromPostPeopleList(string postIdentifier, string UserLoginName)** | ClientResult<[MicrofeedStatusCode](#microfeedstatuscode-enum)> |  |
+| **GetMyCategoricalFeed([MicrofeedRetrievalOptions](#microfeedretrievaloptions-class) feedOptions)** | ClientResult<[MicrofeedThreadCollection](#microfeedthreadcollection-class)> |  |
+| **GetMyConsolidatedFeed([MicrofeedRetrievalOptions](#microfeedretrievaloptions-class) feedOptions)** | ClientResult<[MicrofeedThreadCollection](#microfeedthreadcollection-class)> |  |
+| **GetMyPublishedFeed([MicrofeedRetrievalOptions](#microfeedretrievaloptions-class) feedOptions, [MicrofeedPublishedFeedType](#microfeedpublishedfeedtype-enum) typeOfPubFeed, bool ShowPublicView)** | ClientResult<[MicrofeedThreadCollection](#microfeedthreadcollection-class)> |  |
+| **GetPublishedFeed(string feedOwner, [MicrofeedRetrievalOptions](#microfeedretrievaloptions-class) feedOptions, [MicrofeedPublishedFeedType](#microfeedpublishedfeedtype-enum) typeOfPubFeed)** | ClientResult<[MicrofeedThreadCollection](#microfeedthreadcollection-class)> |  |
+| **GetThread(string postIdentifier)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **GetUnreadMentionsCount()** | ClientResult<int> |  |
+| **Like(string postIdentifier)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **LockThreadById(string threadIdentifier)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **Post([MicrofeedPostOptions](#microfeedpostoptions-class) postOptions)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **PostReply(string postIdentifier, [MicrofeedPostOptions](#microfeedpostoptions-class) postReplyOptions)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **RepopulateLMT(DateTime timeStamp, string secureHash)** | ClientResult<[MicrofeedStatusCode](#microfeedstatuscode-enum)> |  |
+| **UnLike(string postIdentifier)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
+| **UnLockThreadById(string threadIdentifier)** | ClientResult<[MicrofeedThread](#microfeedthread-class)> |  |
 | **UnsubscribeFromEMail(string postIdentifier)** | void |  |
-# MicrofeedManagerPropertyNames Class
+## MicrofeedManagerPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CurrentUser** | string |  |
 | **IsFeedActivityPublic** | string |  |
 | **StaticThreadLink** | string |  |
-# MicrofeedPost Class
+## MicrofeedPost Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -568,7 +590,7 @@ Base class: ClientValueObject
 | **Footer** | string |  |
 | **ID** | string |  |
 | **ILikeIt** | bool |  |
-| **LikersList** | IList\<int\> |  |
+| **LikersList** | IList<int> |  |
 | **Locked** | bool |  |
 | **MediaLink** | [MicrofeedLink](#microfeedlink-class) |  |
 | **MicroBlogType** | [MicroBlogType](#microblogtype-enum) |  |
@@ -583,17 +605,18 @@ Base class: ClientValueObject
 | **SmallImageSizePreferred** | bool |  |
 | **Title** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedPostAttributes Enum
+## MicrofeedPostAttributes Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -614,14 +637,15 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **PersistToCache** |  |
 | **IsNotification** |  |
 | **CanFollowUp** |  |
-# MicrofeedPostCollection Class
+## MicrofeedPostCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObjectCollection<[MicrofeedPost](#microfeedpost-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -629,19 +653,20 @@ Base class: ClientValueObjectCollection<[MicrofeedPost](#microfeedpost-class)>
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [MicrofeedPost](#microfeedpost-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedPostDefinition Class
+## MicrofeedPostDefinition Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -674,19 +699,20 @@ Base class: ClientValueObject
 | **SecurityTrimContentUrl** | bool |  |
 | **SmallImageSizePreferred** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedPostDefinitionManager Class
+## MicrofeedPostDefinitionManager Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -699,29 +725,30 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedPostDefinitionManager(ClientRuntimeContext context)** |  |
 | **MicrofeedPostDefinitionManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DeleteMicrofeedPostDefinition(MicrofeedPostDefinition postDefinition)** | ClientResult\<bool\> |  |
-| **GetMicrofeedPostDefinition(string definitionName)** | ClientResult\<[MicrofeedPostDefinition](#microfeedpostdefinition-class)\> |  |
-| **GetMicrofeedPostDefinitions()** | IList\<[MicrofeedPostDefinition](#microfeedpostdefinition-class)\> |  |
-| **NewMicrofeedPostDefinition(string definitionName)** | ClientResult\<[MicrofeedPostDefinition](#microfeedpostdefinition-class)\> |  |
-| **UpdateMicrofeedPostDefinition(MicrofeedPostDefinition postDefinition)** | ClientResult\<[MicrofeedPostDefinition](#microfeedpostdefinition-class)\> |  |
-# MicrofeedPostDefinitionNameCollection Class
+| **DeleteMicrofeedPostDefinition([MicrofeedPostDefinition](#microfeedpostdefinition-class) postDefinition)** | ClientResult<bool> |  |
+| **GetMicrofeedPostDefinition(string definitionName)** | ClientResult<[MicrofeedPostDefinition](#microfeedpostdefinition-class)> |  |
+| **GetMicrofeedPostDefinitions()** | IList<[MicrofeedPostDefinition](#microfeedpostdefinition-class)> |  |
+| **NewMicrofeedPostDefinition(string definitionName)** | ClientResult<[MicrofeedPostDefinition](#microfeedpostdefinition-class)> |  |
+| **UpdateMicrofeedPostDefinition([MicrofeedPostDefinition](#microfeedpostdefinition-class) postDefinition)** | ClientResult<[MicrofeedPostDefinition](#microfeedpostdefinition-class)> |  |
+## MicrofeedPostDefinitionNameCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObjectCollection<string>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -729,36 +756,38 @@ Base class: ClientValueObjectCollection<string>
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedPostDefinitionNames Class
+## MicrofeedPostDefinitionNames Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedPostOptionCollection Class
+## MicrofeedPostOptionCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObjectCollection<[MicrofeedPostOptions](#microfeedpostoptions-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -768,7 +797,7 @@ Base class: ClientObjectCollection<[MicrofeedPostOptions](#microfeedpostoptions-
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -778,20 +807,21 @@ Base class: ClientObjectCollection<[MicrofeedPostOptions](#microfeedpostoptions-
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedPostOptionCollection(ClientRuntimeContext context)** |  |
 | **MicrofeedPostOptionCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# MicrofeedPostOptions Class
+## MicrofeedPostOptions Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -800,7 +830,7 @@ Base class: ClientValueObject
 | **DataLinks** | [MicrofeedDataLinkCollection](#microfeeddatalinkcollection-class) |  |
 | **DefinitionName** | string |  |
 | **MediaLink** | [MicrofeedLink](#microfeedlink-class) |  |
-| **PeopleList** | IList\<string\> |  |
+| **PeopleList** | IList<string> |  |
 | **PostSource** | string |  |
 | **PostSourceUri** | string |  |
 | **RefThread_ReferenceID** | string |  |
@@ -809,42 +839,45 @@ Base class: ClientValueObject
 | **TargetActor** | string |  |
 | **UpdateStatusText** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedPostSecurityAttributes Enum
+## MicrofeedPostSecurityAttributes Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **PersistToPrivateFolder** |  |
 | **SecurityTrimContentUrl** |  |
-# MicrofeedPublishedFeedType Enum
+## MicrofeedPublishedFeedType Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Recent** |  |
 | **Full** |  |
-# MicrofeedRetrievalOptions Class
+## MicrofeedRetrievalOptions Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -855,32 +888,34 @@ Base class: ClientValueObject
 | **IncludedTypes** | [MicroBlogType](#microblogtype-enum) |  |
 | **NewerThan** | DateTime |  |
 | **OlderThan** | DateTime |  |
-| **PostDefinitionFilter** | IList\<string\> |  |
+| **PostDefinitionFilter** | IList<string> |  |
 | **ResultSortOrder** | [MicrofeedSortOrder](#microfeedsortorder-enum) |  |
 | **ThreadCount** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedSortOrder Enum
+## MicrofeedSortOrder Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **ModifiedTime** |  |
 | **CreatedTime** |  |
-# MicrofeedStatusCode Enum
+## MicrofeedStatusCode Enum
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -984,14 +1019,15 @@ Namespace: Microsoft.SharePoint.Client.Microfeed
 | **InvalidPostTarget** |  |
 | **WarningSiteStorageQuotaExceeded** |  |
 | **ServerErrorCannotAccessDatabase** |  |
-# MicrofeedStore Class
+## MicrofeedStore Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1004,13 +1040,13 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MicrofeedStore(ClientRuntimeContext context)** |  |
 | **MicrofeedStore(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1019,19 +1055,20 @@ Base class: ClientObject
 | **ExecutePendingOperations()** | void |  |
 | **GetItem(string storeIdentifier)** | [MicrofeedData](#microfeeddata-class) |  |
 | **GetSocialFeedManagerForUser(ClientRuntimeContext context, string accountName)** | [SocialFeedManager](#socialfeedmanager-class) |  |
-| **GetSocialProperties(string accountName)** | ClientResult\<string\> |  |
+| **GetSocialProperties(string accountName)** | ClientResult<string> |  |
 | **IncrementUnreadAtMentionCount(string accountName)** | void |  |
 | **NewItem(string storeIdentifier)** | [MicrofeedData](#microfeeddata-class) |  |
-| **Query(string storeIdentifier, MicrofeedDataQuery query)** | [MicrofeedDataCollection](#microfeeddatacollection-class) |  |
+| **Query(string storeIdentifier, [MicrofeedDataQuery](#microfeeddataquery-class) query)** | [MicrofeedDataCollection](#microfeeddatacollection-class) |  |
 | **SetPostLikeStatus(string accountName, string postId, bool like)** | void |  |
-# MicrofeedThread Class
+## MicrofeedThread Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1039,12 +1076,12 @@ Base class: ClientValueObject
 | **CanHaveAttachments** | bool |  |
 | **CanLike** | bool |  |
 | **CanReply** | bool |  |
-| **DataLinks** | IList\<[MicrofeedDataLink](#microfeeddatalink-class)\> |  |
+| **DataLinks** | IList<[MicrofeedDataLink](#microfeeddatalink-class)> |  |
 | **DefinitionId** | long |  |
 | **DefinitionName** | string |  |
 | **Identifier** | string |  |
 | **Locked** | bool |  |
-| **MicrofeedEntities** | IList\<[MicroBlogEntity](#microblogentity-class)\> |  |
+| **MicrofeedEntities** | IList<[MicroBlogEntity](#microblogentity-class)> |  |
 | **OwnerIndex** | int |  |
 | **RefReply** | [MicrofeedPost](#microfeedpost-class) |  |
 | **RefRoot** | [MicrofeedPost](#microfeedpost-class) |  |
@@ -1055,19 +1092,20 @@ Base class: ClientValueObject
 | **SmallImageSizePreferred** | bool |  |
 | **Status** | [MicrofeedStatusCode](#microfeedstatuscode-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedThreadCollection Class
+## MicrofeedThreadCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObjectCollection<[MicrofeedThread](#microfeedthread-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1078,19 +1116,20 @@ Base class: ClientValueObjectCollection<[MicrofeedThread](#microfeedthread-class
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [MicrofeedThread](#microfeedthread-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedUserPostCollection Class
+## MicrofeedUserPostCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObjectCollection<[MicrofeedUserPosts](#microfeeduserposts-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1098,38 +1137,40 @@ Base class: ClientValueObjectCollection<[MicrofeedUserPosts](#microfeeduserposts
 | **ChildItemsName** | string |  |
 | **Count** | int |  |
 | **Item** | [MicrofeedUserPosts](#microfeeduserposts-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# MicrofeedUserPosts Class
+## MicrofeedUserPosts Class
 
 Namespace: Microsoft.SharePoint.Client.Microfeed
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **AccountName** | string |  |
 | **PostOptions** | [MicrofeedPostOptionCollection](#microfeedpostoptioncollection-class) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialActor Class
+## SocialActor Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1152,19 +1193,20 @@ Base class: ClientValueObject
 | **Title** | string |  |
 | **Uri** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialActorInfo Class
+## SocialActorInfo Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1174,17 +1216,18 @@ Base class: ClientValueObject
 | **Id** | string |  |
 | **TagGuid** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialActorType Enum
+## SocialActorType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1192,12 +1235,13 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **Document** |  |
 | **Site** |  |
 | **Tag** |  |
-# SocialActorTypes Enum
+## SocialActorTypes Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1210,24 +1254,26 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **ExcludeContentWithoutFeeds** |  |
 | **IncludeGroupsSites** |  |
 | **WithinLast24Hours** |  |
-# SocialAnnouncementManager Class
+## SocialAnnouncementManager Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetCurrentAnnouncements(ClientRuntimeContext context, string url)** | IList\<TileData\> |  |
-# SocialAttachment Class
+| **GetCurrentAnnouncements(ClientRuntimeContext context, string url)** | IList<TileData> |  |
+## SocialAttachment Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1244,19 +1290,20 @@ Base class: ClientValueObject
 | **Uri** | string |  |
 | **Width** | uint |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialAttachmentAction Class
+## SocialAttachmentAction Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1265,42 +1312,45 @@ Base class: ClientValueObject
 | **Height** | uint |  |
 | **Width** | uint |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialAttachmentActionKind Enum
+## SocialAttachmentActionKind Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Navigate** |  |
 | **AdHocAction** |  |
-# SocialAttachmentKind Enum
+## SocialAttachmentKind Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Image** |  |
 | **Video** |  |
 | **Document** |  |
-# SocialDataItem Class
+## SocialDataItem Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1310,17 +1360,18 @@ Base class: ClientValueObject
 | **Text** | string |  |
 | **Uri** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialDataItemType Enum
+## SocialDataItemType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1329,14 +1380,15 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **Site** |  |
 | **Tag** |  |
 | **Link** |  |
-# SocialDataOverlay Class
+## SocialDataOverlay Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1346,30 +1398,32 @@ Base class: ClientValueObject
 | **LinkUri** | string |  |
 | **OverlayType** | [SocialDataOverlayType](#socialdataoverlaytype-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialDataOverlayType Enum
+## SocialDataOverlayType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Link** |  |
 | **Actors** |  |
-# SocialExceptionDetails Class
+## SocialExceptionDetails Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1379,19 +1433,20 @@ Base class: ClientValueObject
 | **InternalTypeName** | string |  |
 | **Status** | [SocialStatusCode](#socialstatuscode-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialFeed Class
+## SocialFeed Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1401,17 +1456,18 @@ Base class: ClientValueObject
 | **Threads** | [SocialThread](#socialthread-class)[] |  |
 | **UnreadMentionCount** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialFeedAttributes Enum
+## SocialFeedAttributes Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1419,14 +1475,15 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **MoreThreadsAvailable** |  |
 | **ValidTimeRange** |  |
 | **MovedToYammer** |  |
-# SocialFeedManager Class
+## SocialFeedManager Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1441,52 +1498,54 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialFeedManager(ClientRuntimeContext context)** |  |
 | **SocialFeedManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateFileAttachment(string name, string description, Stream fileData)** | ClientResult\<[SocialAttachment](#socialattachment-class)\> |  |
-| **CreateImageAttachment(string name, string description, Stream imageData)** | ClientResult\<[SocialAttachment](#socialattachment-class)\> |  |
-| **CreatePost(string targetId, SocialPostCreationData creationData)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
-| **DeletePost(string postId)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
-| **GetAllLikers(string postId)** | ClientResult\<[SocialActor](#socialactor-class)[]\> |  |
-| **GetFeed(SocialFeedType type, SocialFeedOptions options)** | ClientResult\<[SocialFeed](#socialfeed-class)\> |  |
-| **GetFeedFor(string actorId, SocialFeedOptions options)** | ClientResult\<[SocialFeed](#socialfeed-class)\> |  |
-| **GetFullThread(string threadId)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
-| **GetMentions(bool clearUnreadMentions, SocialFeedOptions options)** | ClientResult\<[SocialFeed](#socialfeed-class)\> |  |
-| **GetPreview(string itemUrl)** | ClientResult\<[SocialAttachment](#socialattachment-class)\> |  |
-| **GetPreviewImage(string url, string key, string iv)** | ClientResult\<Stream\> |  |
-| **GetUnreadMentionCount()** | ClientResult\<int\> |  |
-| **LikePost(string postId)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
-| **LockThread(string threadId)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
+| **CreateFileAttachment(string name, string description, Stream fileData)** | ClientResult<[SocialAttachment](#socialattachment-class)> |  |
+| **CreateImageAttachment(string name, string description, Stream imageData)** | ClientResult<[SocialAttachment](#socialattachment-class)> |  |
+| **CreatePost(string targetId, [SocialPostCreationData](#socialpostcreationdata-class) creationData)** | ClientResult<[SocialThread](#socialthread-class)> |  |
+| **DeletePost(string postId)** | ClientResult<[SocialThread](#socialthread-class)> |  |
+| **GetAllLikers(string postId)** | ClientResult<[SocialActor](#socialactor-class)[]> |  |
+| **GetFeed([SocialFeedType](#socialfeedtype-enum) type, [SocialFeedOptions](#socialfeedoptions-class) options)** | ClientResult<[SocialFeed](#socialfeed-class)> |  |
+| **GetFeedFor(string actorId, [SocialFeedOptions](#socialfeedoptions-class) options)** | ClientResult<[SocialFeed](#socialfeed-class)> |  |
+| **GetFullThread(string threadId)** | ClientResult<[SocialThread](#socialthread-class)> |  |
+| **GetMentions(bool clearUnreadMentions, [SocialFeedOptions](#socialfeedoptions-class) options)** | ClientResult<[SocialFeed](#socialfeed-class)> |  |
+| **GetPreview(string itemUrl)** | ClientResult<[SocialAttachment](#socialattachment-class)> |  |
+| **GetPreviewImage(string url, string key, string iv)** | ClientResult<Stream> |  |
+| **GetUnreadMentionCount()** | ClientResult<int> |  |
+| **LikePost(string postId)** | ClientResult<[SocialThread](#socialthread-class)> |  |
+| **LockThread(string threadId)** | ClientResult<[SocialThread](#socialthread-class)> |  |
 | **SuppressThreadNotifications(string threadId)** | void |  |
-| **UnlikePost(string postId)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
-| **UnlockThread(string threadId)** | ClientResult\<[SocialThread](#socialthread-class)\> |  |
-# SocialFeedManagerPropertyNames Class
+| **UnlikePost(string postId)** | ClientResult<[SocialThread](#socialthread-class)> |  |
+| **UnlockThread(string threadId)** | ClientResult<[SocialThread](#socialthread-class)> |  |
+## SocialFeedManagerPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Owner** | string |  |
 | **PersonalSitePortalUri** | string |  |
-# SocialFeedOptions Class
+## SocialFeedOptions Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1495,28 +1554,30 @@ Base class: ClientValueObject
 | **OlderThan** | DateTime |  |
 | **SortOrder** | [SocialFeedSortOrder](#socialfeedsortorder-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialFeedSortOrder Enum
+## SocialFeedSortOrder Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **ByModifiedTime** |  |
 | **ByCreatedTime** |  |
-# SocialFeedType Enum
+## SocialFeedType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1525,14 +1586,15 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **Timeline** |  |
 | **Likes** |  |
 | **Everyone** |  |
-# SocialFollowingManager Class
+## SocialFollowingManager Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1547,41 +1609,43 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialFollowingManager(ClientRuntimeContext context)** |  |
 | **SocialFollowingManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Follow(SocialActorInfo actor)** | ClientResult\<[SocialFollowResult](#socialfollowresult-enum)\> |  |
-| **GetFollowed(SocialActorTypes types)** | ClientResult\<[SocialActor](#socialactor-class)[]\> |  |
-| **GetFollowedCount(SocialActorTypes types)** | ClientResult\<int\> |  |
-| **GetFollowers()** | ClientResult\<[SocialActor](#socialactor-class)[]\> |  |
-| **GetSuggestions()** | ClientResult\<[SocialActor](#socialactor-class)[]\> |  |
-| **IsFollowed(SocialActorInfo actor)** | ClientResult\<bool\> |  |
-| **MergeFollowedSites(string followedSites)** | ClientResult\<string\> |  |
-| **StopFollowing(SocialActorInfo actor)** | ClientResult\<bool\> |  |
-# SocialFollowingManagerPropertyNames Class
+| **Follow([SocialActorInfo](#socialactorinfo-class) actor)** | ClientResult<[SocialFollowResult](#socialfollowresult-enum)> |  |
+| **GetFollowed([SocialActorTypes](#socialactortypes-enum) types)** | ClientResult<[SocialActor](#socialactor-class)[]> |  |
+| **GetFollowedCount([SocialActorTypes](#socialactortypes-enum) types)** | ClientResult<int> |  |
+| **GetFollowers()** | ClientResult<[SocialActor](#socialactor-class)[]> |  |
+| **GetSuggestions()** | ClientResult<[SocialActor](#socialactor-class)[]> |  |
+| **IsFollowed([SocialActorInfo](#socialactorinfo-class) actor)** | ClientResult<bool> |  |
+| **MergeFollowedSites(string followedSites)** | ClientResult<string> |  |
+| **StopFollowing([SocialActorInfo](#socialactorinfo-class) actor)** | ClientResult<bool> |  |
+## SocialFollowingManagerPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **FollowedDocumentsUri** | string |  |
 | **FollowedSitesUri** | string |  |
-# SocialFollowResult Enum
+## SocialFollowResult Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1590,33 +1654,35 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **LimitReached** |  |
 | **InternalError** |  |
 | **ExpectedFailure** |  |
-# SocialLink Class
+## SocialLink Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Text** | string |  |
 | **Uri** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPost Class
+## SocialPost Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1633,19 +1699,20 @@ Base class: ClientValueObject
 | **Source** | [SocialLink](#sociallink-class) |  |
 | **Text** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPostActorInfo Class
+## SocialPostActorInfo Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1653,17 +1720,18 @@ Base class: ClientValueObject
 | **Indexes** | int[] |  |
 | **TotalCount** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPostAttributes Enum
+## SocialPostAttributes Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1673,14 +1741,15 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **UseAuthorImage** |  |
 | **UseSmallImage** |  |
 | **CanFollowUp** |  |
-# SocialPostCreationData Class
+## SocialPostCreationData Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1692,38 +1761,40 @@ Base class: ClientValueObject
 | **Source** | [SocialLink](#sociallink-class) |  |
 | **UpdateStatusText** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPostDefinitionData Class
+## SocialPostDefinitionData Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Items** | [SocialPostDefinitionDataItem](#socialpostdefinitiondataitem-class)[] |  |
 | **Name** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPostDefinitionDataItem Class
+## SocialPostDefinitionDataItem Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1734,17 +1805,18 @@ Base class: ClientValueObject
 | **Text** | string |  |
 | **Uri** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPostDefinitionDataItemType Enum
+## SocialPostDefinitionDataItemType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1754,14 +1826,15 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **Site** |  |
 | **Tag** |  |
 | **Link** |  |
-# SocialPostReference Class
+## SocialPostReference Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1770,30 +1843,32 @@ Base class: ClientValueObject
 | **ThreadId** | string |  |
 | **ThreadOwnerIndex** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialPostType Enum
+## SocialPostType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Root** |  |
 | **Reply** |  |
-# SocialRestActor Class
+## SocialRestActor Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1809,32 +1884,34 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialRestActor(ClientRuntimeContext context)** |  |
 | **SocialRestActor(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SocialRestActorPropertyNames Class
+## SocialRestActorPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **FollowableItem** | string |  |
 | **FollowableItemActor** | string |  |
 | **Me** | string |  |
-# SocialRestFeed Class
+## SocialRestFeed Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1848,20 +1925,21 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialRestFeed(ClientRuntimeContext context)** |  |
 | **SocialRestFeed(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SocialRestFeedManager Class
+## SocialRestFeedManager Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1874,30 +1952,32 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialRestFeedManager(ClientRuntimeContext context)** |  |
 | **SocialRestFeedManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SocialRestFeedPropertyNames Class
+## SocialRestFeedPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **SocialFeed** | string |  |
-# SocialRestFollowingManager Class
+## SocialRestFollowingManager Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1915,18 +1995,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialRestFollowingManager(ClientRuntimeContext context)** |  |
 | **SocialRestFollowingManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SocialRestFollowingManagerPropertyNames Class
+## SocialRestFollowingManagerPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1935,33 +2016,35 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **MyFollowedDocumentsUri** | string |  |
 | **MyFollowedSitesUri** | string |  |
 | **SocialActor** | string |  |
-# SocialRestPostCreationData Class
+## SocialRestPostCreationData Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ID** | string |  |
 | **creationData** | [SocialPostCreationData](#socialpostcreationdata-class) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialRestThread Class
+## SocialRestThread Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1976,29 +2059,31 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SocialRestThread(ClientRuntimeContext context)** |  |
 | **SocialRestThread(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# SocialRestThreadPropertyNames Class
+## SocialRestThreadPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ID** | string |  |
 | **SocialThread** | string |  |
-# SocialStatusCode Enum
+## SocialStatusCode Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2021,14 +2106,15 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **FeatureDisabled** |  |
 | **StorageQuotaExceeded** |  |
 | **DatabaseError** |  |
-# SocialThread Class
+## SocialThread Class
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2044,17 +2130,18 @@ Base class: ClientValueObject
 | **ThreadType** | [SocialThreadType](#socialthreadtype-enum) |  |
 | **TotalReplyCount** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# SocialThreadAttributes Enum
+## SocialThreadAttributes Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2064,12 +2151,13 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **CanLock** |  |
 | **IsLocked** |  |
 | **ReplyLimitReached** |  |
-# SocialThreadType Enum
+## SocialThreadType Enum
 
 Namespace: Microsoft.SharePoint.Client.Social
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2078,12 +2166,13 @@ Namespace: Microsoft.SharePoint.Client.Social
 | **ReplyReference** |  |
 | **MentionReference** |  |
 | **TagReference** |  |
-# ChangeTypes Enum
+## ChangeTypes Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2093,14 +2182,15 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **Remove** |  |
 | **Metadata** |  |
 | **All** |  |
-# CrossGeoSync Class
+## CrossGeoSync Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2113,39 +2203,41 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CrossGeoSync(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# CrossGeoSyncUserDataBatch Class
+## CrossGeoSyncUserDataBatch Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **LastEventId** | long |  |
 | **LastRecordId** | long |  |
-| **Properties** | IList\<[CrossGeoSyncUserProperty](#crossgeosyncuserproperty-class)\> |  |
+| **Properties** | IList<[CrossGeoSyncUserProperty](#crossgeosyncuserproperty-class)> |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CrossGeoSyncUserProperty Class
+## CrossGeoSyncUserProperty Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2156,19 +2248,20 @@ Base class: ClientValueObject
 | **PropertyVal** | string |  |
 | **SecondaryVal** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# FollowedContent Class
+## FollowedContent Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2183,37 +2276,38 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **FollowedContent(ClientRuntimeContext context)** |  |
 | **FollowedContent(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **FindAndUpdateFollowedGroup(Guid groupId)** | ClientResult\<[FollowedItem](#followeditem-class)\> |  |
-| **FindAndUpdateFollowedItem(string url)** | ClientResult\<[FollowedItem](#followeditem-class)\> |  |
-| **Follow(string url, FollowedItemData data)** | ClientResult\<[FollowResult](#followresult-class)\> |  |
-| **FollowItem(FollowedItem item)** | ClientResult\<[FollowResult](#followresult-class)\> |  |
-| **GetFollowedStatus(string url)** | ClientResult\<[FollowedStatus](#followedstatus-enum)\> |  |
-| **GetGroups(int rowLimit)** | ClientResult\<[FollowedItem](#followeditem-class)[]\> |  |
-| **GetItem(string url)** | ClientResult\<[FollowedItem](#followeditem-class)\> |  |
-| **GetItems(FollowedContentQueryOptions options, int subtype)** | ClientResult\<[FollowedItem](#followeditem-class)[]\> |  |
-| **HasGroupMembershipChangedAndSyncChanges()** | ClientResult\<bool\> |  |
-| **IsFollowed(string url)** | ClientResult\<bool\> |  |
-| **RefreshFollowedItem(FollowedItem item)** | ClientResult\<[FollowedItem](#followeditem-class)\> |  |
-| **SetItemPinState(string uri, Guid groupId, int pinState)** | ClientResult\<[FollowResult](#followresult-class)\> |  |
+| **FindAndUpdateFollowedGroup(Guid groupId)** | ClientResult<[FollowedItem](#followeditem-class)> |  |
+| **FindAndUpdateFollowedItem(string url)** | ClientResult<[FollowedItem](#followeditem-class)> |  |
+| **Follow(string url, [FollowedItemData](#followeditemdata-class) data)** | ClientResult<[FollowResult](#followresult-class)> |  |
+| **FollowItem([FollowedItem](#followeditem-class) item)** | ClientResult<[FollowResult](#followresult-class)> |  |
+| **GetFollowedStatus(string url)** | ClientResult<[FollowedStatus](#followedstatus-enum)> |  |
+| **GetGroups(int rowLimit)** | ClientResult<[FollowedItem](#followeditem-class)[]> |  |
+| **GetItem(string url)** | ClientResult<[FollowedItem](#followeditem-class)> |  |
+| **GetItems([FollowedContentQueryOptions](#followedcontentqueryoptions-enum) options, int subtype)** | ClientResult<[FollowedItem](#followeditem-class)[]> |  |
+| **HasGroupMembershipChangedAndSyncChanges()** | ClientResult<bool> |  |
+| **IsFollowed(string url)** | ClientResult<bool> |  |
+| **RefreshFollowedItem([FollowedItem](#followeditem-class) item)** | ClientResult<[FollowedItem](#followeditem-class)> |  |
+| **SetItemPinState(string uri, Guid groupId, int pinState)** | ClientResult<[FollowResult](#followresult-class)> |  |
 | **StopFollowing(string url)** | void |  |
-| **UpdateData(string url, FollowedItemData data)** | void |  |
+| **UpdateData(string url, [FollowedItemData](#followeditemdata-class) data)** | void |  |
 | **UpdateFollowedGroupForUser(string contextUri, Guid groupId, string loginName)** | void |  |
-# FollowedContentExceptionCode Enum
+## FollowedContentExceptionCode Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2227,23 +2321,25 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **UnsupportedSite** |  |
 | **InternalError** |  |
 | **ItemNotFound** |  |
-# FollowedContentPropertyNames Class
+## FollowedContentPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **FollowedDocumentsUrl** | string |  |
 | **FollowedSitesUrl** | string |  |
-# FollowedContentQueryOptions Enum
+## FollowedContentQueryOptions Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2256,18 +2352,19 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **All** |  |
 | **IncludeGroupsSites** |  |
 | **WithinLast24Hours** |  |
-# FollowedItem Class
+## FollowedItem Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Data** | IDictionary\<string, Object\> |  |
+| **Data** | IDictionary<string, Object> |  |
 | **FileType** | string |  |
 | **FileTypeProgid** | string |  |
 | **Flags** | string |  |
@@ -2288,23 +2385,24 @@ Base class: ClientValueObject
 | **Url** | string |  |
 | **WebId** | Guid |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# FollowedItemData Class
+## FollowedItemData Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Properties** | IDictionary\<string, Object\> |  |
+| **Properties** | IDictionary<string, Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2314,28 +2412,30 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **FollowedItemData(ClientRuntimeContext context, IDictionary\<string, Object\> props)** |  |
+| **FollowedItemData(ClientRuntimeContext context, IDictionary<string, Object> props)** |  |
 | **FollowedItemData(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# FollowedItemDataPropertyNames Class
+## FollowedItemDataPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Properties** | string |  |
-# FollowedItemType Enum
+## FollowedItemType Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2343,43 +2443,46 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **Document** |  |
 | **Site** |  |
 | **All** |  |
-# FollowedStatus Enum
+## FollowedStatus Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Followed** |  |
 | **NotFollowed** |  |
 | **NotFollowable** |  |
-# FollowResult Class
+## FollowResult Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Item** | [FollowedItem](#followeditem-class) |  |
 | **ResultType** | [FollowResultType](#followresulttype-enum) |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# FollowResultType Enum
+## FollowResultType Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2388,33 +2491,35 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **Refollowed** |  |
 | **HitFollowLimit** |  |
 | **Failed** |  |
-# HashTag Class
+## HashTag Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **UseCount** | uint |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# HashTagCollection Class
+## HashTagCollection Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObjectCollection<[HashTag](#hashtag-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2424,7 +2529,7 @@ Base class: ClientObjectCollection<[HashTag](#hashtag-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -2434,17 +2539,18 @@ Base class: ClientObjectCollection<[HashTag](#hashtag-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **HashTagCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ObjectTypes Enum
+## ObjectTypes Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2463,14 +2569,15 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **OrganizationProfile** |  |
 | **OrganizationMembership** |  |
 | **All** |  |
-# PeopleManager Class
+## PeopleManager Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2485,65 +2592,67 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PeopleManager(ClientRuntimeContext context)** |  |
 | **PeopleManager(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **AmIFollowedBy(string accountName)** | ClientResult\<bool\> |  |
-| **AmIFollowing(string accountName)** | ClientResult\<bool\> |  |
+| **AmIFollowedBy(string accountName)** | ClientResult<bool> |  |
+| **AmIFollowing(string accountName)** | ClientResult<bool> |  |
 | **Follow(string accountName)** | void |  |
 | **FollowTag(Guid value)** | void |  |
-| **GetDefaultDocumentLibrary(string accountName, bool createSiteIfNotExists, PersonalSiteCreationPriority siteCreationPriority)** | ClientResult\<string\> |  |
-| **GetFollowedTags(int cTagsToFetch)** | ClientArrayResult\<string\> |  |
-| **GetFollowersFor(string accountName)** | ClientObjectList\<[PersonProperties](#personproperties-class)\> |  |
-| **GetMyFollowers()** | ClientObjectList\<[PersonProperties](#personproperties-class)\> |  |
+| **GetDefaultDocumentLibrary(string accountName, bool createSiteIfNotExists, [PersonalSiteCreationPriority](#personalsitecreationpriority-enum) siteCreationPriority)** | ClientResult<string> |  |
+| **GetFollowedTags(int cTagsToFetch)** | ClientArrayResult<string> |  |
+| **GetFollowersFor(string accountName)** | ClientObjectList<[PersonProperties](#personproperties-class)> |  |
+| **GetMyFollowers()** | ClientObjectList<[PersonProperties](#personproperties-class)> |  |
 | **GetMyProperties()** | [PersonProperties](#personproperties-class) |  |
-| **GetMySuggestions()** | ClientObjectList\<[PersonProperties](#personproperties-class)\> |  |
-| **GetPeopleFollowedBy(string accountName)** | ClientObjectList\<[PersonProperties](#personproperties-class)\> |  |
-| **GetPeopleFollowedByMe()** | ClientObjectList\<[PersonProperties](#personproperties-class)\> |  |
+| **GetMySuggestions()** | ClientObjectList<[PersonProperties](#personproperties-class)> |  |
+| **GetPeopleFollowedBy(string accountName)** | ClientObjectList<[PersonProperties](#personproperties-class)> |  |
+| **GetPeopleFollowedByMe()** | ClientObjectList<[PersonProperties](#personproperties-class)> |  |
 | **GetPropertiesFor(string accountName)** | [PersonProperties](#personproperties-class) |  |
-| **GetSPUserInformation(string accountName, Guid siteId)** | ClientResult\<IDictionary\<string, string\>\> |  |
+| **GetSPUserInformation(string accountName, Guid siteId)** | ClientResult<IDictionary<string, string>> |  |
 | **GetTrendingTags(ClientRuntimeContext context)** | [HashTagCollection](#hashtagcollection-class) |  |
-| **GetUserOneDriveQuotaMax(string accountName)** | ClientResult\<long\> |  |
-| **GetUserProfileProperties(string accountName)** | ClientResult\<IDictionary\<string, string\>\> |  |
-| **GetUserProfilePropertiesFor(UserProfilePropertiesForUser propertiesForUser)** | IEnumerable\<string\> |  |
-| **GetUserProfilePropertyFor(string accountName, string propertyName)** | ClientResult\<string\> |  |
-| **HardDeleteUserProfile(string accountName, Guid userId)** | ClientResult\<bool\> |  |
+| **GetUserOneDriveQuotaMax(string accountName)** | ClientResult<long> |  |
+| **GetUserProfileProperties(string accountName)** | ClientResult<IDictionary<string, string>> |  |
+| **GetUserProfilePropertiesFor([UserProfilePropertiesForUser](#userprofilepropertiesforuser-class) propertiesForUser)** | IEnumerable<string> |  |
+| **GetUserProfilePropertyFor(string accountName, string propertyName)** | ClientResult<string> |  |
+| **HardDeleteUserProfile(string accountName, Guid userId)** | ClientResult<bool> |  |
 | **HideSuggestion(string accountName)** | void |  |
-| **IsFollowing(ClientRuntimeContext context, string possibleFollowerAccountName, string possibleFolloweeAccountName)** | ClientResult\<bool\> |  |
-| **RemoveSPUserInformation(string accountName, Guid siteId, string redactName)** | ClientResult\<IDictionary\<string, string\>\> |  |
-| **ResetUserOneDriveQuotaToDefault(string accountName)** | ClientResult\<string\> |  |
-| **SetMultiValuedProfileProperty(string accountName, string propertyName, IList\<string\> propertyValues)** | void |  |
+| **IsFollowing(ClientRuntimeContext context, string possibleFollowerAccountName, string possibleFolloweeAccountName)** | ClientResult<bool> |  |
+| **RemoveSPUserInformation(string accountName, Guid siteId, string redactName)** | ClientResult<IDictionary<string, string>> |  |
+| **ResetUserOneDriveQuotaToDefault(string accountName)** | ClientResult<string> |  |
+| **SetMultiValuedProfileProperty(string accountName, string propertyName, IList<string> propertyValues)** | void |  |
 | **SetMyProfilePicture(Stream picture)** | void |  |
 | **SetSingleValueProfileProperty(string accountName, string propertyName, string propertyValue)** | void |  |
-| **SetUserOneDriveQuota(string accountName, long newQuota, long newQuotaWarning)** | ClientResult\<string\> |  |
+| **SetUserOneDriveQuota(string accountName, long newQuota, long newQuotaWarning)** | ClientResult<string> |  |
 | **StopFollowing(string accountName)** | void |  |
 | **StopFollowingTag(Guid value)** | void |  |
-# PeopleManagerPropertyNames Class
+## PeopleManagerPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **EditProfileLink** | string |  |
 | **IsMyPeopleListPublic** | string |  |
-# PersonalCache Class
+## PersonalCache Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2559,33 +2668,34 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PersonalCache(ClientRuntimeContext context)** |  |
 | **PersonalCache(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **DeleteCacheItemsAsync(PersonalCacheItem[] cacheItems)** | void |  |
-| **DeleteCacheItemsAsync2(PersonalCacheItem[] cacheItems, string mySiteUrl)** | void |  |
+| **DeleteCacheItemsAsync([PersonalCacheItem](#personalcacheitem-class)[] cacheItems)** | void |  |
+| **DeleteCacheItemsAsync2([PersonalCacheItem](#personalcacheitem-class)[] cacheItems, string mySiteUrl)** | void |  |
 | **Dispose()** | void |  |
-| **ReadCache(string folderPath)** | ClientResult\<[PersonalCacheItem](#personalcacheitem-class)[]\> |  |
-| **ReadCache2(string folderPath, string mySiteUrl)** | ClientResult\<[PersonalCacheItem](#personalcacheitem-class)[]\> |  |
-| **ReadCacheOrCreate(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing)** | ClientResult\<[PersonalCacheItem](#personalcacheitem-class)[]\> |  |
-| **ReadCacheOrCreate2(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing, string mySiteUrl)** | ClientResult\<[PersonalCacheItem](#personalcacheitem-class)[]\> |  |
-| **ReadCacheOrCreateOrderById(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing)** | ClientResult\<[PersonalCacheItem](#personalcacheitem-class)[]\> |  |
-| **ReadCacheOrCreateOrderById2(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing, string mySiteUrl)** | ClientResult\<[PersonalCacheItem](#personalcacheitem-class)[]\> |  |
-| **WriteCache(PersonalCacheItem[] cacheItems)** | void |  |
-| **WriteCache2(PersonalCacheItem[] cacheItems, string mySiteUrl)** | void |  |
-# PersonalCacheExceptionCode Enum
+| **ReadCache(string folderPath)** | ClientResult<[PersonalCacheItem](#personalcacheitem-class)[]> |  |
+| **ReadCache2(string folderPath, string mySiteUrl)** | ClientResult<[PersonalCacheItem](#personalcacheitem-class)[]> |  |
+| **ReadCacheOrCreate(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing)** | ClientResult<[PersonalCacheItem](#personalcacheitem-class)[]> |  |
+| **ReadCacheOrCreate2(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing, string mySiteUrl)** | ClientResult<[PersonalCacheItem](#personalcacheitem-class)[]> |  |
+| **ReadCacheOrCreateOrderById(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing)** | ClientResult<[PersonalCacheItem](#personalcacheitem-class)[]> |  |
+| **ReadCacheOrCreateOrderById2(ResourcePath folderPath, string[] requiredCacheKeys, bool createIfMissing, string mySiteUrl)** | ClientResult<[PersonalCacheItem](#personalcacheitem-class)[]> |  |
+| **WriteCache([PersonalCacheItem](#personalcacheitem-class)[] cacheItems)** | void |  |
+| **WriteCache2([PersonalCacheItem](#personalcacheitem-class)[] cacheItems, string mySiteUrl)** | void |  |
+## PersonalCacheExceptionCode Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2607,14 +2717,15 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **FailedToDeleteCacheListItems** |  |
 | **FileStoreBusy** |  |
 | **FileFound** |  |
-# PersonalCacheItem Class
+## PersonalCacheItem Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2630,29 +2741,31 @@ Base class: ClientValueObject
 | **ListItemUniqueId** | string |  |
 | **ModifiedTimeUtc** | DateTime |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# PersonalCachePropertyNames Class
+## PersonalCachePropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **CacheName** | string |  |
 | **MySiteUrl** | string |  |
 | **RequireHtmlStorage** | string |  |
-# PersonalSiteCapabilities Enum
+## PersonalSiteCapabilities Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2663,24 +2776,26 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **MyTasksDashboard** |  |
 | **Education** |  |
 | **Guest** |  |
-# PersonalSiteCreationPriority Enum
+## PersonalSiteCreationPriority Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Low** |  |
 | **Medium** |  |
 | **High** |  |
-# PersonalSiteInstantiationState Enum
+## PersonalSiteInstantiationState Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2702,31 +2817,32 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **ErrorPersonalSiteAlreadyExists** |  |
 | **ErrorRootSiteNotPresent** |  |
 | **ErrorSelfServiceSiteCreateCallFailed** |  |
-# PersonProperties Class
+## PersonProperties Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **AccountName** | string |  |
-| **DirectReports** | IEnumerable\<string\> |  |
+| **DirectReports** | IEnumerable<string> |  |
 | **DisplayName** | string |  |
 | **Email** | string |  |
-| **ExtendedManagers** | IEnumerable\<string\> |  |
-| **ExtendedReports** | IEnumerable\<string\> |  |
+| **ExtendedManagers** | IEnumerable<string> |  |
+| **ExtendedReports** | IEnumerable<string> |  |
 | **IsFollowed** | bool |  |
 | **LatestPost** | string |  |
-| **Peers** | IEnumerable\<string\> |  |
+| **Peers** | IEnumerable<string> |  |
 | **PersonalSiteHostUrl** | string |  |
 | **PersonalUrl** | string |  |
 | **PictureUrl** | string |  |
 | **Title** | string |  |
-| **UserProfileProperties** | IDictionary\<string, string\> |  |
+| **UserProfileProperties** | IDictionary<string, string> |  |
 | **UserUrl** | string |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
@@ -2737,17 +2853,18 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PersonProperties(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# PersonPropertiesPropertyNames Class
+## PersonPropertiesPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2766,14 +2883,15 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **Title** | string |  |
 | **UserProfileProperties** | string |  |
 | **UserUrl** | string |  |
-# ProfileImageStore Class
+## ProfileImageStore Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2786,25 +2904,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProfileImageStore(ClientRuntimeContext context)** |  |
 | **ProfileImageStore(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **SaveUploadedFile(int profileType, string fileNamePrefix, bool isFeedAttachment, string clientFilePath, int fileSize, Stream fileStream)** | ClientArrayResult\<string\> |  |
-# ProfileLoader Class
+| **SaveUploadedFile(int profileType, string fileNamePrefix, bool isFeedAttachment, string clientFilePath, int fileSize, Stream fileStream)** | ClientArrayResult<string> |  |
+## ProfileLoader Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2817,35 +2936,37 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ProfileLoader(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreatePersonalSiteEnqueueBulk(string[] emailIDs)** | IEnumerable\<string\> |  |
+| **CreatePersonalSiteEnqueueBulk(string[] emailIDs)** | IEnumerable<string> |  |
 | **GetOwnerUserProfile(ClientRuntimeContext context)** | [UserProfile](#userprofile-class) |  |
 | **GetProfileLoader(ClientRuntimeContext context)** | [ProfileLoader](#profileloader-class) |  |
 | **GetUserProfile()** | [UserProfile](#userprofile-class) |  |
-# ScriptTypeFactory Class
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | IFromJson |  |
-# SocialDataStoreExceptionCode Enum
+## SocialDataStoreExceptionCode Enum
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2853,14 +2974,15 @@ Namespace: Microsoft.SharePoint.Client.UserProfiles
 | **PersonalSiteNotFound** |  |
 | **CannotCreatePersonalSite** |  |
 | **NoSocialFeatures** |  |
-# UserProfile Class
+## UserProfile Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2897,12 +3019,12 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **UserProfile(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2910,29 +3032,31 @@ Base class: ClientObject
 | **CreatePersonalSite(int lcid)** | void |  |
 | **CreatePersonalSiteEnque()** | void |  |
 | **CreatePersonalSiteEnque(bool isInteractive)** | void |  |
-| **CreatePersonalSiteFromWorkItem(Guid workItemType)** | ClientResult\<int\> |  |
-| **CreatePersonalSiteSyncFromWorkItem(ClientRuntimeContext context, Guid workItemType)** | ClientResult\<int\> |  |
+| **CreatePersonalSiteFromWorkItem(Guid workItemType)** | ClientResult<int> |  |
+| **CreatePersonalSiteSyncFromWorkItem(ClientRuntimeContext context, Guid workItemType)** | ClientResult<int> |  |
 | **SetMySiteFirstRunExperience(int value)** | void |  |
 | **ShareAllSocialData(bool shareAll)** | void |  |
-# UserProfileObjectPropertyNames Class
+## UserProfileObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **FollowedContent** | string |  |
 | **PersonalSite** | string |  |
-# UserProfilePropertiesForUser Class
+## UserProfilePropertiesForUser Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2946,33 +3070,35 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **UserProfilePropertiesForUser(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **UserProfilePropertiesForUser(ClientRuntimeContext context, string accountName, string[] propertyNames)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetPropertyNames()** | ClientArrayResult\<string\> |  |
-# UserProfilePropertiesForUserPropertyNames Class
+| **GetPropertyNames()** | ClientArrayResult<string> |  |
+## UserProfilePropertiesForUserPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **AccountName** | string |  |
-# UserProfilePropertyNames Class
+## UserProfilePropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.UserProfiles
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|

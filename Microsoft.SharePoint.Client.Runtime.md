@@ -1,73 +1,73 @@
-# Microsoft.SharePoint.Client.Runtime.dll v.16.1.0.0 API documentation
+# Microsoft.SharePoint.Client.Runtime v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [AttachmentStreamFromServer Class](#attachmentstreamfromserver-class) | [ConditionalScope Class](#conditionalscope-class) | [ScriptTypeMap Class](#scripttypemap-class) |
-| [ChunkStreamBuilder Class](#chunkstreambuilder-class) | [ConditionalScopeBase Class](#conditionalscopebase-class) | [SerializationContext Class](#serializationcontext-class) |
-| [ChunkStringBuilder Class](#chunkstringbuilder-class) | [DataConvert Class](#dataconvert-class) | [ServerException Class](#serverexception-class) |
-| [ChunkStringReader Class](#chunkstringreader-class) | [DataRetrieval Class](#dataretrieval-class) | [ServerObjectNullReferenceException Class](#serverobjectnullreferenceexception-class) |
-| [ChunkStringWriter Class](#chunkstringwriter-class) | [DefaultWebRequestExecutorFactory Class](#defaultwebrequestexecutorfactory-class) | [ServerUnauthorizedAccessException Class](#serverunauthorizedaccessexception-class) |
-| [ClientAction Class](#clientaction-class) | [EnumerableClientObjectCollection\<T\> Class](#enumerableclientobjectcollectiont-class) | [SimpleDataTable Class](#simpledatatable-class) |
-| [ClientActionExecutionScopeEnd Class](#clientactionexecutionscopeend-class) | [ExceptionHandlingExecutionScope Class](#exceptionhandlingexecutionscope-class) | [SPResourceManager Class](#spresourcemanager-class) |
-| [ClientActionExecutionScopeStart Class](#clientactionexecutionscopestart-class) | [ExceptionHandlingScope Class](#exceptionhandlingscope-class) | [SPWebRequestExecutor Class](#spwebrequestexecutor-class) |
-| [ClientActionInstantiateObjectPath Class](#clientactioninstantiateobjectpath-class) | [ExecuteQueryMimeInfo Class](#executequerymimeinfo-class) | [StreamInfo Class](#streaminfo-class) |
-| [ClientActionInstantiateObjectPathResult Class](#clientactioninstantiateobjectpathresult-class) | [ExecutionScope Class](#executionscope-class) | [SubtreeEvaluator Class](#subtreeevaluator-class) |
-| [ClientActionInvokeMethod Class](#clientactioninvokemethod-class) | [ExecutionScopeDisposingCallback Class](#executionscopedisposingcallback-class) | [TextPeekReader Class](#textpeekreader-class) |
-| [ClientActionInvokeStaticMethod Class](#clientactioninvokestaticmethod-class) | [ExpressionEvaluator Class](#expressionevaluator-class) | [Token Class](#token-class) |
-| [ClientActionSetProperty Class](#clientactionsetproperty-class) | [ExpressionUtility Class](#expressionutility-class) | [UTF8ReadonlyStream Class](#utf8readonlystream-class) |
-| [ClientActionSetStaticProperty Class](#clientactionsetstaticproperty-class) | [ExpressionVisitor Class](#expressionvisitor-class) | [WebRequestEventArgs Class](#webrequesteventargs-class) |
-| [ClientArrayResult\<T\> Class](#clientarrayresultt-class) | [IFromJson Class](#ifromjson-class) | [WebRequestExecutor Class](#webrequestexecutor-class) |
-| [ClientConstants Class](#clientconstants-class) | [InvalidQueryExpressionException Class](#invalidqueryexpressionexception-class) | [WebRequestExecutorFactory Class](#webrequestexecutorfactory-class) |
-| [ClientDictionaryResultHandler\<T\> Class](#clientdictionaryresulthandlert-class) | [IScriptTypeFactory Class](#iscripttypefactory-class) | [WriteValueHandler Class](#writevaluehandler-class) |
-| [ClientErrorCodes Class](#clienterrorcodes-class) | [JsonReader Class](#jsonreader-class) | [BufferedReadStream Class](#bufferedreadstream-class) |
-| [ClientListResultHandler\<T\> Class](#clientlistresulthandlert-class) | [JsonReaderOptions Enum](#jsonreaderoptions-enum) | [BufferedWrite Class](#bufferedwrite-class) |
-| [ClientObject Class](#clientobject-class) | [JsonTokenType Enum](#jsontokentype-enum) | [Constants Class](#constants-class) |
-| [ClientObjectCollection Class](#clientobjectcollection-class) | [Nominator Class](#nominator-class) | [ContentIDHeader Class](#contentidheader-class) |
-| [ClientObjectCollection\<T\> Class](#clientobjectcollectiont-class) | [NotSupportedExpressionChecker Class](#notsupportedexpressionchecker-class) | [ContentLengthHeader Class](#contentlengthheader-class) |
-| [ClientObjectCollectionPrototype\<ItemType\> Class](#clientobjectcollectionprototypeitemtype-class) | [ObjectIdentityQuery Class](#objectidentityquery-class) | [ContentTransferEncoding Enum](#contenttransferencoding-enum) |
-| [ClientObjectData Class](#clientobjectdata-class) | [ObjectPath Class](#objectpath-class) | [ContentTransferEncodingHeader Class](#contenttransferencodingheader-class) |
-| [ClientObjectList\<T\> Class](#clientobjectlistt-class) | [ObjectPathConstructor Class](#objectpathconstructor-class) | [ContentTypeHeader Class](#contenttypeheader-class) |
-| [ClientObjectPrototype Class](#clientobjectprototype-class) | [ObjectPathIdentity Class](#objectpathidentity-class) | [DelimittedReadStream Class](#delimittedreadstream-class) |
-| [ClientObjectPrototype\<T\> Class](#clientobjectprototypet-class) | [ObjectPathMethod Class](#objectpathmethod-class) | [DelimittedStreamReader Class](#delimittedstreamreader-class) |
-| [ClientObjectQueryableExtension Class](#clientobjectqueryableextension-class) | [ObjectPathProperty Class](#objectpathproperty-class) | [DiagnosticUtility Class](#diagnosticutility-class) |
-| [ClientQueryable\<T\> Class](#clientqueryablet-class) | [ObjectPathStaticMethod Class](#objectpathstaticmethod-class) | [ExceptionUtility Class](#exceptionutility-class) |
-| [ClientQueryableResult\<T\> Class](#clientqueryableresultt-class) | [ObjectPathStaticProperty Class](#objectpathstaticproperty-class) | [MailBnfHelper Class](#mailbnfhelper-class) |
-| [ClientQueryInternal Class](#clientqueryinternal-class) | [OfficeVersion Class](#officeversion-class) | [MatchState Enum](#matchstate-enum) |
-| [ClientQueryProperty Class](#clientqueryproperty-class) | [PropertyOrFieldNotInitializedException Class](#propertyorfieldnotinitializedexception-class) | [MergedStream Class](#mergedstream-class) |
-| [ClientQueryProvider Class](#clientqueryprovider-class) | [PseudoRemoteAttribute Class](#pseudoremoteattribute-class) | [MimeGlobals Class](#mimeglobals-class) |
-| [ClientRequest Class](#clientrequest-class) | [QueryMethodAggregator Class](#querymethodaggregator-class) | [MimeHeader Class](#mimeheader-class) |
-| [ClientRequestException Class](#clientrequestexception-class) | [QueryProcessInfo Class](#queryprocessinfo-class) | [MimeHeaderReader Class](#mimeheaderreader-class) |
-| [ClientRequestStatus Enum](#clientrequeststatus-enum) | [ReadObjectHandler Class](#readobjecthandler-class) | [MimeHeaders Class](#mimeheaders-class) |
-| [ClientRequestWrapper Class](#clientrequestwrapper-class) | [ReadObjectHandlers Class](#readobjecthandlers-class) | [MimeMergedStream Class](#mimemergedstream-class) |
-| [ClientResult\<T\> Class](#clientresultt-class) | [ReadonlyChunkStream Class](#readonlychunkstream-class) | [MimeMessageReader Class](#mimemessagereader-class) |
-| [ClientRuntimeContext Class](#clientruntimecontext-class) | [ReadonlyWrapStream Class](#readonlywrapstream-class) | [MimePart Class](#mimepart-class) |
-| [ClientSchemaVersions Class](#clientschemaversions-class) | [RemoteAttribute Class](#remoteattribute-class) | [MimeReader Class](#mimereader-class) |
-| [ClientTypeAssemblyAttribute Class](#clienttypeassemblyattribute-class) | [ReplaceQueryableCollectionWithEnumerableCollectionExpressionVisitor Class](#replacequeryablecollectionwithenumerablecollectionexpressionvisitor-class) | [MimeUtility Class](#mimeutility-class) |
-| [ClientUtility Class](#clientutility-class) | [Resources Class](#resources-class) | [MimeVersionHeader Class](#mimeversionheader-class) |
-| [ClientValueObject Class](#clientvalueobject-class) | [ResourceStrings Class](#resourcestrings-class) | [MimeWriter Class](#mimewriter-class) |
-| [ClientValueObjectCollection\<T\> Class](#clientvalueobjectcollectiont-class) | [Scope Class](#scope-class) | [MimeWriterState Enum](#mimewriterstate-enum) |
-| [CollectionNotInitializedException Class](#collectionnotinitializedexception-class) | [ScopeType Enum](#scopetype-enum) | [MtomGlobals Class](#mtomglobals-class) |
-| [ConditionalExecutionScope Class](#conditionalexecutionscope-class) | [ScriptTypeAttribute Class](#scripttypeattribute-class) | [ReadState Enum](#readstate-enum) |
-| [ConditionalExpressionToXmlConverter Class](#conditionalexpressiontoxmlconverter-class) | [ScriptTypeInfo Class](#scripttypeinfo-class) | [SR Class](#sr-class) |
-# AttachmentStreamFromServer Class
+| [AttachmentStreamFromServer Class](#attachmentstreamfromserver-class) | [ChunkStreamBuilder Class](#chunkstreambuilder-class) | [ChunkStringBuilder Class](#chunkstringbuilder-class) |
+| [ChunkStringReader Class](#chunkstringreader-class) | [ChunkStringWriter Class](#chunkstringwriter-class) | [ClientAction Class](#clientaction-class) |
+| [ClientActionExecutionScopeEnd Class](#clientactionexecutionscopeend-class) | [ClientActionExecutionScopeStart Class](#clientactionexecutionscopestart-class) | [ClientActionInstantiateObjectPath Class](#clientactioninstantiateobjectpath-class) |
+| [ClientActionInstantiateObjectPathResult Class](#clientactioninstantiateobjectpathresult-class) | [ClientActionInvokeMethod Class](#clientactioninvokemethod-class) | [ClientActionInvokeStaticMethod Class](#clientactioninvokestaticmethod-class) |
+| [ClientActionSetProperty Class](#clientactionsetproperty-class) | [ClientActionSetStaticProperty Class](#clientactionsetstaticproperty-class) | [ClientArrayResult<T> Class](#clientarrayresultt-class) |
+| [ClientConstants Class](#clientconstants-class) | [ClientDictionaryResultHandler<T> Class](#clientdictionaryresulthandlert-class) | [ClientErrorCodes Class](#clienterrorcodes-class) |
+| [ClientListResultHandler<T> Class](#clientlistresulthandlert-class) | [ClientObject Class](#clientobject-class) | [ClientObjectCollection Class](#clientobjectcollection-class) |
+| [ClientObjectCollection<T> Class](#clientobjectcollectiont-class) | [ClientObjectCollectionPrototype<ItemType> Class](#clientobjectcollectionprototypeitemtype-class) | [ClientObjectData Class](#clientobjectdata-class) |
+| [ClientObjectList<T> Class](#clientobjectlistt-class) | [ClientObjectPrototype Class](#clientobjectprototype-class) | [ClientObjectPrototype<T> Class](#clientobjectprototypet-class) |
+| [ClientObjectQueryableExtension Class](#clientobjectqueryableextension-class) | [ClientQueryable<T> Class](#clientqueryablet-class) | [ClientQueryableResult<T> Class](#clientqueryableresultt-class) |
+| [ClientQueryInternal Class](#clientqueryinternal-class) | [ClientQueryProperty Class](#clientqueryproperty-class) | [ClientQueryProvider Class](#clientqueryprovider-class) |
+| [ClientRequest Class](#clientrequest-class) | [ClientRequestException Class](#clientrequestexception-class) | [ClientRequestStatus Enum](#clientrequeststatus-enum) |
+| [ClientRequestWrapper Class](#clientrequestwrapper-class) | [ClientResult<T> Class](#clientresultt-class) | [ClientRuntimeContext Class](#clientruntimecontext-class) |
+| [ClientSchemaVersions Class](#clientschemaversions-class) | [ClientTypeAssemblyAttribute Class](#clienttypeassemblyattribute-class) | [ClientUtility Class](#clientutility-class) |
+| [ClientValueObject Class](#clientvalueobject-class) | [ClientValueObjectCollection<T> Class](#clientvalueobjectcollectiont-class) | [CollectionNotInitializedException Class](#collectionnotinitializedexception-class) |
+| [ConditionalExecutionScope Class](#conditionalexecutionscope-class) | [ConditionalExpressionToXmlConverter Class](#conditionalexpressiontoxmlconverter-class) | [ConditionalScope Class](#conditionalscope-class) |
+| [ConditionalScopeBase Class](#conditionalscopebase-class) | [DataConvert Class](#dataconvert-class) | [DataRetrieval Class](#dataretrieval-class) |
+| [DefaultWebRequestExecutorFactory Class](#defaultwebrequestexecutorfactory-class) | [EnumerableClientObjectCollection<T> Class](#enumerableclientobjectcollectiont-class) | [ExceptionHandlingExecutionScope Class](#exceptionhandlingexecutionscope-class) |
+| [ExceptionHandlingScope Class](#exceptionhandlingscope-class) | [ExecuteQueryMimeInfo Class](#executequerymimeinfo-class) | [ExecutionScope Class](#executionscope-class) |
+| [ExecutionScopeDisposingCallback Class](#executionscopedisposingcallback-class) | [ExpressionEvaluator Class](#expressionevaluator-class) | [ExpressionUtility Class](#expressionutility-class) |
+| [ExpressionVisitor Class](#expressionvisitor-class) | [IFromJson Interface](#ifromjson-interface) | [InvalidQueryExpressionException Class](#invalidqueryexpressionexception-class) |
+| [IScriptTypeFactory Interface](#iscripttypefactory-interface) | [JsonReader Class](#jsonreader-class) | [JsonReaderOptions Enum](#jsonreaderoptions-enum) |
+| [JsonTokenType Enum](#jsontokentype-enum) | [Nominator Class](#nominator-class) | [NotSupportedExpressionChecker Class](#notsupportedexpressionchecker-class) |
+| [ObjectIdentityQuery Class](#objectidentityquery-class) | [ObjectPath Class](#objectpath-class) | [ObjectPathConstructor Class](#objectpathconstructor-class) |
+| [ObjectPathIdentity Class](#objectpathidentity-class) | [ObjectPathMethod Class](#objectpathmethod-class) | [ObjectPathProperty Class](#objectpathproperty-class) |
+| [ObjectPathStaticMethod Class](#objectpathstaticmethod-class) | [ObjectPathStaticProperty Class](#objectpathstaticproperty-class) | [OfficeVersion Class](#officeversion-class) |
+| [PropertyOrFieldNotInitializedException Class](#propertyorfieldnotinitializedexception-class) | [PseudoRemoteAttribute Class](#pseudoremoteattribute-class) | [QueryMethodAggregator Class](#querymethodaggregator-class) |
+| [QueryProcessInfo Class](#queryprocessinfo-class) | [ReadObjectHandler Class](#readobjecthandler-class) | [ReadObjectHandlers Class](#readobjecthandlers-class) |
+| [ReadonlyChunkStream Class](#readonlychunkstream-class) | [ReadonlyWrapStream Class](#readonlywrapstream-class) | [RemoteAttribute Class](#remoteattribute-class) |
+| [ReplaceQueryableCollectionWithEnumerableCollectionExpressionVisitor Class](#replacequeryablecollectionwithenumerablecollectionexpressionvisitor-class) | [Resources Class](#resources-class) | [ResourceStrings Class](#resourcestrings-class) |
+| [Scope Class](#scope-class) | [ScopeType Enum](#scopetype-enum) | [ScriptTypeAttribute Class](#scripttypeattribute-class) |
+| [ScriptTypeInfo Class](#scripttypeinfo-class) | [ScriptTypeMap Class](#scripttypemap-class) | [SerializationContext Class](#serializationcontext-class) |
+| [ServerException Class](#serverexception-class) | [ServerObjectNullReferenceException Class](#serverobjectnullreferenceexception-class) | [ServerUnauthorizedAccessException Class](#serverunauthorizedaccessexception-class) |
+| [SimpleDataTable Class](#simpledatatable-class) | [SPResourceManager Class](#spresourcemanager-class) | [SPWebRequestExecutor Class](#spwebrequestexecutor-class) |
+| [StreamInfo Class](#streaminfo-class) | [SubtreeEvaluator Class](#subtreeevaluator-class) | [TextPeekReader Class](#textpeekreader-class) |
+| [Token Class](#token-class) | [UTF8ReadonlyStream Class](#utf8readonlystream-class) | [WebRequestEventArgs Class](#webrequesteventargs-class) |
+| [WebRequestExecutor Class](#webrequestexecutor-class) | [WebRequestExecutorFactory Class](#webrequestexecutorfactory-class) | [WriteValueHandler Class](#writevaluehandler-class) |
+| [BufferedReadStream Class](#bufferedreadstream-class) | [BufferedWrite Class](#bufferedwrite-class) | [Constants Class](#constants-class) |
+| [ContentIDHeader Class](#contentidheader-class) | [ContentLengthHeader Class](#contentlengthheader-class) | [ContentTransferEncoding Enum](#contenttransferencoding-enum) |
+| [ContentTransferEncodingHeader Class](#contenttransferencodingheader-class) | [ContentTypeHeader Class](#contenttypeheader-class) | [DelimittedReadStream Class](#delimittedreadstream-class) |
+| [DelimittedStreamReader Class](#delimittedstreamreader-class) | [DiagnosticUtility Class](#diagnosticutility-class) | [ExceptionUtility Class](#exceptionutility-class) |
+| [MailBnfHelper Class](#mailbnfhelper-class) | [MatchState Enum](#matchstate-enum) | [MergedStream Class](#mergedstream-class) |
+| [MimeGlobals Class](#mimeglobals-class) | [MimeHeader Class](#mimeheader-class) | [MimeHeaderReader Class](#mimeheaderreader-class) |
+| [MimeHeaders Class](#mimeheaders-class) | [MimeMergedStream Class](#mimemergedstream-class) | [MimeMessageReader Class](#mimemessagereader-class) |
+| [MimePart Class](#mimepart-class) | [MimeReader Class](#mimereader-class) | [MimeUtility Class](#mimeutility-class) |
+| [MimeVersionHeader Class](#mimeversionheader-class) | [MimeWriter Class](#mimewriter-class) | [MimeWriterState Enum](#mimewriterstate-enum) |
+| [MtomGlobals Class](#mtomglobals-class) | [ReadState Enum](#readstate-enum) | [SR Class](#sr-class) |
+## AttachmentStreamFromServer Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ReadonlyWrapStream](#readonlywrapstream-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **UnderlyingStream** | Stream |  |
 | **OwnUnderlyingStream** | bool |  |
-| **TotalReadCountAction** | Action\<long\> |  |
+| **TotalReadCountAction** | Action<long> |  |
 | **CanRead** | bool |  |
 | **CanSeek** | bool |  |
 | **CanWrite** | bool |  |
@@ -76,18 +76,19 @@ Base class: [ReadonlyWrapStream](#readonlywrapstream-class)
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-# ChunkStreamBuilder Class
+## ChunkStreamBuilder Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ChunkCount** | int |  |
 | **Length** | long |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -98,23 +99,24 @@ Namespace: Microsoft.SharePoint.Client
 | **Write(byte[] buffer, int offset, int count)** | void |  |
 | **WriteByte(byte value)** | void |  |
 | **WriteTo(Stream stream)** | void |  |
-# ChunkStringBuilder Class
+## ChunkStringBuilder Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Item** | char |  |
 | **Length** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChunkStringBuilder(string value)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -145,19 +147,20 @@ Namespace: Microsoft.SharePoint.Client
 | **WriteContentAsRawXml(XmlWriter writer)** | void |  |
 | **WriteContentAsUTF8(Stream stream)** | void |  |
 | **WriteContentTo(TextWriter writer)** | void |  |
-# ChunkStringReader Class
+## ChunkStringReader Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: TextReader
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ChunkStringReader(ChunkStringBuilder s)** |  |
-## Methods
+| **ChunkStringReader([ChunkStringBuilder](#chunkstringbuilder-class) s)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -165,26 +168,27 @@ Base class: TextReader
 | **Peek()** | int |  |
 | **Read()** | int |  |
 | **Read(char[] buffer, int index, int count)** | int |  |
-# ChunkStringWriter Class
+## ChunkStringWriter Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: TextWriter
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Encoding** | Encoding |  |
 | **FormatProvider** | IFormatProvider |  |
 | **NewLine** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ChunkStringWriter(ChunkStringBuilder sb, IFormatProvider formatProvider)** |  |
-## Methods
+| **ChunkStringWriter([ChunkStringBuilder](#chunkstringbuilder-class) sb, IFormatProvider formatProvider)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -192,26 +196,28 @@ Base class: TextWriter
 | **Write(char value)** | void |  |
 | **Write(string value)** | void |  |
 | **Write(char[] buffer, int index, int count)** | void |  |
-# ClientAction Class
+## ClientAction Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-# ClientActionExecutionScopeEnd Class
+## ClientActionExecutionScopeEnd Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -219,19 +225,20 @@ Base class: [ClientAction](#clientaction-class)
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionExecutionScopeEnd(ExecutionScope scope, string name)** |  |
-# ClientActionExecutionScopeStart Class
+| **ClientActionExecutionScopeEnd([ExecutionScope](#executionscope-class) scope, string name)** |  |
+## ClientActionExecutionScopeStart Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -239,132 +246,140 @@ Base class: [ClientAction](#clientaction-class)
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionExecutionScopeStart(ExecutionScope scope, string name)** |  |
-# ClientActionInstantiateObjectPath Class
+| **ClientActionExecutionScopeStart([ExecutionScope](#executionscope-class) scope, string name)** |  |
+## ClientActionInstantiateObjectPath Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionInstantiateObjectPath(ObjectPath path)** |  |
-# ClientActionInstantiateObjectPathResult Class
+| **ClientActionInstantiateObjectPath([ObjectPath](#objectpath-class) path)** |  |
+## ClientActionInstantiateObjectPathResult Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionInstantiateObjectPathResult(ObjectPath path)** |  |
-# ClientActionInvokeMethod Class
+| **ClientActionInstantiateObjectPathResult([ObjectPath](#objectpath-class) path)** |  |
+## ClientActionInvokeMethod Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionInvokeMethod(ClientObject obj, string methodName, Object[] parameters)** |  |
-# ClientActionInvokeStaticMethod Class
+| **ClientActionInvokeMethod([ClientObject](#clientobject-class) obj, string methodName, Object[] parameters)** |  |
+## ClientActionInvokeStaticMethod Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionInvokeStaticMethod(ClientRuntimeContext context, string typeId, string methodName, Object[] parameters)** |  |
-# ClientActionSetProperty Class
+| **ClientActionInvokeStaticMethod([ClientRuntimeContext](#clientruntimecontext-class) context, string typeId, string methodName, Object[] parameters)** |  |
+## ClientActionSetProperty Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionSetProperty(ClientObject obj, string propName, Object propValue)** |  |
-# ClientActionSetStaticProperty Class
+| **ClientActionSetProperty([ClientObject](#clientobject-class) obj, string propName, Object propValue)** |  |
+## ClientActionSetStaticProperty Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientActionSetStaticProperty(ClientRuntimeContext context, string typeId, string propName, Object propValue)** |  |
-# ClientArrayResult\<T\> Class
+| **ClientActionSetStaticProperty([ClientRuntimeContext](#clientruntimecontext-class) context, string typeId, string propName, Object propValue)** |  |
+## ClientArrayResult\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | T[] |  |
-# ClientConstants Class
+## ClientConstants Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -494,22 +509,24 @@ Namespace: Microsoft.SharePoint.Client
 | **FluidApplicationInitParamRequestToken** | string |  |
 | **FluidApplicationInitParamFormDigestTimeoutSeconds** | string |  |
 | **FluidApplicationInitParamFormDigest** | string |  |
-# ClientDictionaryResultHandler\<T\> Class
+## ClientDictionaryResultHandler\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientDictionaryResultHandler\<T\>(IDictionary\<string, T\> dict)** |  |
-# ClientErrorCodes Class
+| **ClientDictionaryResultHandler<T>(IDictionary<string, T> dict)** |  |
+## ClientErrorCodes Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -524,22 +541,24 @@ Namespace: Microsoft.SharePoint.Client
 | **NotSupportedRequestVersion** | int |  |
 | **FieldValueFailedValidation** | int |  |
 | **ItemValueFailedValidation** | int |  |
-# ClientListResultHandler\<T\> Class
+## ClientListResultHandler\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientListResultHandler\<T\>(IList\<T\> list)** |  |
-# ClientObject Class
+| **ClientListResultHandler<T>(IList<T> list)** |  |
+## ClientObject Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -552,32 +571,33 @@ Namespace: Microsoft.SharePoint.Client
 | **ParentCollection** | [ClientObjectCollection](#clientobjectcollection-class) |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | [ClientObject](#clientobject-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CustomFromJson(JsonReader reader)** | bool |  |
-| **FromJson(JsonReader reader)** | void |  |
+| **CustomFromJson([JsonReader](#jsonreader-class) reader)** | bool |  |
+| **FromJson([JsonReader](#jsonreader-class) reader)** | void |  |
 | **IsObjectPropertyInstantiated(string propertyName)** | bool |  |
 | **IsPropertyAvailable(string propertyName)** | bool |  |
 | **RefreshLoad()** | void |  |
 | **Retrieve()** | void |  |
 | **Retrieve(string[] propertyNames)** | void |  |
-# ClientObjectCollection Class
+## ClientObjectCollection Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientObject](#clientobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
 | **DataInited** | bool |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | [ClientRuntimeContext](#clientruntimecontext-class) |  |
 | **Tag** | Object |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
@@ -587,14 +607,15 @@ Base class: [ClientObject](#clientobject-class)
 | **ParentCollection** | [ClientObjectCollection](#clientobjectcollection-class) |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | [ClientObject](#clientobject-class) |  |
-# ClientObjectCollection\<T\> Class
+## ClientObjectCollection\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientObjectCollection](#clientobjectcollection-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -604,7 +625,7 @@ Base class: [ClientObjectCollection](#clientobjectcollection-class)
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | [ClientRuntimeContext](#clientruntimecontext-class) |  |
 | **Tag** | Object |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
@@ -614,62 +635,65 @@ Base class: [ClientObjectCollection](#clientobjectcollection-class)
 | **ParentCollection** | [ClientObjectCollection](#clientobjectcollection-class) |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | [ClientObject](#clientobject-class) |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientObjectCollection\<T\>(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+| **ClientObjectCollection<T>([ClientRuntimeContext](#clientruntimecontext-class) context, [ObjectPath](#objectpath-class) objectPath)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetEnumerator()** | IEnumerator\<T\> |  |
-| **RetrieveItems()** | [ClientObjectPrototype](#clientobjectprototypet-class)\<T\> |  |
-# ClientObjectCollectionPrototype\<ItemType\> Class
+| **GetEnumerator()** | IEnumerator<T> |  |
+| **RetrieveItems()** | [ClientObjectPrototype](#clientobjectprototypet-class)<T> |  |
+## ClientObjectCollectionPrototype\<ItemType\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientObjectPrototype](#clientobjectprototype-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Query** | [ClientQueryInternal](#clientqueryinternal-class) |  |
 | **ChildItemPrototype** | bool |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **RetrieveItems()** | [ClientObjectPrototype](#clientobjectprototypet-class)\<ItemType\> |  |
-# ClientObjectData Class
+| **RetrieveItems()** | [ClientObjectPrototype](#clientobjectprototypet-class)<ItemType> |  |
+## ClientObjectData Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Version** | string |  |
-| **Properties** | Dictionary\<string, Object\> |  |
-| **ClientObjectProperties** | Dictionary\<string, Object\> |  |
-| **MethodReturnObjects** | Dictionary\<string, Object\> |  |
+| **Properties** | Dictionary<string, Object> |  |
+| **ClientObjectProperties** | Dictionary<string, Object> |  |
+| **MethodReturnObjects** | Dictionary<string, Object> |  |
 | **Query** | [ClientQueryInternal](#clientqueryinternal-class) |  |
 | **TypedObject** | [ClientObject](#clientobject-class) |  |
 | **AssociatedObject** | [ClientObject](#clientobject-class) |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **CollectionDataInited** | bool |  |
-| **CollectionData** | List\<Object\> |  |
-# ClientObjectList\<T\> Class
+| **CollectionData** | List<Object> |  |
+## ClientObjectList\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientObjectCollection](#clientobjectcollectiont-class)<T>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -679,7 +703,7 @@ Base class: [ClientObjectCollection](#clientobjectcollectiont-class)<T>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | [ClientRuntimeContext](#clientruntimecontext-class) |  |
 | **Tag** | Object |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
@@ -689,100 +713,106 @@ Base class: [ClientObjectCollection](#clientobjectcollectiont-class)<T>
 | **ParentCollection** | [ClientObjectCollection](#clientobjectcollection-class) |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | [ClientObject](#clientobject-class) |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientObjectList\<T\>(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+| **ClientObjectList<T>([ClientRuntimeContext](#clientruntimecontext-class) context, [ObjectPath](#objectpath-class) objectPath)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CustomFromJson(JsonReader reader)** | bool |  |
-| **FromJson(JsonReader reader)** | void |  |
-# ClientObjectPrototype Class
+| **CustomFromJson([JsonReader](#jsonreader-class) reader)** | bool |  |
+| **FromJson([JsonReader](#jsonreader-class) reader)** | void |  |
+## ClientObjectPrototype Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Query** | [ClientQueryInternal](#clientqueryinternal-class) |  |
 | **ChildItemPrototype** | bool |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Retrieve()** | void |  |
 | **Retrieve(string[] propertyNames)** | void |  |
-| **RetrieveCollectionObject(string propertyName)** | [ClientObjectCollectionPrototype](#clientobjectcollectionprototypeitemtype-class)\<ItemType\> |  |
-| **RetrieveObject(string propertyName)** | [ClientObjectPrototype](#clientobjectprototypet-class)\<PropertyType\> |  |
-# ClientObjectPrototype\<T\> Class
+| **RetrieveCollectionObject(string propertyName)** | [ClientObjectCollectionPrototype](#clientobjectcollectionprototypeitemtype-class)<ItemType> |  |
+| **RetrieveObject(string propertyName)** | [ClientObjectPrototype](#clientobjectprototypet-class)<PropertyType> |  |
+## ClientObjectPrototype\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientObjectPrototype](#clientobjectprototype-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Query** | [ClientQueryInternal](#clientqueryinternal-class) |  |
 | **ChildItemPrototype** | bool |  |
-# ClientObjectQueryableExtension Class
+## ClientObjectQueryableExtension Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Include(IQueryable\<TSource\> clientObjects, Expression\<Func\<TSource, Object\>\>[] retrievals)** | IQueryable\<TSource\> |  |
-| **IncludeWithDefaultProperties(IQueryable\<TSource\> clientObjects, Expression\<Func\<TSource, Object\>\>[] retrievals)** | IQueryable\<TSource\> |  |
-# ClientQueryable\<T\> Class
+| **Include(IQueryable<TSource> clientObjects, Expression<Func<TSource, Object>>[] retrievals)** | IQueryable<TSource> |  |
+| **IncludeWithDefaultProperties(IQueryable<TSource> clientObjects, Expression<Func<TSource, Object>>[] retrievals)** | IQueryable<TSource> |  |
+## ClientQueryable\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ElementType** | Type |  |
 | **Expression** | Expression |  |
 | **Provider** | IQueryProvider |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientQueryable\<T\>(ClientQueryProvider provider, Expression exp)** |  |
-## Methods
+| **ClientQueryable<T>([ClientQueryProvider](#clientqueryprovider-class) provider, Expression exp)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetEnumerator()** | IEnumerator\<T\> |  |
-# ClientQueryableResult\<T\> Class
+| **GetEnumerator()** | IEnumerator<T> |  |
+## ClientQueryableResult\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetEnumerator()** | IEnumerator\<T\> |  |
-# ClientQueryInternal Class
+| **GetEnumerator()** | IEnumerator<T> |  |
+## ClientQueryInternal Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -796,28 +826,29 @@ Base class: [ClientAction](#clientaction-class)
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ClientQueryInternal(ClientObject obj, string name, bool subQuery, ClientQueryInternal parentQuery)** |  |
-## Methods
+| **ClientQueryInternal([ClientObject](#clientobject-class) obj, string name, bool subQuery, [ClientQueryInternal](#clientqueryinternal-class) parentQuery)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Equals(Object obj)** | bool |  |
-| **Equals(ClientQueryInternal query)** | bool |  |
+| **Equals([ClientQueryInternal](#clientqueryinternal-class) query)** | bool |  |
 | **GetHashCode()** | int |  |
 | **Select(string propertyName)** | [ClientQueryInternal](#clientqueryinternal-class) |  |
 | **SelectAllProperties()** | [ClientQueryInternal](#clientqueryinternal-class) |  |
-| **SelectSubQuery(ClientQueryInternal subQuery)** | [ClientQueryInternal](#clientqueryinternal-class) |  |
+| **SelectSubQuery([ClientQueryInternal](#clientqueryinternal-class) subQuery)** | [ClientQueryInternal](#clientqueryinternal-class) |  |
 | **SelectWithAll(string propertyName)** | [ClientQueryInternal](#clientqueryinternal-class) |  |
-# ClientQueryProperty Class
+## ClientQueryProperty Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -826,17 +857,19 @@ Namespace: Microsoft.SharePoint.Client
 | **SelectAll** | bool |  |
 | **SelectAllSet** | bool |  |
 | **Query** | [ClientQueryInternal](#clientqueryinternal-class) |  |
-# ClientQueryProvider Class
+## ClientQueryProvider Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-# ClientRequest Class
+
+## ClientRequest Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -845,43 +878,45 @@ Namespace: Microsoft.SharePoint.Client
 | **RequestExecutor** | [WebRequestExecutor](#webrequestexecutor-class) |  |
 | **SoapPageUrl** | string |  |
 | **RequestStatus** | [ClientRequestStatus](#clientrequeststatus-enum) |  |
-| **Actions** | List\<[ClientAction](#clientaction-class)\> |  |
+| **Actions** | List<[ClientAction](#clientaction-class)> |  |
 | **QueryBuilder** | [ChunkStringBuilder](#chunkstringbuilder-class) |  |
 | **LastAction** | [ClientAction](#clientaction-class) |  |
-| **ExecutionScopes** | Stack\<[ExecutionScope](#executionscope-class)\> |  |
+| **ExecutionScopes** | Stack<[ExecutionScope](#executionscope-class)> |  |
 | **SerializationContext** | [SerializationContext](#serializationcontext-class) |  |
-| **QueryIdToObjectMap** | Dictionary\<string, Object\> |  |
-# ClientRequestException Class
+| **QueryIdToObjectMap** | Dictionary<string, Object> |  |
+## ClientRequestException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Exception
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Constructors
+| **StackTrace** | string |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ClientRequestException(string message)** |  |
 | **ClientRequestException(string message, Exception innerException)** |  |
-# ClientRequestStatus Enum
+## ClientRequestStatus Enum
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -889,32 +924,35 @@ Namespace: Microsoft.SharePoint.Client
 | **InProgress** |  |
 | **CompletedSuccess** |  |
 | **CompletedException** |  |
-# ClientRequestWrapper Class
+## ClientRequestWrapper Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | [ClientRequest](#clientrequest-class) |  |
-# ClientResult\<T\> Class
+## ClientResult\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | T |  |
-# ClientRuntimeContext Class
+## ClientRuntimeContext Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -932,92 +970,97 @@ Namespace: Microsoft.SharePoint.Client
 | **ProcessingResponse** | bool |  |
 | **Tag** | Object |  |
 | **RequestTimeout** | int |  |
-| **StaticObjects** | Dictionary\<string, Object\> |  |
-| **ObjectPaths** | Dictionary\<long, [ObjectPath](#objectpath-class)\> |  |
+| **StaticObjects** | Dictionary<string, Object> |  |
+| **ObjectPaths** | Dictionary<long, [ObjectPath](#objectpath-class)> |  |
 | **QueryProvider** | [ClientQueryProvider](#clientqueryprovider-class) |  |
 | **ServerSchemaVersion** | Version |  |
 | **ServerLibraryVersion** | Version |  |
 | **RequestSchemaVersion** | Version |  |
 | **TraceCorrelationId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddClientTypeAssembly(Assembly assembly)** | void |  |
-| **AddQuery(ClientAction query)** | void |  |
+| **AddQuery([ClientAction](#clientaction-class) query)** | void |  |
 | **AddQueryIdAndResultObject(long id, Object obj)** | void |  |
-| **CastTo(ClientObject obj)** | T |  |
+| **CastTo([ClientObject](#clientobject-class) obj)** | T |  |
 | **Dispose()** | void |  |
 | **ExecuteQuery()** | void |  |
 | **ExecuteQueryAsync()** | Task |  |
-| **Load(T clientObject, Expression\<Func\<T, Object\>\>[] retrievals)** | void |  |
-| **LoadQuery(ClientObjectCollection\<T\> clientObjects)** | IEnumerable\<T\> |  |
-| **LoadQuery(IQueryable\<T\> clientObjects)** | IEnumerable\<T\> |  |
+| **Load(T clientObject, Expression<Func<T, Object>>[] retrievals)** | void |  |
+| **LoadQuery([ClientObjectCollection](#clientobjectcollectiont-class)<T> clientObjects)** | IEnumerable<T> |  |
+| **LoadQuery(IQueryable<T> clientObjects)** | IEnumerable<T> |  |
 | **ParseObjectFromJsonString(string json)** | Object |  |
-| **RetryQuery(ClientRequest request)** | void |  |
-| **RetryQueryAsync(ClientRequest request)** | Task |  |
-# ClientSchemaVersions Class
+| **RetryQuery([ClientRequest](#clientrequest-class) request)** | void |  |
+| **RetryQueryAsync([ClientRequest](#clientrequest-class) request)** | Task |  |
+## ClientSchemaVersions Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Version14** | Version |  |
 | **Version15** | Version |  |
 | **CurrentVersion** | Version |  |
-# ClientTypeAssemblyAttribute Class
+## ClientTypeAssemblyAttribute Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Attribute
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ScriptTypeFactory** | Type |  |
 | **TypeId** | Object |  |
-# ClientUtility Class
+## ClientUtility Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateArgumentException(string argumentName)** | Exception |  |
 | **CreateArgumentNullException(string argumentName)** | Exception |  |
-# ClientValueObject Class
+## ClientValueObject Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CustomFromJson(JsonReader reader)** | bool |  |
-| **CustomWriteToXml(XmlWriter writer, SerializationContext serializationContext)** | bool |  |
-| **FromJson(JsonReader reader)** | void |  |
-| **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ClientValueObjectCollection\<T\> Class
+| **CustomFromJson([JsonReader](#jsonreader-class) reader)** | bool |  |
+| **CustomWriteToXml(XmlWriter writer, [SerializationContext](#serializationcontext-class) serializationContext)** | bool |  |
+| **FromJson([JsonReader](#jsonreader-class) reader)** | void |  |
+| **WriteToXml(XmlWriter writer, [SerializationContext](#serializationcontext-class) serializationContext)** | void |  |
+## ClientValueObjectCollection\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientValueObject](#clientvalueobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1025,46 +1068,48 @@ Base class: [ClientValueObject](#clientvalueobject-class)
 | **Count** | int |  |
 | **Item** | T |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Add(T item)** | void |  |
-| **GetEnumerator()** | IEnumerator\<T\> |  |
-| **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# CollectionNotInitializedException Class
+| **GetEnumerator()** | IEnumerator<T> |  |
+| **WriteToXml(XmlWriter writer, [SerializationContext](#serializationcontext-class) serializationContext)** | void |  |
+## CollectionNotInitializedException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: InvalidOperationException
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Constructors
+| **StackTrace** | string |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CollectionNotInitializedException(string message)** |  |
 | **CollectionNotInitializedException(string message, Exception innerException)** |  |
-# ConditionalExecutionScope Class
+## ConditionalExecutionScope Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ExecutionScope](#executionscope-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1073,29 +1118,31 @@ Base class: [ExecutionScope](#executionscope-class)
 | **Id** | long |  |
 | **Name** | string |  |
 | **Disposed** | bool |  |
-# ConditionalExpressionToXmlConverter Class
+## ConditionalExpressionToXmlConverter Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ConditionalExpressionToXmlConverter(Expression condition, XmlWriter writer, Dictionary\<string, Type\> allowedParameters, SerializationContext serializationContext)** |  |
-## Methods
+| **ConditionalExpressionToXmlConverter(Expression condition, XmlWriter writer, Dictionary<string, Type> allowedParameters, [SerializationContext](#serializationcontext-class) serializationContext)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Convert()** | void |  |
-# ConditionalScope Class
+## ConditionalScope Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ConditionalScopeBase](#conditionalscopebase-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1104,18 +1151,19 @@ Base class: [ConditionalScopeBase](#conditionalscopebase-class)
 | **TrueScope** | [ExecutionScope](#executionscope-class) |  |
 | **FalseScope** | [ExecutionScope](#executionscope-class) |  |
 | **TestResult** | bool? |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ConditionalScope(ClientRuntimeContext context, Expression\<Func\<bool\>\> condition)** |  |
-| **ConditionalScope(ClientRuntimeContext context, Expression\<Func\<bool\>\> condition, bool allowAllActions)** |  |
-# ConditionalScopeBase Class
+| **ConditionalScope([ClientRuntimeContext](#clientruntimecontext-class) context, Expression<Func<bool>> condition)** |  |
+| **ConditionalScope([ClientRuntimeContext](#clientruntimecontext-class) context, Expression<Func<bool>> condition, bool allowAllActions)** |  |
+## ConditionalScopeBase Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1124,71 +1172,76 @@ Namespace: Microsoft.SharePoint.Client
 | **TrueScope** | [ExecutionScope](#executionscope-class) |  |
 | **FalseScope** | [ExecutionScope](#executionscope-class) |  |
 | **TestResult** | bool? |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CustomFromJson(JsonReader reader)** | bool |  |
-| **FromJson(JsonReader reader)** | void |  |
+| **CustomFromJson([JsonReader](#jsonreader-class) reader)** | bool |  |
+| **FromJson([JsonReader](#jsonreader-class) reader)** | void |  |
 | **StartIfFalse()** | IDisposable |  |
 | **StartIfTrue()** | IDisposable |  |
 | **StartScope()** | IDisposable |  |
-# DataConvert Class
+## DataConvert Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **StrongTypedArrayElementTypeNames** | Dictionary\<string, Type\> |  |
-## Methods
+| **StrongTypedArrayElementTypeNames** | Dictionary<string, Type> |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **WriteDictionaryToXml(XmlWriter writer, Dictionary\<string, Object\> dict, string topLevelElementTagName, string[] keys, SerializationContext serializationContext)** | void |  |
-| **WriteValueToXmlElement(XmlWriter writer, Object objValue, SerializationContext serializationContext)** | void |  |
-# DataRetrieval Class
+| **WriteDictionaryToXml(XmlWriter writer, Dictionary<string, Object> dict, string topLevelElementTagName, string[] keys, [SerializationContext](#serializationcontext-class) serializationContext)** | void |  |
+| **WriteValueToXmlElement(XmlWriter writer, Object objValue, [SerializationContext](#serializationcontext-class) serializationContext)** | void |  |
+## DataRetrieval Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-# DefaultWebRequestExecutorFactory Class
+
+## DefaultWebRequestExecutorFactory Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [WebRequestExecutorFactory](#webrequestexecutorfactory-class)
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateWebRequestExecutor(ClientRuntimeContext context, string requestUrl)** | [WebRequestExecutor](#webrequestexecutor-class) |  |
-# EnumerableClientObjectCollection\<T\> Class
+| **CreateWebRequestExecutor([ClientRuntimeContext](#clientruntimecontext-class) context, string requestUrl)** | [WebRequestExecutor](#webrequestexecutor-class) |  |
+## EnumerableClientObjectCollection\<T\> Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **EnumerableClientObjectCollection\<T\>(ClientObjectCollection\<T\> collection)** |  |
-## Methods
+| **EnumerableClientObjectCollection<T>([ClientObjectCollection](#clientobjectcollectiont-class)<T> collection)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetEnumerator()** | IEnumerator\<T\> |  |
-# ExceptionHandlingExecutionScope Class
+| **GetEnumerator()** | IEnumerator<T> |  |
+## ExceptionHandlingExecutionScope Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ExecutionScope](#executionscope-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1197,12 +1250,13 @@ Base class: [ExecutionScope](#executionscope-class)
 | **Id** | long |  |
 | **Name** | string |  |
 | **Disposed** | bool |  |
-# ExceptionHandlingScope Class
+## ExceptionHandlingScope Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1215,12 +1269,12 @@ Namespace: Microsoft.SharePoint.Client
 | **ServerErrorValue** | string |  |
 | **ServerErrorTypeName** | string |  |
 | **ServerErrorDetails** | Object |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ExceptionHandlingScope(ClientRuntimeContext context)** |  |
-## Methods
+| **ExceptionHandlingScope([ClientRuntimeContext](#clientruntimecontext-class) context)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1228,24 +1282,26 @@ Namespace: Microsoft.SharePoint.Client
 | **StartFinally()** | IDisposable |  |
 | **StartScope()** | IDisposable |  |
 | **StartTry()** | IDisposable |  |
-# ExecuteQueryMimeInfo Class
+## ExecuteQueryMimeInfo Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Boundary** | string |  |
 | **MainPartCid** | string |  |
 | **ContentType** | string |  |
-# ExecutionScope Class
+## ExecutionScope Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1254,76 +1310,81 @@ Namespace: Microsoft.SharePoint.Client
 | **Id** | long |  |
 | **Name** | string |  |
 | **Disposed** | bool |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Dispose()** | void |  |
-# ExecutionScopeDisposingCallback Class
+## ExecutionScopeDisposingCallback Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: MulticastDelegate
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
+| **HasSingleTarget** | bool |  |
 | **Target** | Object |  |
 | **Method** | MethodInfo |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ExecutionScopeDisposingCallback(Object object, IntPtr method)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **BeginInvoke(AsyncCallback callback, Object object)** | IAsyncResult |  |
 | **EndInvoke(IAsyncResult result)** | void |  |
 | **Invoke()** | void |  |
-# ExpressionEvaluator Class
+## ExpressionEvaluator Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **PartialEvaluate(Expression exp, Func\<Expression, bool\> fnCanBeEvaluated)** | Expression |  |
-# ExpressionUtility Class
+| **PartialEvaluate(Expression exp, Func<Expression, bool> fnCanBeEvaluated)** | Expression |  |
+## ExpressionUtility Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **IsGetFieldValueMethod(MethodInfo method)** | bool |  |
 | **StripConverts(Expression exp)** | Expression |  |
 | **StripQuotes(Expression exp)** | Expression |  |
-# ExpressionVisitor Class
+## ExpressionVisitor Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Visit(Expression exp)** | Expression |  |
 | **VisitBinary(BinaryExpression exp)** | Expression |  |
 | **VisitBinding(MemberBinding binding)** | MemberBinding |  |
-| **VisitBindingList(ReadOnlyCollection\<MemberBinding\> original)** | IEnumerable\<MemberBinding\> |  |
+| **VisitBindingList(ReadOnlyCollection<MemberBinding> original)** | IEnumerable<MemberBinding> |  |
 | **VisitConditional(ConditionalExpression exp)** | Expression |  |
 | **VisitConstant(ConstantExpression exp)** | Expression |  |
 | **VisitElementInitializer(ElementInit initializer)** | ElementInit |  |
-| **VisitElementInitializerList(ReadOnlyCollection\<ElementInit\> original)** | IEnumerable\<ElementInit\> |  |
-| **VisitExpressionList(ReadOnlyCollection\<Expression\> original)** | ReadOnlyCollection\<Expression\> |  |
+| **VisitElementInitializerList(ReadOnlyCollection<ElementInit> original)** | IEnumerable<ElementInit> |  |
+| **VisitExpressionList(ReadOnlyCollection<Expression> original)** | ReadOnlyCollection<Expression> |  |
 | **VisitInvocation(InvocationExpression iv)** | Expression |  |
 | **VisitLambda(LambdaExpression exp)** | Expression |  |
 | **VisitListInit(ListInitExpression init)** | Expression |  |
@@ -1338,69 +1399,73 @@ Namespace: Microsoft.SharePoint.Client
 | **VisitParameter(ParameterExpression p)** | Expression |  |
 | **VisitTypeIs(TypeBinaryExpression b)** | Expression |  |
 | **VisitUnary(UnaryExpression u)** | Expression |  |
-# IFromJson Class
+## IFromJson Interface
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CustomFromJson(JsonReader reader)** | bool |  |
-| **FromJson(JsonReader reader)** | void |  |
-# InvalidQueryExpressionException Class
+| **CustomFromJson([JsonReader](#jsonreader-class) reader)** | bool |  |
+| **FromJson([JsonReader](#jsonreader-class) reader)** | void |  |
+## InvalidQueryExpressionException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientRequestException](#clientrequestexception-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Constructors
+| **StackTrace** | string |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **InvalidQueryExpressionException(string message)** |  |
 | **InvalidQueryExpressionException(string message, Exception innerException)** |  |
-# IScriptTypeFactory Class
+## IScriptTypeFactory Interface
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateObjectFromScriptType(string scriptTypeName, ClientRuntimeContext context)** | [IFromJson](#ifromjson-class) |  |
-# JsonReader Class
+| **CreateObjectFromScriptType(string scriptTypeName, [ClientRuntimeContext](#clientruntimecontext-class) context)** | [IFromJson](#ifromjson-interface) |  |
+## JsonReader Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Context** | [ClientRuntimeContext](#clientruntimecontext-class) |  |
 | **ReadDictionaryMethod** | MethodInfo |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **JsonReader(TextReader reader, ClientRuntimeContext runtimeContext)** |  |
-## Methods
+| **JsonReader(TextReader reader, [ClientRuntimeContext](#clientruntimecontext-class) runtimeContext)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1420,8 +1485,8 @@ Namespace: Microsoft.SharePoint.Client
 | **ReadDateTimeArray()** | DateTime[] |  |
 | **ReadDecimal()** | decimal |  |
 | **ReadDecimalArray()** | decimal[] |  |
-| **ReadDictionary()** | Dictionary\<string, T\> |  |
-| **ReadDictionary()** | Dictionary\<string, Object\> |  |
+| **ReadDictionary()** | Dictionary<string, T> |  |
+| **ReadDictionary()** | Dictionary<string, Object> |  |
 | **ReadDouble()** | double |  |
 | **ReadDoubleArray()** | double[] |  |
 | **ReadEnum()** | T |  |
@@ -1434,8 +1499,8 @@ Namespace: Microsoft.SharePoint.Client
 | **ReadInt32Array()** | int[] |  |
 | **ReadInt64()** | long |  |
 | **ReadInt64Array()** | long[] |  |
-| **ReadKeyValue()** | KeyValuePair\<string, Object\> |  |
-| **ReadList()** | List\<T\> |  |
+| **ReadKeyValue()** | KeyValuePair<string, Object> |  |
+| **ReadList()** | List<T> |  |
 | **ReadName()** | string |  |
 | **ReadObject()** | Object |  |
 | **ReadObjectArray()** | Object[] |  |
@@ -1455,24 +1520,26 @@ Namespace: Microsoft.SharePoint.Client
 | **ReadUInt32Array()** | uint[] |  |
 | **ReadUInt64()** | ulong |  |
 | **ReadUInt64Array()** | ulong[] |  |
-# JsonReaderOptions Enum
+## JsonReaderOptions Enum
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **None** |  |
 | **DoNotUseEscapedToken** |  |
 | **IgnoreStringValue** |  |
-# JsonTokenType Enum
+## JsonTokenType Enum
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -1491,62 +1558,66 @@ Namespace: Microsoft.SharePoint.Client
 | **Name** |  |
 | **ByteArray** |  |
 | **StreamLink** |  |
-# Nominator Class
+## Nominator Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ExpressionVisitor](#expressionvisitor-class)
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Visit(Expression expr)** | Expression |  |
-# NotSupportedExpressionChecker Class
+## NotSupportedExpressionChecker Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ExpressionVisitor](#expressionvisitor-class)
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **NotSupportedExpressionChecker(Dictionary\<string, Type\> allowedParameters)** |  |
-## Methods
+| **NotSupportedExpressionChecker(Dictionary<string, Type> allowedParameters)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **VisitMemberAccess(MemberExpression m)** | Expression |  |
 | **VisitMethodCall(MethodCallExpression m)** | Expression |  |
 | **VisitParameter(ParameterExpression p)** | Expression |  |
-# ObjectIdentityQuery Class
+## ObjectIdentityQuery Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ClientAction](#clientaction-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | long |  |
 | **Path** | [ObjectPath](#objectpath-class) |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectIdentityQuery(ObjectPath objectPath)** |  |
-# ObjectPath Class
+| **ObjectIdentityQuery([ObjectPath](#objectpath-class) objectPath)** |  |
+## ObjectPath Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1556,19 +1627,20 @@ Namespace: Microsoft.SharePoint.Client
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
 | **ObjectName** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **SetPendingReplace()** | void |  |
-# ObjectPathConstructor Class
+## ObjectPathConstructor Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ObjectPath](#objectpath-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1578,19 +1650,20 @@ Base class: [ObjectPath](#objectpath-class)
 | **Id** | long |  |
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectPathConstructor(ClientRuntimeContext context, string typeId, Object[] parameters)** |  |
-# ObjectPathIdentity Class
+| **ObjectPathConstructor([ClientRuntimeContext](#clientruntimecontext-class) context, string typeId, Object[] parameters)** |  |
+## ObjectPathIdentity Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ObjectPath](#objectpath-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1601,19 +1674,20 @@ Base class: [ObjectPath](#objectpath-class)
 | **Id** | long |  |
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectPathIdentity(ClientRuntimeContext context, string identity)** |  |
-# ObjectPathMethod Class
+| **ObjectPathIdentity([ClientRuntimeContext](#clientruntimecontext-class) context, string identity)** |  |
+## ObjectPathMethod Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ObjectPath](#objectpath-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1623,19 +1697,20 @@ Base class: [ObjectPath](#objectpath-class)
 | **Id** | long |  |
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectPathMethod(ClientRuntimeContext context, ObjectPath parent, string methodName, Object[] parameters)** |  |
-# ObjectPathProperty Class
+| **ObjectPathMethod([ClientRuntimeContext](#clientruntimecontext-class) context, [ObjectPath](#objectpath-class) parent, string methodName, Object[] parameters)** |  |
+## ObjectPathProperty Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ObjectPath](#objectpath-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1645,19 +1720,20 @@ Base class: [ObjectPath](#objectpath-class)
 | **Id** | long |  |
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectPathProperty(ClientRuntimeContext context, ObjectPath parent, string propertyName)** |  |
-# ObjectPathStaticMethod Class
+| **ObjectPathProperty([ClientRuntimeContext](#clientruntimecontext-class) context, [ObjectPath](#objectpath-class) parent, string propertyName)** |  |
+## ObjectPathStaticMethod Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ObjectPath](#objectpath-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1667,19 +1743,20 @@ Base class: [ObjectPath](#objectpath-class)
 | **Id** | long |  |
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectPathStaticMethod(ClientRuntimeContext context, string typeId, string methodName, Object[] parameters)** |  |
-# ObjectPathStaticProperty Class
+| **ObjectPathStaticMethod([ClientRuntimeContext](#clientruntimecontext-class) context, string typeId, string methodName, Object[] parameters)** |  |
+## ObjectPathStaticProperty Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ObjectPath](#objectpath-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1689,17 +1766,18 @@ Base class: [ObjectPath](#objectpath-class)
 | **Id** | long |  |
 | **ServerObjectIsNull** | bool? |  |
 | **IsValid** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ObjectPathStaticProperty(ClientRuntimeContext context, string typeId, string propertyName)** |  |
-# OfficeVersion Class
+| **ObjectPathStaticProperty([ClientRuntimeContext](#clientruntimecontext-class) context, string typeId, string propertyName)** |  |
+## OfficeVersion Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1715,65 +1793,68 @@ Namespace: Microsoft.SharePoint.Client
 | **PreviousVersionDotZero** | string |  |
 | **AssemblyVersion** | string |  |
 | **WssMajorVersion** | string |  |
-# PropertyOrFieldNotInitializedException Class
+## PropertyOrFieldNotInitializedException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: InvalidOperationException
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Constructors
+| **StackTrace** | string |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **PropertyOrFieldNotInitializedException(string message)** |  |
 | **PropertyOrFieldNotInitializedException(string message, Exception innerException)** |  |
-# PseudoRemoteAttribute Class
+## PseudoRemoteAttribute Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Attribute
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **TypeId** | Object |  |
-# QueryMethodAggregator Class
+## QueryMethodAggregator Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsEmpty** | bool |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **QueryMethodAggregator(Expression exp)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Check()** | void |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1784,66 +1865,71 @@ Namespace: Microsoft.SharePoint.Client
 | **Member** | int |  |
 | **OrderBy** | int |  |
 | **OrderByDescending** | int |  |
-# QueryProcessInfo Class
+## QueryProcessInfo Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **FinalProcess()** | void |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
-| **BySelect** | Dictionary\<long, [ClientQueryInternal](#clientqueryinternal-class)\> |  |
-| **ByInclude** | Dictionary\<long, [ClientQueryInternal](#clientqueryinternal-class)\> |  |
-| **Expression** | Dictionary\<[ClientQueryInternal](#clientqueryinternal-class), [ChunkStringBuilder](#chunkstringbuilder-class)\> |  |
-# ReadObjectHandler Class
+| **BySelect** | Dictionary<long, [ClientQueryInternal](#clientqueryinternal-class)> |  |
+| **ByInclude** | Dictionary<long, [ClientQueryInternal](#clientqueryinternal-class)> |  |
+| **Expression** | Dictionary<[ClientQueryInternal](#clientqueryinternal-class), [ChunkStringBuilder](#chunkstringbuilder-class)> |  |
+## ReadObjectHandler Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: MulticastDelegate
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
+| **HasSingleTarget** | bool |  |
 | **Target** | Object |  |
 | **Method** | MethodInfo |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ReadObjectHandler(Object object, IntPtr method)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **BeginInvoke(JsonReader reader, AsyncCallback callback, Object object)** | IAsyncResult |  |
+| **BeginInvoke([JsonReader](#jsonreader-class) reader, AsyncCallback callback, Object object)** | IAsyncResult |  |
 | **EndInvoke(IAsyncResult result)** | Object |  |
-| **Invoke(JsonReader reader)** | Object |  |
-# ReadObjectHandlers Class
+| **Invoke([JsonReader](#jsonreader-class) reader)** | Object |  |
+## ReadObjectHandlers Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetReadObjectHandler(Type type)** | [ReadObjectHandler](#readobjecthandler-class) |  |
-# ReadonlyChunkStream Class
+## ReadonlyChunkStream Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Stream
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1855,12 +1941,12 @@ Base class: Stream
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **ReadonlyChunkStream(ChunkStreamBuilder sb, bool owner)** |  |
-## Methods
+| **ReadonlyChunkStream([ChunkStreamBuilder](#chunkstreambuilder-class) sb, bool owner)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1871,20 +1957,21 @@ Base class: Stream
 | **SetLength(long value)** | void |  |
 | **Write(byte[] buffer, int offset, int count)** | void |  |
 | **WriteByte(byte value)** | void |  |
-# ReadonlyWrapStream Class
+## ReadonlyWrapStream Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Stream
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **UnderlyingStream** | Stream |  |
 | **OwnUnderlyingStream** | bool |  |
-| **TotalReadCountAction** | Action\<long\> |  |
+| **TotalReadCountAction** | Action<long> |  |
 | **CanRead** | bool |  |
 | **CanSeek** | bool |  |
 | **CanWrite** | bool |  |
@@ -1893,7 +1980,7 @@ Base class: Stream
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1903,48 +1990,52 @@ Base class: Stream
 | **Seek(long offset, SeekOrigin origin)** | long |  |
 | **SetLength(long value)** | void |  |
 | **Write(byte[] buffer, int offset, int count)** | void |  |
-# RemoteAttribute Class
+## RemoteAttribute Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Attribute
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **TypeId** | Object |  |
-# ReplaceQueryableCollectionWithEnumerableCollectionExpressionVisitor Class
+## ReplaceQueryableCollectionWithEnumerableCollectionExpressionVisitor Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ExpressionVisitor](#expressionvisitor-class)
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **VisitConstant(ConstantExpression exp)** | Expression |  |
-# Resources Class
+## Resources Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetString(string resourceId)** | string |  |
 | **GetString(string resourceId, Object[] args)** | string |  |
-# ResourceStrings Class
+## ResourceStrings Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2024,41 +2115,44 @@ Namespace: Microsoft.SharePoint.Client
 | **UnknownError** | string |  |
 | **UnknownResponseData** | string |  |
 | **WriteBufferOverflow** | string |  |
-# Scope Class
+## Scope Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **ObjectCount** | int |  |
 | **Type** | [ScopeType](#scopetype-enum) |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **Scope(ScopeType type)** |  |
-# ScopeType Enum
+| **Scope([ScopeType](#scopetype-enum) type)** |  |
+## ScopeType Enum
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **Array** |  |
 | **Object** |  |
-# ScriptTypeAttribute Class
+## ScriptTypeAttribute Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Attribute
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2067,70 +2161,74 @@ Base class: Attribute
 | **ValueObject** | bool |  |
 | **ServerTypeId** | string |  |
 | **TypeId** | Object |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ScriptTypeAttribute(string scriptType)** |  |
-# ScriptTypeInfo Class
+## ScriptTypeInfo Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ScriptTypeInfo(Type type, bool valueObject)** |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Type** | Type |  |
 | **ValueObject** | bool |  |
-# ScriptTypeMap Class
+## ScriptTypeMap Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsInited** | bool |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateObjectFromFallbackScriptType(Type fallbackType, ClientRuntimeContext context)** | [IFromJson](#ifromjson-class) |  |
-| **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | [IFromJson](#ifromjson-class) |  |
+| **CreateObjectFromFallbackScriptType(Type fallbackType, [ClientRuntimeContext](#clientruntimecontext-class) context)** | [IFromJson](#ifromjson-interface) |  |
+| **CreateObjectFromScriptType(string scriptType, [ClientRuntimeContext](#clientruntimecontext-class) context)** | [IFromJson](#ifromjson-interface) |  |
 | **GetTypeFromScriptType(string scriptType)** | Type |  |
-# SerializationContext Class
+## SerializationContext Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Context** | [ClientRuntimeContext](#clientruntimecontext-class) |  |
-| **Streams** | List\<[StreamInfo](#streaminfo-class)\> |  |
-| **Paths** | Dictionary\<long, [ObjectPath](#objectpath-class)\> |  |
-## Methods
+| **Streams** | List<[StreamInfo](#streaminfo-class)> |  |
+| **Paths** | Dictionary<long, [ObjectPath](#objectpath-class)> |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **AddClientObject(ClientObject obj)** | void |  |
-| **AddObjectPath(ObjectPath path)** | void |  |
-# ServerException Class
+| **AddClientObject([ClientObject](#clientobject-class) obj)** | void |  |
+| **AddObjectPath([ObjectPath](#objectpath-class) path)** | void |  |
+## ServerException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Exception
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2141,51 +2239,53 @@ Base class: Exception
 | **ServerErrorDetails** | Object |  |
 | **ServerErrorTraceCorrelationId** | string |  |
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Methods
+| **StackTrace** | string |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **ToString()** | string |  |
-# ServerObjectNullReferenceException Class
+## ServerObjectNullReferenceException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: InvalidOperationException
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Constructors
+| **StackTrace** | string |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ServerObjectNullReferenceException(string message)** |  |
 | **ServerObjectNullReferenceException(string message, Exception innerException)** |  |
-# ServerUnauthorizedAccessException Class
+## ServerUnauthorizedAccessException Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ServerException](#serverexception-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2196,31 +2296,33 @@ Base class: [ServerException](#serverexception-class)
 | **ServerErrorDetails** | Object |  |
 | **ServerErrorTraceCorrelationId** | string |  |
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-# SimpleDataTable Class
+| **StackTrace** | string |  |
+## SimpleDataTable Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **Rows** | Collection\<Dictionary\<string, Object\>\> |  |
-# SPResourceManager Class
+| **Rows** | Collection<Dictionary<string, Object>> |  |
+## SPResourceManager Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: ResourceManager
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2228,25 +2330,26 @@ Base class: ResourceManager
 | **IgnoreCase** | bool |  |
 | **ResourceSetType** | Type |  |
 | **FallbackLocation** | UltimateResourceFallbackLocation |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **SPResourceManager(string baseName, Assembly assembly)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetObject(string name, CultureInfo culture)** | Object |  |
 | **GetString(string name, CultureInfo culture)** | string |  |
-# SPWebRequestExecutor Class
+## SPWebRequestExecutor Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [WebRequestExecutor](#webrequestexecutor-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2258,12 +2361,12 @@ Base class: [WebRequestExecutor](#webrequestexecutor-class)
 | **StatusCode** | HttpStatusCode |  |
 | **ResponseContentType** | string |  |
 | **ResponseHeaders** | WebHeaderCollection |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **SPWebRequestExecutor(ClientRuntimeContext context, string requestUrl)** |  |
-## Methods
+| **SPWebRequestExecutor([ClientRuntimeContext](#clientruntimecontext-class) context, string requestUrl)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2272,55 +2375,58 @@ Base class: [WebRequestExecutor](#webrequestexecutor-class)
 | **ExecuteAsync()** | Task |  |
 | **GetRequestStream()** | Stream |  |
 | **GetResponseStream()** | Stream |  |
-# StreamInfo Class
+## StreamInfo Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Id** | string |  |
 | **Stream** | Stream |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **StreamInfo(string streamId, Stream stream)** |  |
-# SubtreeEvaluator Class
+## SubtreeEvaluator Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: [ExpressionVisitor](#expressionvisitor-class)
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Evaluate(Expression exp)** | Expression |  |
 | **Visit(Expression expr)** | Expression |  |
-# TextPeekReader Class
+## TextPeekReader Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: TextReader
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **BufferSize** | int |  |
 | **Offset** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TextPeekReader(TextReader reader)** |  |
 | **TextPeekReader(TextReader reader, int bufferSize)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2333,12 +2439,13 @@ Base class: TextReader
 | **Read(char[] buffer, int offset, int count)** | int |  |
 | **Skip()** | int |  |
 | **Skip(int count)** | int |  |
-# Token Class
+## Token Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2352,19 +2459,20 @@ Namespace: Microsoft.SharePoint.Client
 | **DateTimeValue** | DateTime |  |
 | **GuidValue** | Guid |  |
 | **ByteArrayValue** | byte[] |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **Token(JsonTokenType tokenType, int position)** |  |
-# UTF8ReadonlyStream Class
+| **Token([JsonTokenType](#jsontokentype-enum) tokenType, int position)** |  |
+## UTF8ReadonlyStream Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: Stream
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2376,12 +2484,12 @@ Base class: Stream
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **UTF8ReadonlyStream(ChunkStringBuilder sb)** |  |
-## Methods
+| **UTF8ReadonlyStream([ChunkStringBuilder](#chunkstringbuilder-class) sb)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2392,29 +2500,31 @@ Base class: Stream
 | **SetLength(long value)** | void |  |
 | **Write(byte[] buffer, int offset, int count)** | void |  |
 | **WriteByte(byte value)** | void |  |
-# WebRequestEventArgs Class
+## WebRequestEventArgs Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: EventArgs
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **WebRequestExecutor** | [WebRequestExecutor](#webrequestexecutor-class) |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **WebRequestEventArgs(WebRequestExecutor webRequestExecutor)** |  |
-# WebRequestExecutor Class
+| **WebRequestEventArgs([WebRequestExecutor](#webrequestexecutor-class) webRequestExecutor)** |  |
+## WebRequestExecutor Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2426,7 +2536,7 @@ Namespace: Microsoft.SharePoint.Client
 | **StatusCode** | HttpStatusCode |  |
 | **ResponseContentType** | string |  |
 | **ResponseHeaders** | WebHeaderCollection |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2435,49 +2545,53 @@ Namespace: Microsoft.SharePoint.Client
 | **ExecuteAsync()** | Task |  |
 | **GetRequestStream()** | Stream |  |
 | **GetResponseStream()** | Stream |  |
-# WebRequestExecutorFactory Class
+## WebRequestExecutorFactory Class
 
 Namespace: Microsoft.SharePoint.Client
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **CreateWebRequestExecutor(ClientRuntimeContext context, string requestUrl)** | [WebRequestExecutor](#webrequestexecutor-class) |  |
-# WriteValueHandler Class
+| **CreateWebRequestExecutor([ClientRuntimeContext](#clientruntimecontext-class) context, string requestUrl)** | [WebRequestExecutor](#webrequestexecutor-class) |  |
+## WriteValueHandler Class
 
 Namespace: Microsoft.SharePoint.Client
 
 Base class: MulticastDelegate
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
+| **HasSingleTarget** | bool |  |
 | **Target** | Object |  |
 | **Method** | MethodInfo |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **WriteValueHandler(Object object, IntPtr method)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **BeginInvoke(XmlWriter writer, Object objValue, AsyncCallback callback, Object object)** | IAsyncResult |  |
 | **EndInvoke(IAsyncResult result)** | void |  |
 | **Invoke(XmlWriter writer, Object objValue)** | void |  |
-# BufferedReadStream Class
+## BufferedReadStream Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: Stream
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2489,13 +2603,13 @@ Base class: Stream
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **BufferedReadStream(Stream stream)** |  |
 | **BufferedReadStream(Stream stream, bool readMore)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2512,22 +2626,24 @@ Base class: Stream
 | **Seek(long offset, SeekOrigin origin)** | long |  |
 | **SetLength(long value)** | void |  |
 | **Write(byte[] buffer, int offset, int count)** | void |  |
-# BufferedWrite Class
+## BufferedWrite Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Length** | int |  |
-# Constants Class
+## Constants Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2536,49 +2652,52 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **ContentType** | string |  |
 | **ContentLength** | string |  |
 | **MimeVersion** | string |  |
-# ContentIDHeader Class
+## ContentIDHeader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: [MimeHeader](#mimeheader-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **Value** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ContentIDHeader(string name, string value)** |  |
-# ContentLengthHeader Class
+## ContentLengthHeader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: [MimeHeader](#mimeheader-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Length** | int |  |
 | **Name** | string |  |
 | **Value** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ContentLengthHeader(string name, string value)** |  |
-# ContentTransferEncoding Enum
+## ContentTransferEncoding Enum
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2587,14 +2706,15 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **Binary** |  |
 | **Other** |  |
 | **Unspecified** |  |
-# ContentTransferEncodingHeader Class
+## ContentTransferEncodingHeader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: [MimeHeader](#mimeheader-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2602,53 +2722,55 @@ Base class: [MimeHeader](#mimeheader-class)
 | **ContentTransferEncodingValue** | string |  |
 | **Name** | string |  |
 | **Value** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ContentTransferEncodingHeader(string value)** |  |
-| **ContentTransferEncodingHeader(ContentTransferEncoding contentTransferEncoding, string value)** |  |
-## Fields
+| **ContentTransferEncodingHeader([ContentTransferEncoding](#contenttransferencoding-enum) contentTransferEncoding, string value)** |  |
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Binary** | [ContentTransferEncodingHeader](#contenttransferencodingheader-class) |  |
 | **EightBit** | [ContentTransferEncodingHeader](#contenttransferencodingheader-class) |  |
 | **SevenBit** | [ContentTransferEncodingHeader](#contenttransferencodingheader-class) |  |
-# ContentTypeHeader Class
+## ContentTypeHeader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: [MimeHeader](#mimeheader-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **MediaType** | string |  |
 | **MediaSubtype** | string |  |
-| **Parameters** | Dictionary\<string, string\> |  |
+| **Parameters** | Dictionary<string, string> |  |
 | **Name** | string |  |
 | **Value** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ContentTypeHeader(string value)** |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Default** | [ContentTypeHeader](#contenttypeheader-class) |  |
-# DelimittedReadStream Class
+## DelimittedReadStream Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: Stream
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2660,12 +2782,12 @@ Base class: Stream
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **DelimittedReadStream(DelimittedStreamReader reader, int? contentLength)** |  |
-## Methods
+| **DelimittedReadStream([DelimittedStreamReader](#delimittedstreamreader-class) reader, int? contentLength)** |  |
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2677,45 +2799,49 @@ Base class: Stream
 | **Seek(long offset, SeekOrigin origin)** | long |  |
 | **SetLength(long value)** | void |  |
 | **Write(byte[] buffer, int offset, int count)** | void |  |
-# DelimittedStreamReader Class
+## DelimittedStreamReader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **DelimittedStreamReader(Stream stream)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Close()** | void |  |
 | **GetNextStream(byte[] delimitterValue)** | Stream |  |
 | **GetNextStream(byte[] delimitterValue, int? contentLength)** | Stream |  |
-# DiagnosticUtility Class
+## DiagnosticUtility Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-# ExceptionUtility Class
+
+## ExceptionUtility Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **ThrowHelperArgumentNull(string argumentName)** | Exception |  |
 | **ThrowHelperError(Exception ex)** | Exception |  |
-# MailBnfHelper Class
+## MailBnfHelper Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2726,26 +2852,28 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **ReadQuotedString(string data, ref int offset, StringBuilder builder)** | string |  |
 | **ReadToken(string data, ref int offset, StringBuilder builder)** | string |  |
 | **SkipCFWS(string data, ref int offset)** | bool |  |
-# MatchState Enum
+## MatchState Enum
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **True** |  |
 | **False** |  |
 | **InsufficientData** |  |
-# MergedStream Class
+## MergedStream Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: Stream
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2757,7 +2885,7 @@ Base class: Stream
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2767,56 +2895,60 @@ Base class: Stream
 | **Seek(long offset, SeekOrigin origin)** | long |  |
 | **SetLength(long value)** | void |  |
 | **Write(byte[] buffer, int offset, int count)** | void |  |
-# MimeGlobals Class
+## MimeGlobals Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-# MimeHeader Class
+
+## MimeHeader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **Value** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MimeHeader(string name, string value)** |  |
-# MimeHeaderReader Class
+## MimeHeaderReader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Value** | string |  |
 | **Name** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MimeHeaderReader(Stream stream)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **Close()** | void |  |
 | **Read(int maxBuffer, ref int remaining)** | bool |  |
 | **Reset(Stream inputStream)** | void |  |
-# MimeHeaders Class
+## MimeHeaders Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2825,21 +2957,22 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **ContentID** | [ContentIDHeader](#contentidheader-class) |  |
 | **ContentTransferEncoding** | [ContentTransferEncodingHeader](#contenttransferencodingheader-class) |  |
 | **MimeVersion** | [MimeVersionHeader](#mimeversionheader-class) |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **Add(MimeHeader header)** | void |  |
+| **Add([MimeHeader](#mimeheader-class) header)** | void |  |
 | **Add(string name, string value, ref int remaining)** | void |  |
 | **Release(ref int remaining)** | void |  |
-# MimeMergedStream Class
+## MimeMergedStream Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: [MergedStream](#mergedstream-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2851,33 +2984,35 @@ Base class: [MergedStream](#mergedstream-class)
 | **CanTimeout** | bool |  |
 | **ReadTimeout** | int |  |
 | **WriteTimeout** | int |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **MimeMergedStream(string boundary, IEnumerable\<MimePart\> parts)** |  |
-# MimeMessageReader Class
+| **MimeMergedStream(string boundary, IEnumerable<[MimePart](#mimepart-class)> parts)** |  |
+## MimeMessageReader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MimeMessageReader(Stream stream)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetContentStream()** | Stream |  |
 | **ReadHeaders(int maxBuffer, ref int remaining)** | [MimeHeaders](#mimeheaders-class) |  |
-# MimePart Class
+## MimePart Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -2885,22 +3020,23 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **ContentType** | string |  |
 | **ContentTransferEncoding** | [ContentTransferEncoding](#contenttransferencoding-enum) |  |
 | **Stream** | Stream |  |
-# MimeReader Class
+## MimeReader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Preface** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MimeReader(Stream stream, string boundary)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -2909,52 +3045,56 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **GetContentStream(int? contentLength)** | Stream |  |
 | **ReadHeaders(int maxBuffer, ref int remaining)** | [MimeHeaders](#mimeheaders-class) |  |
 | **ReadNextPart()** | bool |  |
-# MimeUtility Class
+## MimeUtility Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateBoundary()** | string |  |
 | **GetBoundary(string contentType)** | string |  |
-# MimeVersionHeader Class
+## MimeVersionHeader Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 Base class: [MimeHeader](#mimeheader-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Version** | string |  |
 | **Name** | string |  |
 | **Value** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MimeVersionHeader(string value)** |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Default** | [MimeVersionHeader](#mimeversionheader-class) |  |
-# MimeWriter Class
+## MimeWriter Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-# MimeWriterState Enum
+
+## MimeWriterState Enum
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2964,17 +3104,19 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **Header** |  |
 | **Content** |  |
 | **Closed** |  |
-# MtomGlobals Class
+## MtomGlobals Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-# ReadState Enum
+
+## ReadState Enum
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -2984,17 +3126,18 @@ Namespace: Microsoft.SharePoint.Client.Mime
 | **ReadLF** |  |
 | **ReadWS** |  |
 | **EOF** |  |
-# SR Class
+## SR Class
 
 Namespace: Microsoft.SharePoint.Client.Mime
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetString(string resourceId, Object[] args)** | string |  |
-## Fields
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|

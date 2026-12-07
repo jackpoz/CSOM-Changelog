@@ -1,41 +1,41 @@
-# Microsoft.SharePoint.Client.Taxonomy.dll v.16.1.0.0 API documentation
+# Microsoft.SharePoint.Client.Taxonomy v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [ChangedGroup Class](#changedgroup-class) | [LabelMatchInformationPropertyNames Class](#labelmatchinformationpropertynames-class) | [TermGroupObjectPropertyNames Class](#termgroupobjectpropertynames-class) |
-| [ChangedItem Class](#changeditem-class) | [LabelObjectPropertyNames Class](#labelobjectpropertynames-class) | [TermGroupPropertyNames Class](#termgrouppropertynames-class) |
-| [ChangedItemCollection Class](#changeditemcollection-class) | [LabelPropertyNames Class](#labelpropertynames-class) | [TermObjectPropertyNames Class](#termobjectpropertynames-class) |
-| [ChangedItemPropertyNames Class](#changeditempropertynames-class) | [MobileTaxonomyField Class](#mobiletaxonomyfield-class) | [TermPropertyNames Class](#termpropertynames-class) |
-| [ChangedItemType Enum](#changeditemtype-enum) | [MobileTaxonomyFieldPropertyNames Class](#mobiletaxonomyfieldpropertynames-class) | [TermSet Class](#termset-class) |
-| [ChangedOperationType Enum](#changedoperationtype-enum) | [ScriptTypeFactory Class](#scripttypefactory-class) | [TermSetCollection Class](#termsetcollection-class) |
-| [ChangedSite Class](#changedsite-class) | [StringMatchOption Enum](#stringmatchoption-enum) | [TermSetItem Class](#termsetitem-class) |
-| [ChangedSitePropertyNames Class](#changedsitepropertynames-class) | [TaxonomyField Class](#taxonomyfield-class) | [TermSetItemObjectPropertyNames Class](#termsetitemobjectpropertynames-class) |
-| [ChangedTerm Class](#changedterm-class) | [TaxonomyFieldPropertyNames Class](#taxonomyfieldpropertynames-class) | [TermSetItemPropertyNames Class](#termsetitempropertynames-class) |
-| [ChangedTermPropertyNames Class](#changedtermpropertynames-class) | [TaxonomyFieldValue Class](#taxonomyfieldvalue-class) | [TermSetObjectPropertyNames Class](#termsetobjectpropertynames-class) |
-| [ChangedTermSet Class](#changedtermset-class) | [TaxonomyFieldValueCollection Class](#taxonomyfieldvaluecollection-class) | [TermSetPropertyNames Class](#termsetpropertynames-class) |
-| [ChangedTermSetPropertyNames Class](#changedtermsetpropertynames-class) | [TaxonomyItem Class](#taxonomyitem-class) | [TermStore Class](#termstore-class) |
-| [ChangedTermStore Class](#changedtermstore-class) | [TaxonomyItemObjectPropertyNames Class](#taxonomyitemobjectpropertynames-class) | [TermStoreCollection Class](#termstorecollection-class) |
-| [ChangedTermStorePropertyNames Class](#changedtermstorepropertynames-class) | [TaxonomyItemPropertyNames Class](#taxonomyitempropertynames-class) | [TermStoreObjectPropertyNames Class](#termstoreobjectpropertynames-class) |
-| [ChangeInformation Class](#changeinformation-class) | [TaxonomySession Class](#taxonomysession-class) | [TermStorePropertyNames Class](#termstorepropertynames-class) |
-| [ChangeInformationPropertyNames Class](#changeinformationpropertynames-class) | [TaxonomySessionObjectPropertyNames Class](#taxonomysessionobjectpropertynames-class) | [ContentTypeInfo Class](#contenttypeinfo-class) |
-| [CustomPropertyMatchInformation Class](#custompropertymatchinformation-class) | [TaxonomySessionPropertyNames Class](#taxonomysessionpropertynames-class) | [ContentTypePublisher Class](#contenttypepublisher-class) |
-| [CustomPropertyMatchInformationPropertyNames Class](#custompropertymatchinformationpropertynames-class) | [Term Class](#term-class) | [ContentTypeSubscriber Class](#contenttypesubscriber-class) |
-| [Label Class](#label-class) | [TermCollection Class](#termcollection-class) | [ContentTypeSyndicationResult Class](#contenttypesyndicationresult-class) |
-| [LabelCollection Class](#labelcollection-class) | [TermGroup Class](#termgroup-class) | [eFailedReason Enum](#efailedreason-enum) |
-| [LabelMatchInformation Class](#labelmatchinformation-class) | [TermGroupCollection Class](#termgroupcollection-class) |   |
-# ChangedGroup Class
+| [ChangedGroup Class](#changedgroup-class) | [ChangedItem Class](#changeditem-class) | [ChangedItemCollection Class](#changeditemcollection-class) |
+| [ChangedItemPropertyNames Class](#changeditempropertynames-class) | [ChangedItemType Enum](#changeditemtype-enum) | [ChangedOperationType Enum](#changedoperationtype-enum) |
+| [ChangedSite Class](#changedsite-class) | [ChangedSitePropertyNames Class](#changedsitepropertynames-class) | [ChangedTerm Class](#changedterm-class) |
+| [ChangedTermPropertyNames Class](#changedtermpropertynames-class) | [ChangedTermSet Class](#changedtermset-class) | [ChangedTermSetPropertyNames Class](#changedtermsetpropertynames-class) |
+| [ChangedTermStore Class](#changedtermstore-class) | [ChangedTermStorePropertyNames Class](#changedtermstorepropertynames-class) | [ChangeInformation Class](#changeinformation-class) |
+| [ChangeInformationPropertyNames Class](#changeinformationpropertynames-class) | [CustomPropertyMatchInformation Class](#custompropertymatchinformation-class) | [CustomPropertyMatchInformationPropertyNames Class](#custompropertymatchinformationpropertynames-class) |
+| [Label Class](#label-class) | [LabelCollection Class](#labelcollection-class) | [LabelMatchInformation Class](#labelmatchinformation-class) |
+| [LabelMatchInformationPropertyNames Class](#labelmatchinformationpropertynames-class) | [LabelObjectPropertyNames Class](#labelobjectpropertynames-class) | [LabelPropertyNames Class](#labelpropertynames-class) |
+| [MobileTaxonomyField Class](#mobiletaxonomyfield-class) | [MobileTaxonomyFieldPropertyNames Class](#mobiletaxonomyfieldpropertynames-class) | [ScriptTypeFactory Class](#scripttypefactory-class) |
+| [StringMatchOption Enum](#stringmatchoption-enum) | [TaxonomyField Class](#taxonomyfield-class) | [TaxonomyFieldPropertyNames Class](#taxonomyfieldpropertynames-class) |
+| [TaxonomyFieldValue Class](#taxonomyfieldvalue-class) | [TaxonomyFieldValueCollection Class](#taxonomyfieldvaluecollection-class) | [TaxonomyItem Class](#taxonomyitem-class) |
+| [TaxonomyItemObjectPropertyNames Class](#taxonomyitemobjectpropertynames-class) | [TaxonomyItemPropertyNames Class](#taxonomyitempropertynames-class) | [TaxonomySession Class](#taxonomysession-class) |
+| [TaxonomySessionObjectPropertyNames Class](#taxonomysessionobjectpropertynames-class) | [TaxonomySessionPropertyNames Class](#taxonomysessionpropertynames-class) | [Term Class](#term-class) |
+| [TermCollection Class](#termcollection-class) | [TermGroup Class](#termgroup-class) | [TermGroupCollection Class](#termgroupcollection-class) |
+| [TermGroupObjectPropertyNames Class](#termgroupobjectpropertynames-class) | [TermGroupPropertyNames Class](#termgrouppropertynames-class) | [TermObjectPropertyNames Class](#termobjectpropertynames-class) |
+| [TermPropertyNames Class](#termpropertynames-class) | [TermSet Class](#termset-class) | [TermSetCollection Class](#termsetcollection-class) |
+| [TermSetItem Class](#termsetitem-class) | [TermSetItemObjectPropertyNames Class](#termsetitemobjectpropertynames-class) | [TermSetItemPropertyNames Class](#termsetitempropertynames-class) |
+| [TermSetObjectPropertyNames Class](#termsetobjectpropertynames-class) | [TermSetPropertyNames Class](#termsetpropertynames-class) | [TermStore Class](#termstore-class) |
+| [TermStoreCollection Class](#termstorecollection-class) | [TermStoreObjectPropertyNames Class](#termstoreobjectpropertynames-class) | [TermStorePropertyNames Class](#termstorepropertynames-class) |
+| [ContentTypeInfo Class](#contenttypeinfo-class) | [ContentTypePublisher Class](#contenttypepublisher-class) | [ContentTypeSubscriber Class](#contenttypesubscriber-class) |
+| [ContentTypeSyndicationResult Class](#contenttypesyndicationresult-class) | [eFailedReason Enum](#efailedreason-enum) |   |
+## ChangedGroup Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [ChangedItem](#changeditem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -53,19 +53,20 @@ Base class: [ChangedItem](#changeditem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedGroup(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedItem Class
+## ChangedItem Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -83,19 +84,20 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedItem(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedItemCollection Class
+## ChangedItemCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[ChangedItem](#changeditem-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -105,7 +107,7 @@ Base class: ClientObjectCollection<[ChangedItem](#changeditem-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -115,17 +117,18 @@ Base class: ClientObjectCollection<[ChangedItem](#changeditem-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedItemCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedItemPropertyNames Class
+## ChangedItemPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -134,12 +137,13 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **Id** | string |  |
 | **ItemType** | string |  |
 | **Operation** | string |  |
-# ChangedItemType Enum
+## ChangedItemType Enum
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -149,12 +153,13 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **Group** |  |
 | **TermStore** |  |
 | **Site** |  |
-# ChangedOperationType Enum
+## ChangedOperationType Enum
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -168,14 +173,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **Merge** |  |
 | **ImportObject** |  |
 | **Restore** |  |
-# ChangedSite Class
+## ChangedSite Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [ChangedItem](#changeditem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -196,39 +202,41 @@ Base class: [ChangedItem](#changeditem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedSite(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedSitePropertyNames Class
+## ChangedSitePropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **SiteId** | string |  |
 | **TermId** | string |  |
 | **TermSetId** | string |  |
-# ChangedTerm Class
+## ChangedTerm Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [ChangedItem](#changeditem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **ChangedCustomProperties** | IEnumerable\<string\> |  |
-| **ChangedLocalCustomProperties** | IEnumerable\<string\> |  |
+| **ChangedCustomProperties** | IEnumerable<string> |  |
+| **ChangedLocalCustomProperties** | IEnumerable<string> |  |
 | **GroupId** | Guid |  |
-| **LcidsForChangedDescriptions** | IEnumerable\<int\> |  |
-| **LcidsForChangedLabels** | IEnumerable\<int\> |  |
+| **LcidsForChangedDescriptions** | IEnumerable<int> |  |
+| **LcidsForChangedLabels** | IEnumerable<int> |  |
 | **TermSetId** | Guid |  |
 | **ChangedBy** | string |  |
 | **ChangedTime** | DateTime |  |
@@ -244,17 +252,18 @@ Base class: [ChangedItem](#changeditem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedTerm(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedTermPropertyNames Class
+## ChangedTermPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -264,14 +273,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **LcidsForChangedDescriptions** | string |  |
 | **LcidsForChangedLabels** | string |  |
 | **TermSetId** | string |  |
-# ChangedTermSet Class
+## ChangedTermSet Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [ChangedItem](#changeditem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -291,30 +301,32 @@ Base class: [ChangedItem](#changeditem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedTermSet(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedTermSetPropertyNames Class
+## ChangedTermSetPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **FromGroupId** | string |  |
 | **GroupId** | string |  |
-# ChangedTermStore Class
+## ChangedTermStore Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [ChangedItem](#changeditem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -335,31 +347,33 @@ Base class: [ChangedItem](#changeditem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangedTermStore(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangedTermStorePropertyNames Class
+## ChangedTermStorePropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ChangedLanguage** | string |  |
 | **IsDefaultLanguageChanged** | string |  |
 | **IsFullFarmRestore** | string |  |
-# ChangeInformation Class
+## ChangeInformation Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -376,18 +390,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ChangeInformation(ClientRuntimeContext context)** |  |
 | **ChangeInformation(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# ChangeInformationPropertyNames Class
+## ChangeInformationPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -395,14 +410,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **OperationType** | string |  |
 | **StartTime** | string |  |
 | **WithinTimeSpan** | string |  |
-# CustomPropertyMatchInformation Class
+## CustomPropertyMatchInformation Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -420,18 +436,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **CustomPropertyMatchInformation(ClientRuntimeContext context)** |  |
 | **CustomPropertyMatchInformation(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# CustomPropertyMatchInformationPropertyNames Class
+## CustomPropertyMatchInformationPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -440,14 +457,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **ResultCollectionSize** | string |  |
 | **StringMatchOption** | string |  |
 | **TrimUnavailable** | string |  |
-# Label Class
+## Label Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -464,25 +482,26 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Label(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
 | **SetAsDefaultForLanguage()** | void |  |
-# LabelCollection Class
+## LabelCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[Label](#label-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -492,7 +511,7 @@ Base class: ClientObjectCollection<[Label](#label-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -502,24 +521,25 @@ Base class: ClientObjectCollection<[Label](#label-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LabelCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetByValue(string index)** | [Label](#label-class) |  |
-# LabelMatchInformation Class
+## LabelMatchInformation Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -540,18 +560,19 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **LabelMatchInformation(ClientRuntimeContext context)** |  |
 | **LabelMatchInformation(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# LabelMatchInformationPropertyNames Class
+## LabelMatchInformationPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -563,36 +584,39 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **TermLabel** | string |  |
 | **TrimDeprecated** | string |  |
 | **TrimUnavailable** | string |  |
-# LabelObjectPropertyNames Class
+## LabelObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Term** | string |  |
-# LabelPropertyNames Class
+## LabelPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **IsDefaultForLanguage** | string |  |
 | **Language** | string |  |
 | **Value** | string |  |
-# MobileTaxonomyField Class
+## MobileTaxonomyField Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -606,50 +630,54 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **MobileTaxonomyField(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-# MobileTaxonomyFieldPropertyNames Class
+## MobileTaxonomyFieldPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **ReadOnly** | string |  |
-# ScriptTypeFactory Class
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **CreateObjectFromScriptType(string scriptType, ClientRuntimeContext context)** | IFromJson |  |
-# StringMatchOption Enum
+## StringMatchOption Enum
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **StartsWith** |  |
 | **ExactMatch** |  |
-# TaxonomyField Class
+## TaxonomyField Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: FieldLookup
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -668,7 +696,7 @@ Base class: FieldLookup
 | **TextField** | Guid |  |
 | **UserCreated** | bool |  |
 | **AllowMultipleValues** | bool |  |
-| **DependentLookupInternalNames** | IList\<string\> |  |
+| **DependentLookupInternalNames** | IList<string> |  |
 | **IsDependentLookup** | bool |  |
 | **IsRelationship** | bool |  |
 | **LookupField** | string |  |
@@ -730,31 +758,32 @@ Base class: FieldLookup
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TaxonomyField(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetFieldValueAsHtml(Object value)** | ClientResult\<string\> |  |
-| **GetFieldValueAsTaxonomyFieldValue(string value)** | ClientResult\<[TaxonomyFieldValue](#taxonomyfieldvalue-class)\> |  |
+| **GetFieldValueAsHtml(Object value)** | ClientResult<string> |  |
+| **GetFieldValueAsTaxonomyFieldValue(string value)** | ClientResult<[TaxonomyFieldValue](#taxonomyfieldvalue-class)> |  |
 | **GetFieldValueAsTaxonomyFieldValueCollection(string value)** | [TaxonomyFieldValueCollection](#taxonomyfieldvaluecollection-class) |  |
-| **GetFieldValueAsText(Object value)** | ClientResult\<string\> |  |
-| **GetValidatedString(Object value)** | ClientResult\<string\> |  |
-| **SetFieldValueByCollection(ListItem item, Collection\<Term\> terms, int lcid)** | void |  |
-| **SetFieldValueByTerm(ListItem item, Term term, int lcid)** | void |  |
-| **SetFieldValueByTermCollection(ListItem item, TermCollection terms, int lcid)** | void |  |
-| **SetFieldValueByValue(ListItem item, TaxonomyFieldValue taxValue)** | void |  |
-| **SetFieldValueByValueCollection(ListItem item, TaxonomyFieldValueCollection taxValueCollection)** | void |  |
-# TaxonomyFieldPropertyNames Class
+| **GetFieldValueAsText(Object value)** | ClientResult<string> |  |
+| **GetValidatedString(Object value)** | ClientResult<string> |  |
+| **SetFieldValueByCollection(ListItem item, Collection<[Term](#term-class)> terms, int lcid)** | void |  |
+| **SetFieldValueByTerm(ListItem item, [Term](#term-class) term, int lcid)** | void |  |
+| **SetFieldValueByTermCollection(ListItem item, [TermCollection](#termcollection-class) terms, int lcid)** | void |  |
+| **SetFieldValueByValue(ListItem item, [TaxonomyFieldValue](#taxonomyfieldvalue-class) taxValue)** | void |  |
+| **SetFieldValueByValueCollection(ListItem item, [TaxonomyFieldValueCollection](#taxonomyfieldvaluecollection-class) taxValueCollection)** | void |  |
+## TaxonomyFieldPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -772,14 +801,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **TermSetId** | string |  |
 | **TextField** | string |  |
 | **UserCreated** | string |  |
-# TaxonomyFieldValue Class
+## TaxonomyFieldValue Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -787,19 +817,20 @@ Base class: ClientValueObject
 | **TermGuid** | string |  |
 | **WssId** | int |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# TaxonomyFieldValueCollection Class
+## TaxonomyFieldValueCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[TaxonomyFieldValue](#taxonomyfieldvalue-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -809,7 +840,7 @@ Base class: ClientObjectCollection<[TaxonomyFieldValue](#taxonomyfieldvalue-clas
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -819,25 +850,26 @@ Base class: ClientObjectCollection<[TaxonomyFieldValue](#taxonomyfieldvalue-clas
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TaxonomyFieldValueCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
 | **TaxonomyFieldValueCollection(ClientRuntimeContext context, string fieldValue, Field creatingField)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **PopulateFromLabelGuidPairs(string text)** | void |  |
-# TaxonomyItem Class
+## TaxonomyItem Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -855,33 +887,35 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TaxonomyItem(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **DeleteObject()** | void |  |
-| **NormalizeName(ClientRuntimeContext context, string name)** | ClientResult\<string\> |  |
-# TaxonomyItemObjectPropertyNames Class
+| **NormalizeName(ClientRuntimeContext context, string name)** | ClientResult<string> |  |
+## TaxonomyItemObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **TermStore** | string |  |
-# TaxonomyItemPropertyNames Class
+## TaxonomyItemPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -889,14 +923,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **Id** | string |  |
 | **LastModifiedDate** | string |  |
 | **Name** | string |  |
-# TaxonomySession Class
+## TaxonomySession Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -911,12 +946,12 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TaxonomySession(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -924,42 +959,45 @@ Base class: ClientObject
 | **GetDefaultSiteCollectionTermStore()** | [TermStore](#termstore-class) |  |
 | **GetTaxonomySession(ClientRuntimeContext context)** | [TaxonomySession](#taxonomysession-class) |  |
 | **GetTerm(Guid termId)** | [Term](#term-class) |  |
-| **GetTerms(LabelMatchInformation labelMatchInformation)** | [TermCollection](#termcollection-class) |  |
+| **GetTerms([LabelMatchInformation](#labelmatchinformation-class) labelMatchInformation)** | [TermCollection](#termcollection-class) |  |
 | **GetTermsById(Guid[] termIds)** | [TermCollection](#termcollection-class) |  |
 | **GetTermSetsByName(string termSetName, int lcid)** | [TermSetCollection](#termsetcollection-class) |  |
 | **GetTermSetsByTermLabel(string[] requiredTermLabels, int lcid)** | [TermSetCollection](#termsetcollection-class) |  |
-| **GetTermsInDefaultLanguage(string termLabel, bool defaultLabelOnly, StringMatchOption stringMatchOption, int resultCollectionSize, bool trimUnavailable, bool trimDeprecated)** | [TermCollection](#termcollection-class) |  |
-| **GetTermsInWorkingLocale(string termLabel, bool defaultLabelOnly, StringMatchOption stringMatchOption, int resultCollectionSize, bool trimUnavailable, bool trimDeprecated)** | [TermCollection](#termcollection-class) |  |
-| **GetTermsWithCustomProperty(CustomPropertyMatchInformation customPropertyMatchInformation)** | [TermCollection](#termcollection-class) |  |
+| **GetTermsInDefaultLanguage(string termLabel, bool defaultLabelOnly, [StringMatchOption](#stringmatchoption-enum) stringMatchOption, int resultCollectionSize, bool trimUnavailable, bool trimDeprecated)** | [TermCollection](#termcollection-class) |  |
+| **GetTermsInWorkingLocale(string termLabel, bool defaultLabelOnly, [StringMatchOption](#stringmatchoption-enum) stringMatchOption, int resultCollectionSize, bool trimUnavailable, bool trimDeprecated)** | [TermCollection](#termcollection-class) |  |
+| **GetTermsWithCustomProperty([CustomPropertyMatchInformation](#custompropertymatchinformation-class) customPropertyMatchInformation)** | [TermCollection](#termcollection-class) |  |
 | **UpdateCache()** | void |  |
-# TaxonomySessionObjectPropertyNames Class
+## TaxonomySessionObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **TermStores** | string |  |
-# TaxonomySessionPropertyNames Class
+## TaxonomySessionPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **OfflineTermStoreNames** | string |  |
-# Term Class
+## Term Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [TermSetItem](#termsetitem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -972,8 +1010,8 @@ Base class: [TermSetItem](#termsetitem-class)
 | **IsRoot** | bool |  |
 | **IsSourceTerm** | bool |  |
 | **Labels** | [LabelCollection](#labelcollection-class) |  |
-| **LocalCustomProperties** | IDictionary\<string, string\> |  |
-| **MergedTermIds** | IEnumerable\<Guid\> |  |
+| **LocalCustomProperties** | IDictionary<string, string> |  |
+| **MergedTermIds** | IEnumerable<Guid> |  |
 | **Parent** | [Term](#term-class) |  |
 | **PathOfTerm** | string |  |
 | **PinSourceTermSet** | [TermSet](#termset-class) |  |
@@ -982,7 +1020,7 @@ Base class: [TermSetItem](#termsetitem-class)
 | **TermsCount** | int |  |
 | **TermSet** | [TermSet](#termset-class) |  |
 | **TermSets** | [TermSetCollection](#termsetcollection-class) |  |
-| **CustomProperties** | IDictionary\<string, string\> |  |
+| **CustomProperties** | IDictionary<string, string> |  |
 | **CustomSortOrder** | string |  |
 | **IsAvailableForTagging** | bool |  |
 | **Owner** | string |  |
@@ -1001,12 +1039,12 @@ Base class: [TermSetItem](#termsetitem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **Term(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1016,23 +1054,24 @@ Base class: [TermSetItem](#termsetitem-class)
 | **DeleteLocalCustomProperty(string name)** | void |  |
 | **Deprecate(bool doDeprecate)** | void |  |
 | **GetAllLabels(int lcid)** | [LabelCollection](#labelcollection-class) |  |
-| **GetDefaultLabel(int lcid)** | ClientResult\<string\> |  |
-| **GetDescription(int lcid)** | ClientResult\<string\> |  |
-| **GetIsDescendantOf(Term ancestorTerm)** | ClientResult\<bool\> |  |
-| **GetPath(int lcid)** | ClientResult\<string\> |  |
-| **Merge(Term termToMerge)** | [Term](#term-class) |  |
-| **Move(TermSetItem newParent)** | void |  |
-| **ReassignSourceTerm(Term reusedTerm)** | void |  |
+| **GetDefaultLabel(int lcid)** | ClientResult<string> |  |
+| **GetDescription(int lcid)** | ClientResult<string> |  |
+| **GetIsDescendantOf([Term](#term-class) ancestorTerm)** | ClientResult<bool> |  |
+| **GetPath(int lcid)** | ClientResult<string> |  |
+| **Merge([Term](#term-class) termToMerge)** | [Term](#term-class) |  |
+| **Move([TermSetItem](#termsetitem-class) newParent)** | void |  |
+| **ReassignSourceTerm([Term](#term-class) reusedTerm)** | void |  |
 | **SetDescription(string description, int lcid)** | void |  |
 | **SetLocalCustomProperty(string name, string value)** | void |  |
-# TermCollection Class
+## TermCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[Term](#term-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1042,7 +1081,7 @@ Base class: ClientObjectCollection<[Term](#term-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1052,31 +1091,32 @@ Base class: ClientObjectCollection<[Term](#term-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(Guid index)** | [Term](#term-class) |  |
 | **GetByName(string index)** | [Term](#term-class) |  |
-# TermGroup Class
+## TermGroup Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [TaxonomyItem](#taxonomyitem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **ContributorPrincipalNames** | IEnumerable\<string\> |  |
+| **ContributorPrincipalNames** | IEnumerable<string> |  |
 | **Description** | string |  |
-| **GroupManagerPrincipalNames** | IEnumerable\<string\> |  |
+| **GroupManagerPrincipalNames** | IEnumerable<string> |  |
 | **IsSiteCollectionGroup** | bool |  |
 | **IsSystemGroup** | bool |  |
 | **TermSets** | [TermSetCollection](#termsetcollection-class) |  |
@@ -1094,29 +1134,30 @@ Base class: [TaxonomyItem](#taxonomyitem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermGroup(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddContributor(string principalName)** | void |  |
 | **AddGroupManager(string principalName)** | void |  |
 | **CreateTermSet(string name, Guid newTermSetId, int lcid)** | [TermSet](#termset-class) |  |
-| **ExportObject()** | ClientResult\<string\> |  |
-| **GetChanges(ChangeInformation changeInformation)** | [ChangedItemCollection](#changeditemcollection-class) |  |
-| **GetTermSetsWithCustomProperty(CustomPropertyMatchInformation customPropertyMatchInformation)** | [TermSetCollection](#termsetcollection-class) |  |
-# TermGroupCollection Class
+| **ExportObject()** | ClientResult<string> |  |
+| **GetChanges([ChangeInformation](#changeinformation-class) changeInformation)** | [ChangedItemCollection](#changeditemcollection-class) |  |
+| **GetTermSetsWithCustomProperty([CustomPropertyMatchInformation](#custompropertymatchinformation-class) customPropertyMatchInformation)** | [TermSetCollection](#termsetcollection-class) |  |
+## TermGroupCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[TermGroup](#termgroup-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1126,7 +1167,7 @@ Base class: ClientObjectCollection<[TermGroup](#termgroup-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1136,33 +1177,35 @@ Base class: ClientObjectCollection<[TermGroup](#termgroup-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermGroupCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(Guid index)** | [TermGroup](#termgroup-class) |  |
 | **GetByName(string index)** | [TermGroup](#termgroup-class) |  |
-# TermGroupObjectPropertyNames Class
+## TermGroupObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **TermSets** | string |  |
-# TermGroupPropertyNames Class
+## TermGroupPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1171,12 +1214,13 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **GroupManagerPrincipalNames** | string |  |
 | **IsSiteCollectionGroup** | string |  |
 | **IsSystemGroup** | string |  |
-# TermObjectPropertyNames Class
+## TermObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1187,12 +1231,13 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **SourceTerm** | string |  |
 | **TermSet** | string |  |
 | **TermSets** | string |  |
-# TermPropertyNames Class
+## TermPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1208,14 +1253,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **MergedTermIds** | string |  |
 | **PathOfTerm** | string |  |
 | **TermsCount** | string |  |
-# TermSet Class
+## TermSet Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [TermSetItem](#termsetitem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1223,9 +1269,9 @@ Base class: [TermSetItem](#termsetitem-class)
 | **Description** | string |  |
 | **Group** | [TermGroup](#termgroup-class) |  |
 | **IsOpenForTermCreation** | bool |  |
-| **Names** | IDictionary\<string, string\> |  |
-| **Stakeholders** | IEnumerable\<string\> |  |
-| **CustomProperties** | IDictionary\<string, string\> |  |
+| **Names** | IDictionary<string, string> |  |
+| **Stakeholders** | IEnumerable<string> |  |
+| **CustomProperties** | IDictionary<string, string> |  |
 | **CustomSortOrder** | string |  |
 | **IsAvailableForTagging** | bool |  |
 | **Owner** | string |  |
@@ -1244,34 +1290,35 @@ Base class: [TermSetItem](#termsetitem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermSet(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **AddStakeholder(string stakeholderName)** | void |  |
 | **Copy()** | [TermSet](#termset-class) |  |
 | **DeleteStakeholder(string stakeholderName)** | void |  |
-| **ExportObject()** | ClientResult\<string\> |  |
+| **ExportObject()** | ClientResult<string> |  |
 | **GetAllTerms()** | [TermCollection](#termcollection-class) |  |
 | **GetAllTermsIncludeDeprecated()** | [TermCollection](#termcollection-class) |  |
-| **GetChanges(ChangeInformation changeInformation)** | [ChangedItemCollection](#changeditemcollection-class) |  |
+| **GetChanges([ChangeInformation](#changeinformation-class) changeInformation)** | [ChangedItemCollection](#changeditemcollection-class) |  |
 | **GetTerm(Guid termId)** | [Term](#term-class) |  |
-| **GetTerms(LabelMatchInformation labelMatchInformation)** | [TermCollection](#termcollection-class) |  |
-| **GetTermsWithCustomProperty(CustomPropertyMatchInformation customPropertyMatchInformation)** | [TermCollection](#termcollection-class) |  |
-| **Move(TermGroup targetGroup)** | void |  |
-# TermSetCollection Class
+| **GetTerms([LabelMatchInformation](#labelmatchinformation-class) labelMatchInformation)** | [TermCollection](#termcollection-class) |  |
+| **GetTermsWithCustomProperty([CustomPropertyMatchInformation](#custompropertymatchinformation-class) customPropertyMatchInformation)** | [TermCollection](#termcollection-class) |  |
+| **Move([TermGroup](#termgroup-class) targetGroup)** | void |  |
+## TermSetCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[TermSet](#termset-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1281,7 +1328,7 @@ Base class: ClientObjectCollection<[TermSet](#termset-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1291,29 +1338,30 @@ Base class: ClientObjectCollection<[TermSet](#termset-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermSetCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(Guid index)** | [TermSet](#termset-class) |  |
 | **GetByName(string index)** | [TermSet](#termset-class) |  |
-# TermSetItem Class
+## TermSetItem Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: [TaxonomyItem](#taxonomyitem-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **CustomProperties** | IDictionary\<string, string\> |  |
+| **CustomProperties** | IDictionary<string, string> |  |
 | **CustomSortOrder** | string |  |
 | **IsAvailableForTagging** | bool |  |
 | **Owner** | string |  |
@@ -1332,12 +1380,12 @@ Base class: [TaxonomyItem](#taxonomyitem-class)
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermSetItem(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1345,25 +1393,27 @@ Base class: [TaxonomyItem](#taxonomyitem-class)
 | **DeleteAllCustomProperties()** | void |  |
 | **DeleteCustomProperty(string name)** | void |  |
 | **GetTerms(int pagingLimit)** | [TermCollection](#termcollection-class) |  |
-| **ReuseTerm(Term sourceTerm, bool reuseBranch)** | [Term](#term-class) |  |
-| **ReuseTermWithPinning(Term sourceTerm)** | [Term](#term-class) |  |
+| **ReuseTerm([Term](#term-class) sourceTerm, bool reuseBranch)** | [Term](#term-class) |  |
+| **ReuseTermWithPinning([Term](#term-class) sourceTerm)** | [Term](#term-class) |  |
 | **SetCustomProperty(string name, string value)** | void |  |
-# TermSetItemObjectPropertyNames Class
+## TermSetItemObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Terms** | string |  |
-# TermSetItemPropertyNames Class
+## TermSetItemPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1371,22 +1421,24 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **CustomSortOrder** | string |  |
 | **IsAvailableForTagging** | string |  |
 | **Owner** | string |  |
-# TermSetObjectPropertyNames Class
+## TermSetObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **Group** | string |  |
-# TermSetPropertyNames Class
+## TermSetPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1395,14 +1447,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **IsOpenForTermCreation** | string |  |
 | **Names** | string |  |
 | **Stakeholders** | string |  |
-# TermStore Class
+## TermStore Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1413,7 +1466,7 @@ Base class: ClientObject
 | **Id** | Guid |  |
 | **IsOnline** | bool |  |
 | **KeywordsTermSet** | [TermSet](#termset-class) |  |
-| **Languages** | IEnumerable\<int\> |  |
+| **Languages** | IEnumerable<int> |  |
 | **Name** | string |  |
 | **OrphanedTermsTermSet** | [TermSet](#termset-class) |  |
 | **SystemGroup** | [TermGroup](#termgroup-class) |  |
@@ -1427,12 +1480,12 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermStore(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -1440,34 +1493,35 @@ Base class: ClientObject
 | **CommitAll()** | void |  |
 | **CreateGroup(string name, Guid groupId)** | [TermGroup](#termgroup-class) |  |
 | **DeleteLanguage(int lcid)** | void |  |
-| **GetChanges(ChangeInformation changeInformation)** | [ChangedItemCollection](#changeditemcollection-class) |  |
+| **GetChanges([ChangeInformation](#changeinformation-class) changeInformation)** | [ChangedItemCollection](#changeditemcollection-class) |  |
 | **GetGroup(Guid id)** | [TermGroup](#termgroup-class) |  |
-| **GetPackage(string packageId, Guid packageType, string farmVersion, int siteCompatibilityLevel)** | ClientResult\<Stream\> |  |
-| **GetPackagesUpdateInformation(DateTime lastUpdateTime)** | ClientResult\<Stream\> |  |
-| **GetPackagesUpdateInformationByIds(DateTime lastUpdateTime, string[] strContentTypeIds)** | ClientResult\<Stream\> |  |
+| **GetPackage(string packageId, Guid packageType, string farmVersion, int siteCompatibilityLevel)** | ClientResult<Stream> |  |
+| **GetPackagesUpdateInformation(DateTime lastUpdateTime)** | ClientResult<Stream> |  |
+| **GetPackagesUpdateInformationByIds(DateTime lastUpdateTime, string[] strContentTypeIds)** | ClientResult<Stream> |  |
 | **GetSiteCollectionGroup(Site currentSite, bool createIfMissing)** | [TermGroup](#termgroup-class) |  |
 | **GetTerm(Guid termId)** | [Term](#term-class) |  |
 | **GetTermInTermSet(Guid termSetId, Guid termId)** | [Term](#term-class) |  |
-| **GetTerms(LabelMatchInformation labelMatchInformation)** | [TermCollection](#termcollection-class) |  |
+| **GetTerms([LabelMatchInformation](#labelmatchinformation-class) labelMatchInformation)** | [TermCollection](#termcollection-class) |  |
 | **GetTermsById(Guid[] termIds)** | [TermCollection](#termcollection-class) |  |
 | **GetTermSet(Guid termSetId)** | [TermSet](#termset-class) |  |
 | **GetTermSetsByName(string termSetName, int lcid)** | [TermSetCollection](#termsetcollection-class) |  |
 | **GetTermSetsByTermLabel(string[] requiredTermLabels, int lcid)** | [TermSetCollection](#termsetcollection-class) |  |
-| **GetTermSetsWithCustomProperty(CustomPropertyMatchInformation customPropertyMatchInformation)** | [TermSetCollection](#termsetcollection-class) |  |
-| **GetTermsWithCustomProperty(CustomPropertyMatchInformation customPropertyMatchInformation)** | [TermCollection](#termcollection-class) |  |
+| **GetTermSetsWithCustomProperty([CustomPropertyMatchInformation](#custompropertymatchinformation-class) customPropertyMatchInformation)** | [TermSetCollection](#termsetcollection-class) |  |
+| **GetTermsWithCustomProperty([CustomPropertyMatchInformation](#custompropertymatchinformation-class) customPropertyMatchInformation)** | [TermCollection](#termcollection-class) |  |
 | **ResyncHiddenList(Site site)** | void |  |
 | **RollbackAll()** | void |  |
 | **UpdateCache()** | void |  |
 | **UpdateUsedTermsOnSite(Site site)** | void |  |
 | **UploadPackages(string packageId, Stream stream, string farmVersion, int siteCompatibilityLevel)** | void |  |
-# TermStoreCollection Class
+## TermStoreCollection Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 Base class: ClientObjectCollection<[TermStore](#termstore-class)>
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1477,7 +1531,7 @@ Base class: ClientObjectCollection<[TermStore](#termstore-class)>
 | **Provider** | IQueryProvider |  |
 | **AreItemsAvailable** | bool |  |
 | **Count** | int |  |
-| **Data** | List\<Object\> |  |
+| **Data** | List<Object> |  |
 | **Context** | ClientRuntimeContext |  |
 | **Tag** | Object |  |
 | **Path** | ObjectPath |  |
@@ -1487,23 +1541,24 @@ Base class: ClientObjectCollection<[TermStore](#termstore-class)>
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **TermStoreCollection(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **GetById(Guid index)** | [TermStore](#termstore-class) |  |
 | **GetByName(string index)** | [TermStore](#termstore-class) |  |
-# TermStoreObjectPropertyNames Class
+## TermStoreObjectPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1512,12 +1567,13 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **KeywordsTermSet** | string |  |
 | **OrphanedTermsTermSet** | string |  |
 | **SystemGroup** | string |  |
-# TermStorePropertyNames Class
+## TermStorePropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1528,14 +1584,15 @@ Namespace: Microsoft.SharePoint.Client.Taxonomy
 | **Languages** | string |  |
 | **Name** | string |  |
 | **WorkingLanguage** | string |  |
-# ContentTypeInfo Class
+## ContentTypeInfo Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy.ContentTypeSync
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1547,19 +1604,20 @@ Base class: ClientValueObject
 | **Name** | string |  |
 | **ParentName** | string |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# ContentTypePublisher Class
+## ContentTypePublisher Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy.ContentTypeSync
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1572,27 +1630,28 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ContentTypePublisher(ClientRuntimeContext context, Site hubSite)** |  |
 | **ContentTypePublisher(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **IsPublished(ContentType contentType)** | ClientResult\<bool\> |  |
+| **IsPublished(ContentType contentType)** | ClientResult<bool> |  |
 | **Publish(ContentType contentType, bool republish)** | void |  |
 | **Unpublish(ContentType contentType)** | void |  |
-# ContentTypeSubscriber Class
+## ContentTypeSubscriber Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy.ContentTypeSync
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1605,46 +1664,48 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ContentTypeSubscriber(ClientRuntimeContext context)** |  |
 | **ContentTypeSubscriber(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetCompatibleHubContentTypes(string webUrl, string listUrl)** | IList\<[ContentTypeInfo](#contenttypeinfo-class)\> |  |
-| **SyncContentTypesFromHubSite(string siteUrl, IList\<ContentTypeId\> contentTypeIdsToSync)** | ClientResult\<[ContentTypeSyndicationResult](#contenttypesyndicationresult-class)\> |  |
-| **SyncContentTypesFromHubSite2(string siteUrl, IList\<string\> contentTypeIdsToSync)** | ClientResult\<[ContentTypeSyndicationResult](#contenttypesyndicationresult-class)\> |  |
-# ContentTypeSyndicationResult Class
+| **GetCompatibleHubContentTypes(string webUrl, string listUrl)** | IList<[ContentTypeInfo](#contenttypeinfo-class)> |  |
+| **SyncContentTypesFromHubSite(string siteUrl, IList<ContentTypeId> contentTypeIdsToSync)** | ClientResult<[ContentTypeSyndicationResult](#contenttypesyndicationresult-class)> |  |
+| **SyncContentTypesFromHubSite2(string siteUrl, IList<string> contentTypeIdsToSync)** | ClientResult<[ContentTypeSyndicationResult](#contenttypesyndicationresult-class)> |  |
+## ContentTypeSyndicationResult Class
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy.ContentTypeSync
 
 Base class: ClientValueObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
-| **FailedContentTypeErrors** | IList\<string\> |  |
-| **FailedContentTypeIDs** | IList\<string\> |  |
+| **FailedContentTypeErrors** | IList<string> |  |
+| **FailedContentTypeIDs** | IList<string> |  |
 | **FailedReason** | [eFailedReason](#efailedreason-enum) |  |
 | **IsPassed** | bool |  |
 | **TypeId** | string |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **WriteToXml(XmlWriter writer, SerializationContext serializationContext)** | void |  |
-# eFailedReason Enum
+## eFailedReason Enum
 
 Namespace: Microsoft.SharePoint.Client.Taxonomy.ContentTypeSync
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|

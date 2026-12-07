@@ -1,22 +1,22 @@
-# Microsoft.SharePoint.Client.Search.Applications.dll v.16.1.0.0 API documentation
+# Microsoft.SharePoint.Client.Search.Applications v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [AnalyticsItemData Class](#analyticsitemdata-class) | [UsageAnalytics Class](#usageanalytics-class) |   |
-| [AnalyticsItemDataPropertyNames Class](#analyticsitemdatapropertynames-class) | [ScriptTypeFactory Class](#scripttypefactory-class) |   |
-# AnalyticsItemData Class
+| [AnalyticsItemData Class](#analyticsitemdata-class) | [AnalyticsItemDataPropertyNames Class](#analyticsitemdatapropertynames-class) | [UsageAnalytics Class](#usageanalytics-class) |
+| [ScriptTypeFactory Class](#scripttypefactory-class) |   |   |
+## AnalyticsItemData Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Analytics
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -32,39 +32,41 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **AnalyticsItemData(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **GetHitCountForDay(DateTime day)** | ClientResult\<int\> |  |
-| **GetHitCountForMonth(DateTime month)** | ClientResult\<int\> |  |
-| **GetUniqueUsersCountForDay(DateTime day)** | ClientResult\<int\> |  |
-| **GetUniqueUsersCountForMonth(DateTime month)** | ClientResult\<int\> |  |
-# AnalyticsItemDataPropertyNames Class
+| **GetHitCountForDay(DateTime day)** | ClientResult<int> |  |
+| **GetHitCountForMonth(DateTime month)** | ClientResult<int> |  |
+| **GetUniqueUsersCountForDay(DateTime day)** | ClientResult<int> |  |
+| **GetUniqueUsersCountForMonth(DateTime month)** | ClientResult<int> |  |
+## AnalyticsItemDataPropertyNames Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Analytics
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **LastProcessingTime** | string |  |
 | **TotalHits** | string |  |
 | **TotalUniqueUsers** | string |  |
-# UsageAnalytics Class
+## UsageAnalytics Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Analytics
 
 Base class: ClientObject
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -77,13 +79,13 @@ Base class: ClientObject
 | **ParentCollection** | ClientObjectCollection |  |
 | **ServerObjectIsNull** | bool? |  |
 | **TypedObject** | ClientObject |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **UsageAnalytics(ClientRuntimeContext context, Site site)** |  |
 | **UsageAnalytics(ClientRuntimeContext context, ObjectPath objectPath)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
@@ -91,12 +93,13 @@ Base class: ClientObject
 | **DeleteStandardEventUsageData(int eventType)** | void |  |
 | **GetAnalyticsItemData(int eventType, ListItem listItem)** | [AnalyticsItemData](#analyticsitemdata-class) |  |
 | **GetAnalyticsItemDataForApplicationEventType(Guid appEventType, ListItem listItem)** | [AnalyticsItemData](#analyticsitemdata-class) |  |
-# ScriptTypeFactory Class
+## ScriptTypeFactory Class
 
 Namespace: Microsoft.SharePoint.Client.Search.Applications
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|

@@ -1,52 +1,53 @@
-# Microsoft.Office.SharePoint.Tools.dll v.16.1.0.0 API documentation
+# Microsoft.Office.SharePoint.Tools v16.1.0.0 API documentation
 
-Created by 
-[mddox](https://github.com/loxsmoke/mddox) on 2026-10-07
+Created by [mddox](https://github.com/loxsmoke/mddox) on 2026-12-07
 
-# All types
+## All types
 
 |   |   |   |
 |---|---|---|
-| [AccessControlEntry Class](#accesscontrolentry-class) | [HttpHeader Class](#httpheader-class) | [ODataAutogenException Class](#odataautogenexception-class) |
-| [Action Class](#action-class) | [HttpMethods Class](#httpmethods-class) | [ODataBdcArtifactGenerator Class](#odatabdcartifactgenerator-class) |
-| [ActionParameter Class](#actionparameter-class) | [Identifier Class](#identifier-class) | [ODataBdcMethodGenerator Class](#odatabdcmethodgenerator-class) |
-| [Association Class](#association-class) | [IdentifierType Enum](#identifiertype-enum) | [ODataBdcModelGenerator Class](#odatabdcmodelgenerator-class) |
-| [AssociationDetail Class](#associationdetail-class) | [IndividuallySecurableMetadataObject Class](#individuallysecurablemetadataobject-class) | [ODataEntityUriHelper Class](#odataentityurihelper-class) |
-| [AssociationGroup Class](#associationgroup-class) | [LobDateTimeMode Enum](#lobdatetimemode-enum) | [OperationModeType Enum](#operationmodetype-enum) |
-| [AssociationReference Class](#associationreference-class) | [LobSystem Class](#lobsystem-class) | [Parameter Class](#parameter-class) |
-| [BdcConstants Class](#bdcconstants-class) | [LobSystemInstance Class](#lobsysteminstance-class) | [ParameterDirection Enum](#parameterdirection-enum) |
-| [BdcMetadataFactory Class](#bdcmetadatafactory-class) | [LobSystemType Enum](#lobsystemtype-enum) | [PayloadKind Enum](#payloadkind-enum) |
-| [BdcRightName Enum](#bdcrightname-enum) | [LocalizedDisplayName Class](#localizeddisplayname-class) | [Property Class](#property-class) |
-| [ColumnHelper Class](#columnhelper-class) | [MetadataObject Class](#metadataobject-class) | [ResourceIds Class](#resourceids-class) |
-| [ConvertType Class](#converttype-class) | [Method Class](#method-class) | [Resources Class](#resources-class) |
-| [DefaultValue Class](#defaultvalue-class) | [MethodInstance Class](#methodinstance-class) | [Right Class](#right-class) |
-| [DestinationEntity Class](#destinationentity-class) | [MethodInstanceType Enum](#methodinstancetype-enum) | [SourceEntity Class](#sourceentity-class) |
-| [EdmHelper Class](#edmhelper-class) | [MethodNames Class](#methodnames-class) | [StringNormalizeMode Enum](#stringnormalizemode-enum) |
-| [Entity Class](#entity-class) | [MimeConstants Class](#mimeconstants-class) | [SystemFilterFactory Class](#systemfilterfactory-class) |
-| [EntityMetadata Class](#entitymetadata-class) | [Model Class](#model-class) | [SystemFilterType Enum](#systemfiltertype-enum) |
-| [FilterDescriptor Class](#filterdescriptor-class) | [NormalizeDateTime Class](#normalizedatetime-class) | [TypeConstants Class](#typeconstants-class) |
-| [FilterDescriptorType Enum](#filterdescriptortype-enum) | [NormalizeString Class](#normalizestring-class) | [TypeDescriptor Class](#typedescriptor-class) |
-| [FilterNames Class](#filternames-class) | [ODataAutoGen Class](#odataautogen-class) | [UserFilterFactory Class](#userfilterfactory-class) |
-| [FunctionMetadata Class](#functionmetadata-class) | [ODataAutogenConstants Class](#odataautogenconstants-class) | [UserFilterType Enum](#userfiltertype-enum) |
-# AccessControlEntry Class
+| [AccessControlEntry Class](#accesscontrolentry-class) | [Action Class](#action-class) | [ActionParameter Class](#actionparameter-class) |
+| [Association Class](#association-class) | [AssociationDetail Class](#associationdetail-class) | [AssociationGroup Class](#associationgroup-class) |
+| [AssociationReference Class](#associationreference-class) | [BdcConstants Class](#bdcconstants-class) | [BdcMetadataFactory Class](#bdcmetadatafactory-class) |
+| [BdcRightName Enum](#bdcrightname-enum) | [ColumnHelper Class](#columnhelper-class) | [ConvertType Class](#converttype-class) |
+| [DefaultValue Class](#defaultvalue-class) | [DestinationEntity Class](#destinationentity-class) | [EdmHelper Class](#edmhelper-class) |
+| [Entity Class](#entity-class) | [EntityMetadata Class](#entitymetadata-class) | [FilterDescriptor Class](#filterdescriptor-class) |
+| [FilterDescriptorType Enum](#filterdescriptortype-enum) | [FilterNames Class](#filternames-class) | [FunctionMetadata Class](#functionmetadata-class) |
+| [HttpHeader Class](#httpheader-class) | [HttpMethods Class](#httpmethods-class) | [Identifier Class](#identifier-class) |
+| [IdentifierType Enum](#identifiertype-enum) | [IndividuallySecurableMetadataObject Class](#individuallysecurablemetadataobject-class) | [LobDateTimeMode Enum](#lobdatetimemode-enum) |
+| [LobSystem Class](#lobsystem-class) | [LobSystemInstance Class](#lobsysteminstance-class) | [LobSystemType Enum](#lobsystemtype-enum) |
+| [LocalizedDisplayName Class](#localizeddisplayname-class) | [MetadataObject Class](#metadataobject-class) | [Method Class](#method-class) |
+| [MethodInstance Class](#methodinstance-class) | [MethodInstanceType Enum](#methodinstancetype-enum) | [MethodNames Class](#methodnames-class) |
+| [MimeConstants Class](#mimeconstants-class) | [Model Class](#model-class) | [NormalizeDateTime Class](#normalizedatetime-class) |
+| [NormalizeString Class](#normalizestring-class) | [ODataAutoGen Class](#odataautogen-class) | [ODataAutogenConstants Class](#odataautogenconstants-class) |
+| [ODataAutogenException Class](#odataautogenexception-class) | [ODataBdcArtifactGenerator Class](#odatabdcartifactgenerator-class) | [ODataBdcMethodGenerator Class](#odatabdcmethodgenerator-class) |
+| [ODataBdcModelGenerator Class](#odatabdcmodelgenerator-class) | [ODataEntityUriHelper Class](#odataentityurihelper-class) | [OperationModeType Enum](#operationmodetype-enum) |
+| [Parameter Class](#parameter-class) | [ParameterDirection Enum](#parameterdirection-enum) | [PayloadKind Enum](#payloadkind-enum) |
+| [Property Class](#property-class) | [ResourceIds Class](#resourceids-class) | [Resources Class](#resources-class) |
+| [Right Class](#right-class) | [SourceEntity Class](#sourceentity-class) | [StringNormalizeMode Enum](#stringnormalizemode-enum) |
+| [SystemFilterFactory Class](#systemfilterfactory-class) | [SystemFilterType Enum](#systemfiltertype-enum) | [TypeConstants Class](#typeconstants-class) |
+| [TypeDescriptor Class](#typedescriptor-class) | [UserFilterFactory Class](#userfilterfactory-class) | [UserFilterType Enum](#userfiltertype-enum) |
+## AccessControlEntry Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Right** | [Right](#right-class)[] |  |
 | **Principal** | string |  |
-# Action Class
+## Action Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -60,14 +61,15 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# ActionParameter Class
+## ActionParameter Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -77,14 +79,15 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# Association Class
+## Association Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MethodInstance](#methodinstance-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -102,12 +105,13 @@ Base class: [MethodInstance](#methodinstance-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# AssociationDetail Class
+## AssociationDetail Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -116,22 +120,23 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **SourceName** | string |  |
 | **DestinationName** | string |  |
 | **DestinationEntityTypeName** | string |  |
-| **DestinationProperties** | IEnumerable\<IEdmStructuralProperty\> |  |
+| **DestinationProperties** | IEnumerable<IEdmStructuralProperty> |  |
 | **AssociationMultiplicity** | EdmMultiplicity |  |
 | **AssociationFunctionName** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
-| **AssociationDetail(EntityMetadata srcMetadata, EntityMetadata destMetadata, IEdmNavigationProperty edmNavProperty)** |  |
-# AssociationGroup Class
+| **AssociationDetail([EntityMetadata](#entitymetadata-class) srcMetadata, [EntityMetadata](#entitymetadata-class) destMetadata, IEdmNavigationProperty edmNavProperty)** |  |
+## AssociationGroup Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -141,12 +146,13 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# AssociationReference Class
+## AssociationReference Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -154,12 +160,13 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **EntityName** | string |  |
 | **AssociationName** | string |  |
 | **Reverse** | bool |  |
-# BdcConstants Class
+## BdcConstants Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -179,17 +186,19 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **HttpHeaderSetAcceptLanguage** | string |  |
 | **LogicalOperatorPropertyName** | string |  |
 | **OrderPropertyName** | string |  |
-# BdcMetadataFactory Class
+## BdcMetadataFactory Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# BdcRightName Enum
+
+## BdcRightName Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -198,59 +207,65 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Edit** |  |
 | **SetPermissions** |  |
 | **SelectableInClients** |  |
-# ColumnHelper Class
+## ColumnHelper Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# ConvertType Class
+
+## ConvertType Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **LOBType** | string |  |
 | **BDCType** | string |  |
 | **LOBLocale** | string |  |
-# DefaultValue Class
+## DefaultValue Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **MethodInstanceName** | string |  |
 | **Type** | string |  |
 | **Text** | string[] |  |
-# DestinationEntity Class
+## DestinationEntity Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Namespace** | string |  |
 | **Name** | string |  |
-# EdmHelper Class
+## EdmHelper Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# Entity Class
+
+## Entity Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -268,12 +283,13 @@ Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadata
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# EntityMetadata Class
+## EntityMetadata Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -282,28 +298,29 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **EntityName** | string |  |
 | **EntityOriginalName** | string |  |
 | **EntitySetName** | string |  |
-| **KeyProperties** | IEnumerable\<IEdmStructuralProperty\> |  |
-| **StructuralProperties** | IEnumerable\<IEdmStructuralProperty\> |  |
-| **NavigationProperties** | IEnumerable\<IEdmNavigationProperty\> |  |
-## Constructors
+| **KeyProperties** | IEnumerable<IEdmStructuralProperty> |  |
+| **StructuralProperties** | IEnumerable<IEdmStructuralProperty> |  |
+| **NavigationProperties** | IEnumerable<IEdmNavigationProperty> |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **EntityMetadata(IEdmEntitySet entitySet)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
 | **FindProperty(string propName)** | IEdmStructuralProperty |  |
 | **IsKeyProperty(IEdmStructuralProperty property)** | bool |  |
-# FilterDescriptor Class
+## FilterDescriptor Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -314,12 +331,13 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# FilterDescriptorType Enum
+## FilterDescriptorType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -342,12 +360,13 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **BatchingTermination** |  |
 | **ActivityId** |  |
 | **Sorting** |  |
-# FilterNames Class
+## FilterNames Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -357,40 +376,43 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **UserCulture** | string |  |
 | **PageNumber** | string |  |
 | **Limit** | string |  |
-# FunctionMetadata Class
+## FunctionMetadata Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
-| **InputParameters** | IEnumerable\<IEdmFunctionParameter\> |  |
+| **InputParameters** | IEnumerable<IEdmFunctionParameter> |  |
 | **ReturnType** | IEdmTypeReference |  |
 | **HttpMethod** | string |  |
-## Constructors
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **FunctionMetadata(IEdmModel odataEdmModel, IEdmFunctionImport import)** |  |
-# HttpHeader Class
+## HttpHeader Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
 | **AcceptLanguage** | string |  |
-# HttpMethods Class
+## HttpMethods Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -399,14 +421,15 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Post** | string |  |
 | **Delete** | string |  |
 | **Merge** | string |  |
-# Identifier Class
+## Identifier Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -416,12 +439,13 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# IdentifierType Enum
+## IdentifierType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -442,14 +466,15 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **SystemUInt16** |  |
 | **SystemUInt32** |  |
 | **SystemUInt64** |  |
-# IndividuallySecurableMetadataObject Class
+## IndividuallySecurableMetadataObject Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -459,26 +484,28 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# LobDateTimeMode Enum
+## LobDateTimeMode Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **UTC** |  |
 | **Local** |  |
 | **Unspecified** |  |
-# LobSystem Class
+## LobSystem Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -492,14 +519,15 @@ Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadata
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# LobSystemInstance Class
+## LobSystemInstance Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -508,12 +536,13 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# LobSystemType Enum
+## LobSystemType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -523,23 +552,25 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **WebService** |  |
 | **Custom** |  |
 | **OData** |  |
-# LocalizedDisplayName Class
+## LocalizedDisplayName Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **LCID** | string |  |
 | **Text** | string[] |  |
-# MetadataObject Class
+## MetadataObject Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -548,14 +579,15 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# Method Class
+## Method Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -570,14 +602,15 @@ Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadata
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# MethodInstance Class
+## MethodInstance Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -593,12 +626,13 @@ Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadata
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# MethodInstanceType Enum
+## MethodInstanceType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -624,12 +658,13 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **BulkIdEnumerator** |  |
 | **EventSubscriber** |  |
 | **EventUnsubscriber** |  |
-# MethodNames Class
+## MethodNames Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -638,12 +673,13 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Finder** | string |  |
 | **SpecificFinder** | string |  |
 | **Updater** | string |  |
-# MimeConstants Class
+## MimeConstants Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -651,14 +687,15 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **MimeApplicationJson** | string |  |
 | **MimeApplicationXml** | string |  |
 | **WildCard** | string |  |
-# Model Class
+## Model Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -669,56 +706,60 @@ Base class: [IndividuallySecurableMetadataObject](#individuallysecurablemetadata
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# NormalizeDateTime Class
+## NormalizeDateTime Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **LobDateTimeMode** | [LobDateTimeMode](#lobdatetimemode-enum) |  |
-# NormalizeString Class
+## NormalizeString Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **FromLOB** | [StringNormalizeMode](#stringnormalizemode-enum) |  |
 | **ToLOB** | [StringNormalizeMode](#stringnormalizemode-enum) |  |
-# ODataAutoGen Class
+## ODataAutoGen Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Constructors
+
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ODataAutoGen(IEdmModel metadataModel, Uri odataServiceUri, Uri odataMetadataUri)** |  |
-## Methods
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **AddColumn(Model bdcModel, string entityName, string columnName)** | void |  |
-| **AddSystemFilter(Model bdcModel, string entityName, SystemFilterType systemFilter)** | void |  |
-| **AddUserFilter(Model bdcModel, string entityName, UserFilterType filterType, string columnName, string defaultValue)** | void |  |
-| **CreateAssociation(Model bdcModel, string sourceEntity, string destinationEntity)** | void |  |
-| **GenerateExternalContentTypes(string lsiName, IEnumerable\<string\> entitiesToGenerate)** | [Model](#model-class) |  |
-| **GetEntitiesAndFunctionImports(out IEnumerable\<string\> entityNames, out IEnumerable\<string\> functionNames)** | void |  |
-| **RemoveColumn(Model bdcModel, string entityName, string columnName)** | void |  |
-| **RemoveSystemFilter(Model bdcModel, string entityName, SystemFilterType systemFilter)** | void |  |
-| **RemoveUserFilter(Model bdcModel, string entityName, UserFilterType filterType, string columnName)** | void |  |
-# ODataAutogenConstants Class
+| **AddColumn([Model](#model-class) bdcModel, string entityName, string columnName)** | void |  |
+| **AddSystemFilter([Model](#model-class) bdcModel, string entityName, [SystemFilterType](#systemfiltertype-enum) systemFilter)** | void |  |
+| **AddUserFilter([Model](#model-class) bdcModel, string entityName, [UserFilterType](#userfiltertype-enum) filterType, string columnName, string defaultValue)** | void |  |
+| **CreateAssociation([Model](#model-class) bdcModel, string sourceEntity, string destinationEntity)** | void |  |
+| **GenerateExternalContentTypes(string lsiName, IEnumerable<string> entitiesToGenerate)** | [Model](#model-class) |  |
+| **GetEntitiesAndFunctionImports(out IEnumerable<string> entityNames, out IEnumerable<string> functionNames)** | void |  |
+| **RemoveColumn([Model](#model-class) bdcModel, string entityName, string columnName)** | void |  |
+| **RemoveSystemFilter([Model](#model-class) bdcModel, string entityName, [SystemFilterType](#systemfiltertype-enum) systemFilter)** | void |  |
+| **RemoveUserFilter([Model](#model-class) bdcModel, string entityName, [UserFilterType](#userfiltertype-enum) filterType, string columnName)** | void |  |
+## ODataAutogenConstants Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -742,63 +783,69 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **QualifiedUserName** | string |  |
 | **MaxNrItems** | string |  |
 | **UsedForDisambiguationProperty** | string |  |
-# ODataAutogenException Class
+## ODataAutogenException Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: Exception
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **TargetSite** | MethodBase |  |
-| **StackTrace** | string |  |
 | **Message** | string |  |
 | **Data** | IDictionary |  |
 | **InnerException** | Exception |  |
 | **HelpLink** | string |  |
 | **Source** | string |  |
 | **HResult** | int |  |
-## Constructors
+| **StackTrace** | string |  |
+### Constructors
 
 | Name | Summary |
 |---|---|
 | **ODataAutogenException(string message)** |  |
 | **ODataAutogenException(Exception inner)** |  |
 | **ODataAutogenException(string message, Exception inner)** |  |
-# ODataBdcArtifactGenerator Class
+## ODataBdcArtifactGenerator Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# ODataBdcMethodGenerator Class
+
+## ODataBdcMethodGenerator Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Methods
+
+### Methods
 
 | Name | Returns | Summary |
 |---|---|---|
-| **ConstructGenericInvokerMethod(FunctionMetadata functionImport, IEnumerable\<EntityMetadata\> allEntityMetadata)** | [Method](#method-class) |  |
-# ODataBdcModelGenerator Class
+| **ConstructGenericInvokerMethod([FunctionMetadata](#functionmetadata-class) functionImport, IEnumerable<[EntityMetadata](#entitymetadata-class)> allEntityMetadata)** | [Method](#method-class) |  |
+## ODataBdcModelGenerator Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# ODataEntityUriHelper Class
+
+## ODataEntityUriHelper Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# OperationModeType Enum
+
+## OperationModeType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -806,14 +853,15 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Cached** |  |
 | **Offline** |  |
 | **Default** |  |
-# Parameter Class
+## Parameter Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -824,12 +872,13 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# ParameterDirection Enum
+## ParameterDirection Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -837,12 +886,13 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Out** |  |
 | **InOut** |  |
 | **Return** |  |
-# PayloadKind Enum
+## PayloadKind Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
@@ -853,24 +903,26 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **Property** |  |
 | **Collection** |  |
 | **Stream** |  |
-# Property Class
+## Property Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Name** | string |  |
 | **Type** | string |  |
 | **Text** | string[] |  |
-# ResourceIds Class
+## ResourceIds Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -898,67 +950,74 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **MissingMethodInstance** | string |  |
 | **MissingAssociationMethodInstance** | string |  |
 | **WildCardFilterInvalidColumn** | string |  |
-# Resources Class
+## Resources Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# Right Class
+
+## Right Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **BdcRight** | [BdcRightName](#bdcrightname-enum) |  |
-# SourceEntity Class
+## SourceEntity Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
 | **Namespace** | string |  |
 | **Name** | string |  |
-# StringNormalizeMode Enum
+## StringNormalizeMode Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **NoChange** |  |
 | **NormalizeToEmptyString** |  |
 | **NormalizeToNull** |  |
-# SystemFilterFactory Class
+## SystemFilterFactory Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# SystemFilterType Enum
+
+## SystemFilterType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
 | **ActivityId** |  |
 | **UserContext** |  |
 | **UserCulture** |  |
-# TypeConstants Class
+## TypeConstants Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Fields
+
+### Fields
 
 | Name | Type | Summary |
 |---|---|---|
@@ -966,14 +1025,15 @@ Namespace: Microsoft.Office.SharePoint.Tools
 | **SystemString** | string |  |
 | **SystemBoolean** | string |  |
 | **SystemDateTimeOffset** | string |  |
-# TypeDescriptor Class
+## TypeDescriptor Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 Base class: [MetadataObject](#metadataobject-class)
 
 
-## Properties
+
+### Properties
 
 | Name | Type | Summary |
 |---|---|---|
@@ -1001,17 +1061,19 @@ Base class: [MetadataObject](#metadataobject-class)
 | **Name** | string |  |
 | **DefaultDisplayName** | string |  |
 | **IsCached** | bool |  |
-# UserFilterFactory Class
+## UserFilterFactory Class
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-# UserFilterType Enum
+
+## UserFilterType Enum
 
 Namespace: Microsoft.Office.SharePoint.Tools
 
 
-## Values
+
+### Values
 
 | Name | Summary |
 |---|---|
